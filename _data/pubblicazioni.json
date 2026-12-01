@@ -145,7 +145,7 @@
  {
   "titolo": "Quaderno speciale Ucraina 2",
   "tipo": "partnership",
-  "autore": "Con Mondo Internazionale, Centro Studi AMIStaDeS e altri partner",
+  "autore": "Con Centro Studi AMIStaDeS e altri partner",
   "anno": "2022",
   "url": "https://aiaig.it/wp/wp-content/uploads/2022/06/Quaderno-Speciale-Ucraina-2.pdf",
   "codice": "AIAIG-QP-2022-01",
@@ -162,27 +162,6 @@
   "temi": [
    "Analisi geopolitica",
    "Disinformazione e operazioni informative"
-  ]
- },
- {
-  "titolo": "Quaderno speciale Russia–Ucraina",
-  "tipo": "partnership",
-  "autore": "Con Mondo Internazionale, Centro Studi AMIStaDeS e altri partner",
-  "anno": "2022",
-  "url": "https://mondointernazionale.org/quaderno-speciale/5-quaderno-speciale-russia",
-  "codice": "AIAIG-QP-2022-02",
-  "aree": [
-   "Europa orientale e Russia"
-  ],
-  "luoghi": [
-   {
-    "nome": "Ucraina",
-    "lat": 50.45,
-    "lon": 30.52
-   }
-  ],
-  "temi": [
-   "Analisi geopolitica"
   ]
  }
 ]
