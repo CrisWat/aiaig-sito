@@ -1,4 +1,4 @@
-/* AIAIG · Sala situazioni (/pubblicazioni/sala-situazioni/)
+/* AIAIG · Sala situazione (/pubblicazioni/sala-situazione/)
    Le pubblicazioni sulla mappa, raggruppate per area, tipo, tema o anno.
    Dati: _data/pubblicazioni.json (codice, aree, luoghi con coordinate, temi),
    _data/tipi.json (nomi e colori dei tipi), _data/mappa.json (mappa e proiezione). */

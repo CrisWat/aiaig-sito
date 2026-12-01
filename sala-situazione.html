@@ -1,8 +1,8 @@
 ---
 layout: base
-title: Sala situazioni
+title: Sala situazione
 section: sala
-permalink: /pubblicazioni/sala-situazioni/
+permalink: /pubblicazioni/sala-situazione/
 description: "Le analisi di AIAIG sulla mappa: per area geografica, tipo di prodotto, tema e anno."
 ---
 {%- comment -%} Data e ora dell'ultima pubblicazione del sito, nel formato militare (giorno ora minuti + fuso + mese + anno) {%- endcomment -%}
@@ -13,15 +13,15 @@ description: "Le analisi di AIAIG sulla mappa: per area geografica, tipo di prod
 <div class="sala" id="sala">
   <div class="sala-bar">
     <div class="wrap">
-      <span><i class="sala-led"></i>AIAIG // SALA SITUAZIONI // FONTI APERTE · USO PUBBLICO</span>
+      <span><i class="sala-led"></i>AIAIG // SALA SITUAZIONE // FONTI APERTE · USO PUBBLICO</span>
       <span>AGG. {{ site.time | date: "%d%H%M" }}{{ zl }} {{ mesi[m] }} {{ site.time | date: "%y" }} · {{ site.data.pubblicazioni.size }} PRODOTTI INDICIZZATI</span>
     </div>
   </div>
 
   <div class="wrap sala-testa">
     <div>
-      <div class="sala-sopra"><a href="{{ '/pubblicazioni/' | relative_url }}">PUBBLICAZIONI</a> / SALA SITUAZIONI</div>
-      <h1>Sala situazioni</h1>
+      <div class="sala-sopra"><a href="{{ '/pubblicazioni/' | relative_url }}">PUBBLICAZIONI</a> / SALA SITUAZIONE</div>
+      <h1>Sala situazione</h1>
       <p>Tutti i prodotti di AIAIG sulla mappa. Scegli come raggrupparli, filtra per tipo, poi clicca un luogo per aprire il fascicolo.</p>
     </div>
     <dl class="sala-kpi" id="sala-kpi"></dl>
@@ -77,4 +77,4 @@ description: "Le analisi di AIAIG sulla mappa: per area geografica, tipo di prod
   <noscript><div class="wrap"><p>Questa pagina ha bisogno di JavaScript. Trovi tutte le pubblicazioni nell'<a href="{{ '/pubblicazioni/' | relative_url }}">elenco</a>.</p></div></noscript>
 </div>
 <script type="application/json" id="sala-dati">{"W":{{ site.data.mappa.W }},"H":{{ site.data.mappa.H }},"proiezione":{{ site.data.mappa.proiezione | jsonify }},"tipi":{{ site.data.tipi | jsonify }},"elenco":{{ '/pubblicazioni/' | relative_url | jsonify }},"pubblicazioni":[{%- for p in site.data.pubblicazioni -%}{%- unless forloop.first -%},{%- endunless -%}{"p":{{ p | jsonify }},"slug":{{ p.titolo | slugify | jsonify }}}{%- endfor -%}]}</script>
-<script src="{{ '/assets/js/sala-situazioni.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/sala-situazione.js' | relative_url }}"></script>

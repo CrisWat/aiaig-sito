@@ -49,7 +49,7 @@ nav:
   - { label: Pubblicazioni, url: /pubblicazioni/, key: pubblicazioni }
   - { label: Formazione, url: /formazione/, key: formazione }
   - { label: NextGen, url: /nextgen/, key: nextgen }
-  - { label: Sala situazioni, url: /pubblicazioni/sala-situazioni/, key: sala, live: true }
+  - { label: Sala situazione, url: /pubblicazioni/sala-situazione/, key: sala, live: true }
 
 # Profili dei soci: un file per socio nella cartella _soci
 collections:

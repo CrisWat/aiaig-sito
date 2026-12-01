@@ -7,7 +7,7 @@ intro: "Report di intelligence, paper tecnici e quaderni realizzati dai soci e c
 description: "Analisi, report di intelligence, paper tecnici e quaderni in partnership pubblicati da AIAIG e dai suoi soci."
 ---
 <section>
-  <a class="sala-invito" href="{{ '/pubblicazioni/sala-situazioni/' | relative_url }}"><span><strong>Sala situazioni</strong>Le pubblicazioni sulla mappa, per area, tipo di prodotto, tema e anno.</span><span class="f" aria-hidden="true">→</span></a>
+  <a class="sala-invito" href="{{ '/pubblicazioni/sala-situazione/' | relative_url }}"><span><strong>Sala situazione</strong>Le pubblicazioni sulla mappa, per area, tipo di prodotto, tema e anno.</span><span class="f" aria-hidden="true">→</span></a>
   <div class="chips" role="group" aria-label="Filtra per tipo">
     <button type="button" data-filtro="" aria-pressed="true">Tutte</button>
     {%- for t in site.data.tipi %}<button type="button" data-filtro="{{ t[0] }}" aria-pressed="false">{{ t[1].label }}</button>{% endfor %}

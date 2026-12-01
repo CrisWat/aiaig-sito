@@ -22,7 +22,7 @@ _soci/             un file per ogni profilo pubblicato (vedi «Profili dei soci�
 _data/             i contenuti che cambiano più spesso (JSON)
   organi.json        Consiglio Direttivo, Comitato Scientifico, Organo di Controllo
   registro.json      registro pubblico dei soci: [n. tessera, nome, cognome, livello]; si genera dal Libro soci (foglio Google, menu AIAIG › Pubblica il registro sul sito)
-  pubblicazioni.json elenco delle pubblicazioni (tipo: report, paper, partnership; codice, aree, luoghi, temi per la Sala situazioni)
+  pubblicazioni.json elenco delle pubblicazioni (tipo: report, paper, partnership; codice, aree, luoghi, temi per la Sala situazione)
   tipi.json          nomi, sigle e colori dei tipi di pubblicazione
   eventi.json        prossimi appuntamenti ed eventi passati
   crediti.json       tabella dei crediti di formazione (Allegato 2 del regolamento)
@@ -36,16 +36,16 @@ _layouts/          base.html (struttura comune), page.html (pagine interne), soc
 _includes/         header.html e footer.html
 assets/            CSS, script, caratteri, loghi, documenti PDF
 index.html         home
-associazione.html, analisti.html, pubblicazioni.html, sala-situazioni.html, formazione.html,
+associazione.html, analisti.html, pubblicazioni.html, sala-situazione.html, formazione.html,
 nextgen.html, diventa-socio.html, il-tuo-profilo.html (modulo profilo), sportello.html, contatti.html,
 privacy.html, area-soci.html, 404.html
 ```
 
 Per aggiungere una pubblicazione, un evento o un nuovo socio basta modificare il file JSON corrispondente. Nei JSON, un campo che non serve si toglie del tutto invece di lasciarlo vuoto: per esempio una pubblicazione senza link non ha la riga `"url"`.
 
-## Sala situazioni (/pubblicazioni/sala-situazioni/)
+## Sala situazione (/pubblicazioni/sala-situazione/)
 
-La pagina `sala-situazioni.html` (script `assets/js/sala-situazioni.js`) mostra le pubblicazioni sulla mappa e le raggruppa per area, tipo, tema o anno. Legge da `_data/pubblicazioni.json` questi campi, tutti facoltativi:
+La pagina `sala-situazione.html` (script `assets/js/sala-situazione.js`) mostra le pubblicazioni sulla mappa e le raggruppa per area, tipo, tema o anno. Legge da `_data/pubblicazioni.json` questi campi, tutti facoltativi:
 
 - `codice`: per esempio `AIAIG-RI-2021-01` (sigla del tipo da `tipi.json`, anno, numero progressivo; `ND` se l'anno manca);
 - `aree`: aree geografiche, con i nomi di `vocabolari.json` → `aree`; senza aree il prodotto va tra i «Temi trasversali»;

@@ -464,7 +464,7 @@ footer.foot{background:var(--deep);color:var(--soft-2);font-size:15px;padding-bl
 @media (max-width:900px){.cr-riga3{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.cr-riga3{grid-template-columns:1fr}.cr-anni{grid-template-columns:1fr}}
 
-/* Sala situazioni (/pubblicazioni/sala-situazioni/): pubblicazioni sulla mappa */
+/* Sala situazione (/pubblicazioni/sala-situazione/): pubblicazioni sulla mappa */
 .sala{--mono:"IBM Plex Mono",ui-monospace,monospace;--sala-bg:#0c1a36;background:var(--deep);color:var(--soft);font-size:16px;line-height:1.5;padding-bottom:64px}
 .sala button{font:inherit;cursor:pointer}
 .sala .wrap{max-width:1600px}
@@ -551,7 +551,7 @@ footer.foot{background:var(--deep);color:var(--soft-2);font-size:15px;padding-bl
 @media (max-width:760px){.sala-corpo{grid-template-columns:1fr}.sala h1{font-size:48px}.sala-mk,.sala-anello{width:24px;height:24px}.sala-mk{font-size:12px;line-height:24px}.sala-eti{display:none;font-size:10px;transform:translate(16px,-50%)}.sala-eti.sx{transform:translate(calc(-100% - 16px),-50%)}.sala-eti.on{display:block}.sala-kpi{display:grid;grid-template-columns:1fr 1fr;width:100%}}
 @media (prefers-reduced-motion:reduce){.sala-anello{animation:none;opacity:0}}
 
-/* Richiamo alla Sala situazioni: voce del menu con il quadratino rosso e pulsante rosso della home che lampeggiano */
+/* Richiamo alla Sala situazione: voce del menu con il quadratino rosso e pulsante rosso della home che lampeggiano */
 @keyframes lampeggia{0%,100%{opacity:1}50%{opacity:.15}}
 @keyframes cta-onda{0%{box-shadow:0 0 0 0 rgba(224,57,62,.65)}100%{box-shadow:0 0 0 18px rgba(224,57,62,0)}}
 @keyframes cta-rosso{0%,40%,100%{background:#c41520}50%,90%{background:#6e0b12}}
@@ -561,7 +561,7 @@ footer.foot{background:var(--deep);color:var(--soft-2);font-size:15px;padding-bl
 .btn.sala-cta:hover{background:#fff;color:var(--rosso);animation:none}
 .sala-cta i{flex:none;width:9px;height:9px;background:#fff;animation:lampeggia 1.2s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.btn.sala-cta,.sala-cta i,.nav-live i{animation:none}}
-/* Con la voce «Sala situazioni» il menu completo ha bisogno di più spazio: sotto i 1120 px diventa il pulsante Menu */
+/* Con la voce «Sala situazione» il menu completo ha bisogno di più spazio: sotto i 1120 px diventa il pulsante Menu */
 @media (max-width:1120px){
   .mainnav{display:none}
   .menu-btn{display:block}
