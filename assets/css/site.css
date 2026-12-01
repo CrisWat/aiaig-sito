@@ -570,3 +570,17 @@ footer.foot{background:var(--deep);color:var(--soft-2);font-size:15px;padding-bl
   .top.open .mainnav a{display:flex;align-items:center;padding:14px 0;font-size:20px;border-bottom:1px solid var(--line);box-shadow:none}
 }
 @media (max-width:600px){.top.open .mainnav{padding-inline:22px}}
+
+/* Diventa socio: pulsanti nell'intestazione, scelte iniziali, pulsante sotto l'indice */
+.phead-azioni{margin-top:28px}
+.toc .toc-cta{display:block;text-align:center;margin:20px 0 0;padding:14px 16px;border-left:0;color:#fff;white-space:normal}
+.toc .toc-cta:hover{color:#fff;border-left:0}
+.scelte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.scelta{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--rule);border-top:6px solid var(--c,var(--navy));padding:24px}
+.scelta small{font:500 15px var(--sans);color:var(--muted)}
+.scelta h3{margin:4px 0 10px!important}
+.scelta p{margin:0 0 18px;color:var(--muted)}
+.scelta .btn{white-space:normal;margin-top:auto}
+.scelta .note{margin:12px 0 0;font-size:15px}
+@media (max-width:1060px){.scelte{grid-template-columns:1fr}.scelta .btn{margin-top:0}}
+@media (max-width:960px){.toc .toc-cta{display:none}}

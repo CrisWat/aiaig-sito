@@ -5,7 +5,12 @@ title: Diventa socio
 section: socio
 intro: "Se lavori nell'analisi di intelligence o geopolitica, AIAIG verifica e riconosce le tue competenze e ti accompagna nell'aggiornamento professionale."
 description: "Come associarsi ad AIAIG: requisiti, livelli professionali, esame di verifica delle competenze, procedura, quota e obblighi dei soci."
+azioni:
+  - { label: "Compila la richiesta di adesione", url: "/diventa-socio/richiesta/", stile: w }
+  - { label: "Candidati a NextGen", url: "/diventa-socio/richiesta/?percorso=nextgen", stile: o }
+toc_azione: { label: "Compila la richiesta", url: "/diventa-socio/richiesta/" }
 toc:
+  - { id: inizia, label: "Da dove iniziare" }
   - { id: requisiti, label: "Requisiti" }
   - { id: verifica, label: "Verifica delle competenze" }
   - { id: esame, label: "L'esame" }
@@ -13,6 +18,33 @@ toc:
   - { id: quota, label: "Quota e obblighi" }
   - { id: nextgen, label: "Se non hai i requisiti" }
 ---
+<section id="inizia">
+  <h2>Da dove iniziare</h2>
+  <div class="scelte">
+    <div class="scelta" style="--c:var(--navy)">
+      <small>Hai i requisiti</small>
+      <h3>Diventa socio</h3>
+      <p>Laurea e almeno un anno nel settore, oppure diploma e tre anni con contratto.</p>
+      <a class="btn" href="{{ '/diventa-socio/richiesta/' | relative_url }}">Compila la richiesta online</a>
+      <p class="note">Oppure scarica il <a href="{{ site.moduloAdesione | relative_url }}">modulo in PDF</a> e compilalo a mano.</p>
+    </div>
+    <div class="scelta" style="--c:var(--verde)">
+      <small>Non hai ancora i requisiti</small>
+      <h3>Candidati a NextGen</h3>
+      <p>Per studenti universitari, laureandi e laureati: formazione, un mentor e una prima analisi.</p>
+      <a class="btn" href="{{ '/diventa-socio/richiesta/?percorso=nextgen' | relative_url }}">Compila la candidatura online</a>
+      <p class="note">Scopri prima <a href="{{ '/nextgen/' | relative_url }}">come funziona NextGen</a>.</p>
+    </div>
+    <div class="scelta" style="--c:var(--rosso)">
+      <small>Hai dubbi</small>
+      <h3>Controlla i requisiti</h3>
+      <p>Leggi requisiti, verifica delle competenze ed esame qui sotto, oppure scrivi alla segreteria.</p>
+      <a class="btn ol" href="#requisiti">Leggi i requisiti</a>
+      <p class="note"><a href="mailto:{{ site.email.segreteria }}">{{ site.email.segreteria }}</a></p>
+    </div>
+  </div>
+</section>
+
 <section id="requisiti">
   <h2>Requisiti</h2>
   <p class="lead">Serve uno di questi due percorsi, oltre alle conoscenze indicate dal Comitato Scientifico.</p>

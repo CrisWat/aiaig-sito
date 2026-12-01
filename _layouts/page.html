@@ -7,6 +7,9 @@ layout: base
       <div class="crumbs"><a href="{{ '/' | relative_url }}">Home</a>{% if page.parent %} / <a href="{{ page.parent.url | relative_url }}">{{ page.parent.label }}</a>{% endif %}</div>
       <h1>{{ page.title }}</h1>
       {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
+      {%- if page.azioni %}
+      <div class="ctas phead-azioni">{% for a in page.azioni %}<a class="btn {{ a.stile | default: 'w' }}" href="{{ a.url | relative_url }}">{{ a.label }}</a>{% endfor %}</div>
+      {%- endif %}
     </div>
     {%- if page.marchio %}
     <img class="phead-marchio" src="{{ page.marchio | relative_url }}" alt="" width="200" height="200">
@@ -24,6 +27,9 @@ layout: base
   <nav class="toc" aria-label="In questa pagina">
     <strong>In questa pagina</strong>
     <ul>{% for t in page.toc %}<li><a href="#{{ t.id }}">{{ t.label }}</a></li>{% endfor %}</ul>
+    {%- if page.toc_azione %}
+    <a class="btn toc-cta" href="{{ page.toc_azione.url | relative_url }}">{{ page.toc_azione.label }}</a>
+    {%- endif %}
   </nav>
   <div class="content">
 {{ content }}
