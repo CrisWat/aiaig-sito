@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.nome }}, {{ site.nomeEsteso }}</title>
+<meta name="description" content="{{ page.description | default: site.descrizione }}">
+{%- if site.anteprima %}
+<meta name="robots" content="noindex, nofollow">
+{%- elsif page.robots %}
+<meta name="robots" content="{{ page.robots }}">
+{%- endif %}
+<link rel="icon" href="{{ '/assets/logo/marchio-colori-scuro.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/logo/apple-touch-icon.png' | relative_url }}">
+<meta property="og:site_name" content="{{ site.nome }}">
+<meta property="og:title" content="{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.nome }}">
+<meta property="og:description" content="{{ page.description | default: site.descrizione }}">
+<meta property="og:image" content="{{ '/assets/logo/aiaig-condivisione.png' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+{% include header.html %}
+<main id="contenuto">
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

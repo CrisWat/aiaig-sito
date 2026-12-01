@@ -1,0 +1,142 @@
+{
+ "email": "istar@aiaig.it",
+ "video": "https://www.youtube.com/watch?v=4q5xdYYXDx0",
+ "crediti": "20",
+ "prossima": "Date, sede e quote della prossima edizione saranno pubblicate su questa pagina.",
+ "temi": [
+  "Gestione dello stress psicofisico durante i viaggi",
+  "Medicina d'emergenza, in particolare il trattamento delle emorragie massive",
+  "Equipaggiamento d'emergenza",
+  "Piani di evacuazione",
+  "Consapevolezza situazionale avanzata",
+  "Preparazione dell'ambiente operativo: analisi predittiva delle minacce, trattamento del rischio, comunicazione interculturale, HUMINT, OSINT e operazioni informative"
+ ],
+ "destinatari": [
+  "Cooperanti di organizzazioni non governative",
+  "Giornalisti",
+  "Country manager e responsabili per l'internazionalizzazione delle imprese",
+  "Specialisti di security, safety e intelligence"
+ ],
+ "lezioni": [
+  {
+   "titolo": "Fondamenti di intelligence e principali tecniche di analisi strutturata",
+   "ore": "13 h",
+   "docente": "Alessandro Vivaldi",
+   "quando": "All'iscrizione, in autonomia"
+  },
+  {
+   "titolo": "Raccolta informativa e IPOE",
+   "ore": "7 h",
+   "docente": "Francesco Ippoliti",
+   "quando": "16 marzo 2024"
+  },
+  {
+   "titolo": "Fondamenti di OSINT",
+   "ore": "8 h",
+   "docente": "Mirko Lapi",
+   "quando": "23 marzo 2024"
+  },
+  {
+   "titolo": "Laboratorio di intelligence",
+   "ore": "4 h",
+   "docente": "Giovanni Conio",
+   "quando": "6 aprile 2024"
+  },
+  {
+   "titolo": "Piani di sicurezza",
+   "ore": "10 h",
+   "docente": "Francesco Giuliano",
+   "quando": "12 e 13 aprile 2024"
+  }
+ ],
+ "istruttori": [
+  {
+   "nome": "Giovanni Conio",
+   "ruolo": "Ufficiale dell'Esercito, II Reparto Informazioni e Sicurezza, Stato Maggiore della Difesa"
+  },
+  {
+   "nome": "Francesco Giuliano",
+   "ruolo": "Ex incursore, security consultant"
+  },
+  {
+   "nome": "Francesco Ippoliti",
+   "ruolo": "Gen. B. (ris.), docente alla LUM School of Management di Milano"
+  },
+  {
+   "nome": "Alessandro Vivaldi",
+   "ruolo": "Coordinatore del Dipartimento Ricerca, Analisi, Intelligence e Divulgazione del Centro Studi AMIStaDeS"
+  },
+  {
+   "nome": "Mirko Lapi",
+   "ruolo": "Intelligence & security consultant, presidente di OSINTITALIA"
+  },
+  {
+   "nome": "Maurizio Boni",
+   "ruolo": "Gen. C.A. (ris.), analista e giornalista pubblicista"
+  }
+ ],
+ "requisiti": [
+  "Aver compiuto 18 anni il primo giorno del campo",
+  "Cittadinanza italiana o di un Paese dell'Unione europea",
+  "Nessuna condanna penale e nessun procedimento penale in corso"
+ ],
+ "incluso": [
+  "Quattro notti nel campus della SIAF di Volterra, in camere condivise",
+  "Cene da mercoledì a sabato e colazioni da giovedì a domenica",
+  "Tutti i moduli teorici e pratici del programma",
+  "Materiale didattico"
+ ],
+ "quote2024": [
+  {
+   "voce": "Iscrizione anticipata, entro il 10 gennaio 2024",
+   "importo": "700 €",
+   "nota": "in due rate"
+  },
+  {
+   "voce": "Soci AIAIG e soci delle organizzazioni partner, entro il 14 marzo 2024",
+   "importo": "750 €",
+   "nota": "in due rate"
+  },
+  {
+   "voce": "Quota ordinaria",
+   "importo": "880 €",
+   "nota": "in un'unica soluzione"
+  }
+ ],
+ "edizioni": [
+  {
+   "anno": "2024",
+   "testo": "Lezioni online dal 16 marzo al 13 aprile, campo dal 1° al 5 maggio alla Scuola Internazionale di Alta Formazione (SIAF) di Volterra."
+  },
+  {
+   "anno": "2022",
+   "testo": "Edizione precedente del campo."
+  }
+ ],
+ "partner": [
+  {
+   "nome": "Officina Mirabilis",
+   "url": "https://www.officinamirabilis.com/"
+  },
+  {
+   "nome": "SIAF Volterra",
+   "url": "https://www.siafvolterra.eu/"
+  },
+  {
+   "nome": "SilentCroc",
+   "url": "https://www.silentcroc.com/"
+  },
+  {
+   "nome": "Dirama",
+   "url": "https://www.dirama.me/"
+  },
+  {
+   "nome": "Centro Studi AMIStaDeS",
+   "url": "https://www.amistades.info/"
+  },
+  {
+   "nome": "DOMìNI, Scuola di analisi geopolitica",
+   "url": "https://www.scuoladigeopolitica.it/"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+<div class="esito" id="esito" hidden tabindex="-1">
+  <h2>Il tuo PDF è pronto</h2>
+  <p>Il download dovrebbe essere partito. Se non lo vedi, <a data-file href="#">scarica di nuovo il PDF</a>.</p>
+  <p>Codice della richiesta: <code data-codice></code></p>
+  <ol>
+    <li>Controlla il PDF, stampalo e firmalo a mano. La firma digitale non è accettata.</li>
+    <li>Invialo a <strong>{{ site.email.segreteria }}</strong> con la copia di un documento d'identità valido e gli altri allegati indicati, scrivendo il codice della richiesta nell'oggetto.</li>
+    <li>{{ include.dopo }}</li>
+  </ol>
+  <div class="ctas"><a class="btn" data-mail data-dest="{{ site.email.segreteria }}" href="#">Scrivi alla segreteria</a></div>
+  <p data-salvato hidden class="note">La richiesta è stata registrata dall'associazione.</p>
+  <p data-non-salvato hidden class="warn">Non siamo riusciti a registrare la richiesta online, ma non è un problema: il PDF firmato basta, e la segreteria la inserirà quando lo riceve.</p>
+</div>

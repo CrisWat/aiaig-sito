@@ -1,0 +1,188 @@
+[
+ {
+  "titolo": "Lo strumento del wargame per l'analisi d'intelligence",
+  "tipo": "report",
+  "url": "https://drive.google.com/file/d/1WhvnmF3iCElKImVJeCKoY-sCM5a7GAzW/view?usp=sharing",
+  "evidenza": true,
+  "codice": "AIAIG-RI-ND-04",
+  "temi": [
+   "Wargaming",
+   "Tecniche di analisi strutturata"
+  ]
+ },
+ {
+  "titolo": "AI authority bias nell'analisi di intelligence: potenzialità e limiti di una simbiosi strategica nel ciclo informativo",
+  "tipo": "report",
+  "url": "https://drive.google.com/file/d/1MZCqEicvdcwmOrlDhjXv17r8BYMiZbU1/view?usp=sharing",
+  "evidenza": true,
+  "codice": "AIAIG-RI-ND-05",
+  "temi": [
+   "Tecniche di analisi strutturata",
+   "Intelligenza artificiale"
+  ]
+ },
+ {
+  "titolo": "Strategia e indipendenza spaziale europea: dinamiche di investimento nei lanciatori medium-heavy e analisi operatività in MEO",
+  "tipo": "report",
+  "evidenza": true,
+  "codice": "AIAIG-RI-ND-03",
+  "aree": [
+   "Europa occidentale"
+  ],
+  "luoghi": [
+   {
+    "nome": "Kourou",
+    "lat": 5.16,
+    "lon": -52.65
+   }
+  ],
+  "temi": [
+   "Spazio e difesa",
+   "Intelligence economica"
+  ]
+ },
+ {
+  "titolo": "Implicazioni etiche di un'intelligence compiacente",
+  "tipo": "paper",
+  "autore": "Giovanni Conio",
+  "anno": "2022",
+  "url": "https://aiaig.it/wp/wp-content/uploads/2022/01/1_22_Conio_Etica.pdf",
+  "codice": "AIAIG-PT-2022-01",
+  "temi": [
+   "Etica e professione"
+  ]
+ },
+ {
+  "titolo": "La corporate intelligence come vantaggio competitivo",
+  "tipo": "paper",
+  "anno": "2021",
+  "url": "https://aiaig.it/wp/wp-content/uploads/2021/10/La-Corporate-Intelligence-come-vantaggio-competitivo.pdf",
+  "codice": "AIAIG-PT-2021-01",
+  "aree": [
+   "Italia"
+  ],
+  "luoghi": [
+   {
+    "nome": "Italia",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  ],
+  "temi": [
+   "Corporate intelligence"
+  ]
+ },
+ {
+  "titolo": "Belt and Road Initiative: sfide e opportunità per le aziende italiane",
+  "tipo": "report",
+  "anno": "2021",
+  "url": "https://aiaig.it/wp/wp-content/uploads/2021/10/Belt-and-Road-Initiative-Sfide-e-Opportunita-per-le-aziende-italiane_Finale_3.pdf",
+  "codice": "AIAIG-RI-2021-02",
+  "aree": [
+   "Cina e Asia orientale",
+   "Italia"
+  ],
+  "luoghi": [
+   {
+    "nome": "Cina",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   {
+    "nome": "Italia",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  ],
+  "temi": [
+   "Intelligence economica",
+   "Supply chain e materie prime",
+   "Rischio Paese"
+  ]
+ },
+ {
+  "titolo": "Resilienza e intelligence: come affrontare le sfide del futuro",
+  "tipo": "partnership",
+  "autore": "AIAIG con Panta Ray",
+  "anno": "2021",
+  "codice": "AIAIG-QP-2021-01",
+  "temi": [
+   "Analisi di scenario e foresight"
+  ]
+ },
+ {
+  "titolo": "L'interdizione dello stretto di Hormuz: possibili scenari",
+  "tipo": "report",
+  "autore": "Gruppo NAVINT",
+  "anno": "2021",
+  "url": "https://pdfhost.io/v/CYoi2hhYZ_012021_Linterdizione_dello_stretto_di_Hormuz_possibili_scenari",
+  "codice": "AIAIG-RI-2021-01",
+  "aree": [
+   "Medio Oriente"
+  ],
+  "luoghi": [
+   {
+    "nome": "Stretto di Hormuz",
+    "lat": 26.6,
+    "lon": 56.3
+   }
+  ],
+  "temi": [
+   "Energia",
+   "Analisi di scenario e foresight"
+  ]
+ },
+ {
+  "titolo": "Voglio fare l'analista",
+  "tipo": "paper",
+  "autore": "Alessandro Vivaldi",
+  "url": "https://pdfhost.io/v/XGeRfMN8o_voglio_fare_lanalista",
+  "codice": "AIAIG-PT-ND-02",
+  "temi": [
+   "Etica e professione"
+  ]
+ },
+ {
+  "titolo": "Quaderno speciale Ucraina 2",
+  "tipo": "partnership",
+  "autore": "Con Mondo Internazionale, Centro Studi AMIStaDeS e altri partner",
+  "anno": "2022",
+  "url": "https://aiaig.it/wp/wp-content/uploads/2022/06/Quaderno-Speciale-Ucraina-2.pdf",
+  "codice": "AIAIG-QP-2022-01",
+  "aree": [
+   "Europa orientale e Russia"
+  ],
+  "luoghi": [
+   {
+    "nome": "Ucraina",
+    "lat": 50.45,
+    "lon": 30.52
+   }
+  ],
+  "temi": [
+   "Analisi geopolitica",
+   "Disinformazione e operazioni informative"
+  ]
+ },
+ {
+  "titolo": "Quaderno speciale Russia–Ucraina",
+  "tipo": "partnership",
+  "autore": "Con Mondo Internazionale, Centro Studi AMIStaDeS e altri partner",
+  "anno": "2022",
+  "url": "https://mondointernazionale.org/quaderno-speciale/5-quaderno-speciale-russia",
+  "codice": "AIAIG-QP-2022-02",
+  "aree": [
+   "Europa orientale e Russia"
+  ],
+  "luoghi": [
+   {
+    "nome": "Ucraina",
+    "lat": 50.45,
+    "lon": 30.52
+   }
+  ],
+  "temi": [
+   "Analisi geopolitica"
+  ]
+ }
+]

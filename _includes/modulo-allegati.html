@@ -1,0 +1,11 @@
+<fieldset>
+  <legend>Firma e allegati</legend>
+  <p class="hint">Il modulo va firmato a mano: stampa il PDF, firmalo e scansionalo, oppure fotografalo in modo leggibile. La firma digitale non è accettata. Al PDF firmato dovrai allegare:</p>
+  {%- for a in include.allegati_fissi %}
+  <p class="fixed" data-sempre data-pdf="{{ a.pdf }}" data-col="allegati" data-label="{{ a.label }}">{{ a.label }}</p>
+  {%- endfor %}
+  <p class="fixed" data-sempre data-pdf="allegati_{{ include.allegato_documento }}" data-col="allegati" data-label="Documento d'identità">Copia di un documento d'identità valido</p>
+  {%- for a in include.allegati_facoltativi %}
+  <div class="dich"><label><input type="checkbox" name="{{ a.pdf }}" data-col="allegati" data-label="{{ a.label }}"> {{ a.label }}</label></div>
+  {%- endfor %}
+</fieldset>

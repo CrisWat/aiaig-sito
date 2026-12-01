@@ -1,0 +1,97 @@
+---
+layout: page
+permalink: /analisti/
+title: Gli analisti
+section: analisti
+intro: "I profili professionali dei soci e il registro pubblico di AIAIG. Cerca l'analista che ti serve per competenza, area geografica e lingua, oppure verifica un'iscrizione."
+description: "Profili dei soci AIAIG e registro pubblico: trova un analista di intelligence e geopolitica per competenza, area e lingua, o verifica un'iscrizione."
+toc:
+  - { id: profili, label: "Profili dei soci" }
+  - { id: registro, label: "Registro dei soci" }
+  - { id: verifica, label: "Come leggere il registro" }
+  - { id: pubblica, label: "Pubblica il tuo profilo" }
+---
+{%- assign V = site.data.vocabolari -%}
+<section id="profili">
+  <h2>Profili dei soci</h2>
+  <p class="lead">Profili pubblicati dai soci che hanno scelto di rendersi visibili. Livello e iscrizione sono verificati da AIAIG.</p>
+  <div class="filters" role="search" aria-label="Filtra i profili">
+    <label class="sr-only" for="f-comp">Competenza</label>
+    <select id="f-comp" data-key="comp"><option value="">Competenza</option>{% for v in V.competenze %}<option>{{ v }}</option>{% endfor %}</select>
+    <label class="sr-only" for="f-aree">Area geografica</label>
+    <select id="f-aree" data-key="aree"><option value="">Area geografica</option>{% for v in V.aree %}<option>{{ v }}</option>{% endfor %}</select>
+    <label class="sr-only" for="f-lingue">Lingua</label>
+    <select id="f-lingue" data-key="lingue"><option value="">Lingua</option>{% for v in V.lingue %}<option>{{ v }}</option>{% endfor %}</select>
+    <label class="sr-only" for="f-lv">Livello</label>
+    <select id="f-lv" data-key="lv"><option value="">Livello</option><option>Analista Junior</option><option>Analista Senior</option><option>Intelligence Manager</option></select>
+    <label class="sr-only" for="f-disp">Disponibilità</label>
+    <select id="f-disp" data-key="disp"><option value="">Disponibilità</option>{% for v in V.disponibilita %}<option>{{ v }}</option>{% endfor %}</select>
+  </div>
+  <p class="count" id="dir-count" aria-live="polite"></p>
+  {%- assign profili = site.soci | sort: "nome" %}
+  <ul class="dir" id="dir">
+    {%- for s in profili %}
+    {%- if s.esempio and site.mostra_esempi != true %}{% continue %}{% endif %}
+    {%- assign lv = s.livello -%}
+    {%- for r in site.data.registro -%}{%- if r[0] == s.tessera -%}{%- assign lv = r[3] | default: "In attesa di inquadramento" -%}{%- endif -%}{%- endfor -%}
+    {%- assign np = s.nome | split: " " %}
+    <li data-comp="{{ s.competenze | join: '|' }}" data-aree="{{ s.aree | join: '|' }}" data-lingue="{% for l in s.lingue %}{{ l.lingua }}|{% endfor %}" data-lv="{{ lv }}" data-disp="{{ s.disponibilita | join: '|' }}">
+      <a class="dcard" href="{{ s.url | relative_url }}">
+        <div class="who">{% if s.foto and s.foto != "" %}<img class="avatar" src="{{ s.foto | relative_url }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ np.first | slice: 0 }}{{ np.last | slice: 0 }}</span>{% endif %}<div><strong>{{ s.nome }}</strong><span class="lv">{{ lv }}{% if s.citta %} · {{ s.citta }}{% endif %}</span></div></div>
+        {% if s.esempio %}<span class="ex">Profilo di esempio</span>{% endif %}
+        {% if s.titolo %}<p>{{ s.titolo }}</p>{% endif %}
+        <ul class="tags">{% for c in s.competenze limit: 3 %}<li>{{ c }}</li>{% endfor %}</ul>
+        <span class="go">Vedi il profilo</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="empty" id="dir-empty" hidden>Nessun profilo corrisponde ai filtri. Prova ad allargare la ricerca, oppure scrivi a <a href="mailto:{{ site.email.presidenza }}">{{ site.email.presidenza }}</a> e ti aiutiamo a trovare l'analista giusto.</p>
+</section>
+
+<section id="registro">
+  <h2>Registro dei soci</h2>
+  <p class="lead">Tutti i soci iscritti, con il livello professionale. Cerca per nome, cognome o numero di tessera.</p>
+  <div class="searchbar" role="search">
+    <label class="sr-only" for="reg-q">Cerca nel registro</label>
+    <input id="reg-q" type="search" placeholder="Es. Rossi oppure 42" autocomplete="off">
+    <label class="sr-only" for="reg-lv">Livello professionale</label>
+    <select id="reg-lv">
+      <option value="">Tutti i livelli</option>
+      <option>Analista Junior</option>
+      <option>Analista Senior</option>
+      <option>Intelligence Manager</option>
+    </select>
+  </div>
+  <p class="count" id="reg-count" aria-live="polite"></p>
+  <div class="tbl-wrap">
+    <table class="tbl" id="registro">
+      <thead><tr><th scope="col">N. tessera</th><th scope="col">Nome</th><th scope="col">Livello professionale</th></tr></thead>
+      <tbody>
+        {%- for r in site.data.registro %}
+        {%- assign purl = "" -%}{%- for s in site.soci -%}{%- if s.tessera == r[0] and s.esempio != true -%}{%- assign purl = s.url -%}{%- endif -%}{%- endfor -%}
+        <tr><td class="n">{{ r[0] }}</td><td>{% if purl != "" %}<a href="{{ purl | relative_url }}">{{ r[1] }} {{ r[2] }}</a>{% else %}{{ r[1] }} {{ r[2] }}{% endif %}</td><td>{{ r[3] | default: "In attesa di inquadramento" }}</td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  <script>window.REGISTRO={{ site.data.registro | jsonify }};window.PROFILI={ {%- for s in site.soci -%}{%- unless s.esempio -%}"{{ s.tessera }}":"{{ s.url | relative_url }}",{%- endunless -%}{%- endfor -%}"_":""};</script>
+</section>
+
+<section id="verifica">
+  <h2>Come leggere il registro</h2>
+  <div class="prose">
+    <p>Ogni socio ha un numero di tessera, che deve indicare nei documenti e nelle comunicazioni con i clienti insieme al riferimento alla legge 4/2013. Se un professionista dichiara di essere socio AIAIG, qui puoi controllarlo.</p>
+    <p>Il livello professionale, junior, senior o intelligence manager, è assegnato in base a titoli ed esperienza verificati. Trovi i requisiti di ciascun livello nella pagina <a href="{{ '/associazione/#livelli' | relative_url }}">dell'associazione</a>.</p>
+    <p>Su richiesta, AIAIG rilascia ai soci un'attestazione di qualità ai sensi dell'articolo 7 della legge 4/2013, valida per il periodo di iscrizione.</p>
+  </div>
+  <div class="callout" style="--c:var(--rosso)"><p><strong>Qualcosa non torna?</strong> Se un professionista si presenta come socio e non compare nel registro, o se hai un problema con un servizio ricevuto, scrivi allo <a href="{{ '/sportello/' | relative_url }}">Sportello del cittadino</a>.</p></div>
+</section>
+
+<section id="pubblica">
+  <h2>Pubblica il tuo profilo</h2>
+  <div class="prose">
+    <p>Se sei socio puoi pubblicare un profilo professionale con competenze, aree, lingue e disponibilità. È facoltativo: lo pubblichiamo solo su tua richiesta, dopo una revisione del Consiglio Direttivo, e puoi chiederne la modifica o la rimozione in qualunque momento.</p>
+  </div>
+  <a class="btn" href="{{ '/analisti/il-tuo-profilo/' | relative_url }}">Pubblica il tuo profilo</a>
+</section>

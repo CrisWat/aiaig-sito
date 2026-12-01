@@ -1,0 +1,168 @@
+---
+layout: page
+permalink: /analisti/il-tuo-profilo/
+title: Pubblica il tuo profilo
+section: analisti
+parent: { label: Analisti, url: /analisti/ }
+intro: "Riservato ai soci. Compila la richiesta online, scarica il PDF già compilato, firmalo e invialo alla segreteria: dopo la revisione del Consiglio Direttivo il profilo compare nella sezione Analisti."
+description: "Modulo per i soci AIAIG che vogliono pubblicare il proprio profilo professionale sul sito."
+---
+{%- assign V = site.data.vocabolari -%}
+<section>
+  <div class="prose">
+    <p>Il profilo è facoltativo. Livello professionale e numero di tessera sono presi dal registro dei soci. Ecco come funziona:</p>
+    <ol>
+      <li>Compila la richiesta e premi <strong>Scarica il PDF compilato</strong>.</li>
+      <li>Firma il PDF a mano e invialo a <strong>{{ site.email.segreteria }}</strong> con la copia di un documento d'identità valido e con la foto, se la vuoi nel profilo.</li>
+      <li>La segreteria controlla i tuoi dati nel libro dei soci, il Consiglio Direttivo rivede il profilo e la segreteria lo pubblica. Se serve qualche modifica ti scriviamo.</li>
+    </ol>
+    <p>Per cambiare o togliere il profilo in seguito basta scrivere alla segreteria.</p>
+  </div>
+
+  <form class="pf" id="modulo-online" novalidate
+        data-tipo="profilo"
+        data-titolo="Profilo del socio AIAIG"
+        data-endpoint="{{ site.moduli_endpoint }}"
+        data-modello="{{ site.moduloProfilo | relative_url }}">
+
+    <fieldset>
+      <legend>Dati del socio</legend>
+      <div class="row3">
+        <div><label class="f" for="nome">Nome</label><input type="text" id="nome" name="nome" data-col="nome" required autocomplete="given-name"><p class="err" data-err="nome"></p></div>
+        <div><label class="f" for="cognome">Cognome</label><input type="text" id="cognome" name="cognome" data-col="cognome" required autocomplete="family-name"><p class="err" data-err="cognome"></p></div>
+        <div><label class="f" for="tessera">Numero di tessera</label><input type="text" id="tessera" name="tessera" data-col="tessera" required inputmode="numeric" maxlength="5"><p class="err" data-err="tessera"></p></div>
+      </div>
+      <p class="hint">Questi recapiti servono solo alla segreteria e non vengono pubblicati.</p>
+      <div class="row2">
+        <div><label class="f" for="email">Email</label><input type="email" id="email" name="email" data-col="email" required autocomplete="email"><p class="err" data-err="email"></p></div>
+        <div><label class="f" for="telefono">Telefono</label><input type="tel" id="telefono" name="telefono" data-col="telefono" autocomplete="tel"><p class="err" data-err="telefono"></p></div>
+      </div>
+      <div class="trap" aria-hidden="true"><label for="sito_web">Non compilare questo campo</label><input type="text" id="sito_web" name="sito_web" tabindex="-1" autocomplete="off"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Di cosa ti occupi</legend>
+      <div class="row2">
+        <div>
+          <label class="f" for="titolo">In una riga</label>
+          <input type="text" id="titolo" name="titolo" data-col="titolo" required maxlength="{{ V.limiti.titolo }}" placeholder="Analisi del rischio Paese e OSINT per le imprese">
+          <p class="count" data-conta="titolo"></p><p class="err" data-err="titolo"></p>
+        </div>
+        <div><label class="f" for="citta">Città in cui lavori</label><input type="text" id="citta" name="citta" data-col="citta"></div>
+      </div>
+      <label class="f" for="presentazione">Presentazione</label>
+      <p class="hint">Esperienza, settori in cui lavori, tipo di incarichi che segui. Niente informazioni riservate su clienti o incarichi.</p>
+      <textarea id="presentazione" name="presentazione" data-col="presentazione" required minlength="80" maxlength="{{ V.limiti.presentazione }}" style="min-height:170px"></textarea>
+      <p class="count" data-conta="presentazione"></p><p class="err" data-err="presentazione"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Competenze</legend>
+      <p class="hint">Almeno una, fino a {{ V.limiti.competenze }}. Usiamo un elenco comune perché la ricerca funzioni per tutti.</p>
+      <div class="checks" data-gruppo="competenze" data-max="{{ V.limiti.competenze }}" data-min="1">{% for c in V.competenze %}<label><input type="checkbox" name="competenze" value="{{ c }}"> {{ c }}</label>{% endfor %}</div>
+      <p class="err" data-err="competenze"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Aree geografiche</legend>
+      <p class="hint">Fino a {{ V.limiti.aree }}.</p>
+      <div class="checks" data-gruppo="aree" data-max="{{ V.limiti.aree }}">{% for a in V.aree %}<label><input type="checkbox" name="aree" value="{{ a }}"> {{ a }}</label>{% endfor %}</div>
+      <p class="err" data-err="aree"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Lingue di lavoro</legend>
+      <p class="hint">Fino a {{ V.limiti.lingue }}, oltre all'italiano.</p>
+      {%- for i in (1..V.limiti.lingue) %}
+      <div class="lrow">
+        <label class="sr-only" for="lingua-{{ i }}">Lingua {{ i }}</label>
+        <select class="l-lingua" id="lingua-{{ i }}"><option value="">Lingua</option>{% for l in V.lingue %}<option>{{ l }}</option>{% endfor %}</select>
+        <label class="sr-only" for="livello-{{ i }}">Livello lingua {{ i }}</label>
+        <select class="l-livello" id="livello-{{ i }}">{% for lv in V.livelliLingua %}<option>{{ lv }}</option>{% endfor %}</select>
+      </div>
+      {%- endfor %}
+    </fieldset>
+
+    <fieldset>
+      <legend>Disponibile per</legend>
+      <div class="checks" data-gruppo="disponibilita">{% for d in V.disponibilita %}<label><input type="checkbox" name="disponibilita" value="{{ d }}"> {{ d }}</label>{% endfor %}</div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Contatti e foto nel profilo</legend>
+      <div class="row2">
+        <div>
+          <label class="f" for="email_pubblica">Email da mostrare nel profilo</label>
+          <input type="email" id="email_pubblica" name="email_pubblica" data-col="email_pubblica" required>
+          <p class="hint" style="margin-top:6px">Visibile a chi visita il sito. Può essere diversa da quella per la segreteria.</p>
+          <p class="err" data-err="email_pubblica"></p>
+        </div>
+        <div>
+          <label class="f" for="linkedin">Profilo LinkedIn</label>
+          <input type="url" id="linkedin" name="linkedin" data-col="linkedin" placeholder="https://www.linkedin.com/in/...">
+          <p class="err" data-err="linkedin"></p>
+        </div>
+      </div>
+      <p class="sub">Foto</p>
+      <div class="opts">
+        <label><input type="radio" name="foto" value="foto_0" data-col="foto" data-label="Sì" data-allega="allegati_0" data-allega-label="Foto" required> Sì, la invio con il modulo firmato: JPG o PNG, almeno 400 × 400 pixel, con il volto ben visibile</label>
+        <label><input type="radio" name="foto" value="foto_1" data-col="foto" data-label="No" required> No: il profilo mostra le mie iniziali</label>
+      </div>
+      <p class="err" data-err="foto"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Chiedo la pubblicazione del mio profilo sul sito di AIAIG e dichiaro</legend>
+      <div class="dich">
+        <label><input type="checkbox" name="dichiarazioni_0" required> di essere socio di AIAIG in regola con il versamento della quota associativa;</label>
+        <label><input type="checkbox" name="dichiarazioni_1" required> che le informazioni del profilo sono veritiere, aggiornate e documentabili, e di assumermi ogni responsabilità per il loro contenuto;</label>
+        <label><input type="checkbox" name="dichiarazioni_2" required> che il profilo rispetta il codice etico e di condotta: non contiene informazioni riservate su clienti o incarichi, dati personali di terzi, contenuti offensivi o messaggi pubblicitari ingannevoli;</label>
+        <label><input type="checkbox" name="dichiarazioni_3" required> che la foto eventualmente inviata mi ritrae e che ne posso disporre liberamente, senza violare diritti di terzi;</label>
+        <label><input type="checkbox" name="dichiarazioni_4" required> di sapere che il profilo non è una certificazione e che AIAIG non è parte dei rapporti professionali che ne possono nascere;</label>
+        <label><input type="checkbox" name="dichiarazioni_5" required> di accettare che il Consiglio Direttivo possa chiedere modifiche o non pubblicare contenuti non coerenti con lo Statuto e con il codice etico, e che la richiesta non dà diritto alla pubblicazione;</label>
+        <label><input type="checkbox" name="dichiarazioni_6" required> di impegnarmi a comunicare alla segreteria ogni variazione, e di sapere che il profilo è rimosso se perdo la qualità di socio o se ne chiedo la cancellazione.</label>
+      </div>
+      <p class="err" data-err="dichiarazioni_0"></p><p class="err" data-err="dichiarazioni_1"></p><p class="err" data-err="dichiarazioni_2"></p>
+      <p class="err" data-err="dichiarazioni_3"></p><p class="err" data-err="dichiarazioni_4"></p><p class="err" data-err="dichiarazioni_5"></p>
+      <p class="err" data-err="dichiarazioni_6"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Firma e allegati</legend>
+      <p class="hint">Il modulo va firmato a mano: stampa il PDF, firmalo e scansionalo, oppure fotografalo in modo leggibile. La firma digitale non è accettata. Al PDF firmato dovrai allegare:</p>
+      <p class="fixed" data-sempre data-pdf="allegati_1" data-col="allegati" data-label="Documento d'identità">Copia di un documento d'identità valido</p>
+      <p class="hint">e la foto, se hai scelto di averla nel profilo.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Privacy</legend>
+      <p class="hint">Leggi l'informativa sul trattamento dei dati personali nell'ultima pagina del <a href="{{ site.moduloProfilo | relative_url }}">modulo</a>. Il profilo pubblicato è visibile a chiunque e può essere indicizzato dai motori di ricerca. I dati che inserisci qui vengono registrati dall'associazione quando scarichi il PDF.</p>
+      <p class="sub">Pubblicazione sul sito dei contenuti del profilo, compresa l'email indicata</p>
+      <div class="opts">
+        <label><input type="radio" name="consenso_pubblicazione" value="consenso_pubblicazione_0" data-col="consenso_pubblicazione" data-label="Sì" required> Esprimo il consenso</label>
+        <label><input type="radio" name="consenso_pubblicazione" value="consenso_pubblicazione_1" data-col="consenso_pubblicazione" data-label="No" required data-blocca="Senza questo consenso non possiamo pubblicare il profilo."> Non esprimo il consenso</label>
+      </div>
+      <p class="err" data-err="consenso_pubblicazione"></p>
+      <p class="sub">Pubblicazione della mia foto nel profilo</p>
+      <div class="opts">
+        <label><input type="radio" name="consenso_foto" value="consenso_foto_0" data-col="consenso_foto" data-label="Sì" required> Esprimo il consenso</label>
+        <label><input type="radio" name="consenso_foto" value="consenso_foto_1" data-col="consenso_foto" data-label="No" required data-richiede="foto=foto_1" data-richiede-msg="Hai scelto di inviare la foto: per pubblicarla serve il consenso. Altrimenti scegli «No» alla voce Foto."> Non esprimo il consenso</label>
+      </div>
+      <p class="err" data-err="consenso_foto"></p>
+      <label class="f" for="luogo">Luogo in cui compili il modulo</label>
+      <input type="text" id="luogo" name="luogo" data-col="luogo" required style="max-width:360px">
+      <p class="hint" style="margin-top:6px">La data di oggi viene inserita automaticamente.</p>
+      <p class="err" data-err="luogo"></p>
+    </fieldset>
+
+    <button class="btn" type="submit" data-col="invio">Scarica il PDF compilato</button>
+    <p class="err" data-err="invio"></p>
+  </form>
+
+  {% include modulo-esito.html dopo="Allega la foto, se l'hai scelta. Il pulsante qui sotto prepara il messaggio con il testo del profilo già pronto per la segreteria: aggiungi gli allegati e invialo. Ti scriviamo quando il profilo è pubblicato o se serve qualche modifica." %}
+
+  <p class="note" style="margin-top:40px">Preferisci compilare a mano? Scarica il <a href="{{ site.moduloProfilo | relative_url }}">modulo in PDF</a>.</p>
+</section>
+
+<script src="{{ '/assets/js/vendor/pdf-lib.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/moduli.js' | relative_url }}"></script>

@@ -1,0 +1,79 @@
+---
+layout: page
+permalink: /diventa-socio/
+title: Diventa socio
+section: socio
+intro: "Se lavori nell'analisi di intelligence o geopolitica, AIAIG verifica e riconosce le tue competenze e ti accompagna nell'aggiornamento professionale."
+description: "Come associarsi ad AIAIG: requisiti, livelli professionali, esame di verifica delle competenze, procedura, quota e obblighi dei soci."
+toc:
+  - { id: requisiti, label: "Requisiti" }
+  - { id: verifica, label: "Verifica delle competenze" }
+  - { id: esame, label: "L'esame" }
+  - { id: procedura, label: "Come fare domanda" }
+  - { id: quota, label: "Quota e obblighi" }
+  - { id: nextgen, label: "Se non hai i requisiti" }
+---
+<section id="requisiti">
+  <h2>Requisiti</h2>
+  <p class="lead">Serve uno di questi due percorsi, oltre alle conoscenze indicate dal Comitato Scientifico.</p>
+  <div class="cols2">
+    <div class="box"><h3>Con la laurea</h3><p>Laurea triennale e almeno un anno di attività nel settore dell'intelligence e della geopolitica, anche senza contratto di lavoro.</p><p class="note">Non è richiesta una classe di laurea specifica: per esempio relazioni internazionali, scienze politiche, comunicazione, lingue, giurisprudenza, economia, storia, antropologia.</p></div>
+    <div class="box"><h3>Con il diploma</h3><p>Diploma di maturità e almeno tre anni di attività nel settore con contratto di lavoro.</p></div>
+  </div>
+  <div class="prose" style="margin-top:28px">
+    <p>In base a titoli ed esperienza sarai inquadrato come <a href="{{ '/associazione/#livelli' | relative_url }}">analista junior, analista senior o intelligence manager</a>.</p>
+  </div>
+</section>
+
+<section id="verifica">
+  <h2>Verifica delle competenze</h2>
+  <div class="cols2">
+    <div class="box"><h3>Esame AIAIG</h3><p>Si tiene ogni trimestre: una preselezione e una prova scritta, poi un orale con colloquio e presentazione di un elaborato di analisi.</p><a href="#esame">Dettagli sull'esame</a></div>
+    <div class="box"><h3>Corso accreditato</h3><p>In alternativa, almeno 24 ore di formazione accreditata da AIAIG completate con esito positivo, come <a href="{{ '/istar/' | relative_url }}">Campo ISTAR</a> o il diploma di DOMìNI.</p><a href="{{ '/formazione/#corsi' | relative_url }}">Corsi accreditati</a></div>
+  </div>
+</section>
+
+<section id="esame">
+  <h2>L'esame</h2>
+  <div class="prose">
+    <p>L'esame verifica conoscenze, competenze e abilità di analista e intelligence manager, secondo principi didattici basati sugli standard IAFIE adattati al contesto italiano. Ci si può preparare nel modo che si preferisce: il Comitato Scientifico mette a disposizione programma e bibliografia.</p>
+    <ul>
+      <li><strong>Prove:</strong> preselezione e scritto nello stesso giorno, poi l'orale con colloquio e presentazione di un elaborato di analisi.</li>
+      <li><strong>Frequenza:</strong> una sessione ogni trimestre; date e scadenze sono pubblicate nel bando di ciascuna sessione.</li>
+      <li><strong>Costo:</strong> diritti di segreteria di {{ site.costoEsame }}.</li>
+      <li><strong>Iscrizione:</strong> modulo e documenti richiesti a <a href="mailto:{{ site.email.segreteria }}">{{ site.email.segreteria }}</a> entro la scadenza del bando.</li>
+    </ul>
+  </div>
+  <h3>Documenti per l'esame</h3>
+  <ul class="docs">
+    {%- for d in site.data.esame %}<li><a href="{{ d.url }}"><span>{{ d.titolo }}</span><span class="t">PDF</span></a></li>{% endfor %}
+  </ul>
+</section>
+
+<section id="procedura">
+  <h2>Come fare domanda</h2>
+  <p><a class="btn" href="{{ '/diventa-socio/richiesta/' | relative_url }}">Compila la richiesta online</a></p>
+  <ol class="steps">
+    <li><div><strong>Compila la richiesta online</strong><p>Con il <a href="{{ '/diventa-socio/richiesta/' | relative_url }}">modulo online</a> ottieni il PDF già compilato. Se preferisci, puoi usare il <a href="{{ site.moduloAdesione | relative_url }}">modulo in PDF</a> e compilarlo a mano.</p></div></li>
+    <li><div><strong>Firma e invia</strong><p>A <a href="mailto:{{ site.email.segreteria }}">{{ site.email.segreteria }}</a>, firmata a mano, insieme al curriculum vitae e alla copia di un documento d'identità valido.</p></div></li>
+    <li><div><strong>Valutazione</strong><p>Il Consiglio Direttivo verifica i requisiti previsti dall'articolo 3 dello statuto, sulla base delle valutazioni del Comitato Scientifico.</p></div></li>
+    <li><div><strong>Versa la quota</strong><p>Se la domanda è accolta ricevi una email con le indicazioni per il pagamento.</p></div></li>
+    <li><div><strong>Ricevi la tessera</strong><p>Verificato il pagamento, ricevi la tessera con il tuo numero di iscrizione e compari nel registro dei soci.</p></div></li>
+  </ol>
+</section>
+
+<section id="quota">
+  <h2>Quota e obblighi</h2>
+  <div class="cols2">
+    <div class="box"><h3>{{ site.quota }} l'anno</h3><p>Quota sociale annuale, da versare entro il {{ site.scadenzaQuota }}.</p></div>
+    <div class="box"><h3>60 crediti in tre anni</h3><p>Formazione continua obbligatoria, con eventi, corsi, pubblicazioni e attività professionale.</p></div>
+  </div>
+  <div class="prose" style="margin-top:28px">
+    <p>Il socio rispetta lo statuto e il <a href="{{ '/associazione/#codice-etico' | relative_url }}">codice etico</a>, e nei documenti e nelle comunicazioni con i clienti dichiara la propria appartenenza ad AIAIG, il numero di iscrizione e il riferimento alla legge 4/2013. Su richiesta può ottenere l'attestazione di qualità prevista dalla stessa legge.</p>
+  </div>
+</section>
+
+<section id="nextgen">
+  <h2>Se non hai ancora i requisiti</h2>
+  <div class="callout" style="--c:var(--rosso)"><p>Con <a href="{{ '/nextgen/' | relative_url }}">NextGen</a> puoi iniziare un percorso guidato con formazione, un mentor e una prima analisi da portare in revisione. Se sei studente universitario, laureando o laureato, candidati dallo stesso <a href="{{ '/diventa-socio/richiesta/?percorso=nextgen' | relative_url }}">modulo online</a> scegliendo NextGen all'inizio.</p></div>
+</section>

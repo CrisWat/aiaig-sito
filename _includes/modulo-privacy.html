@@ -1,0 +1,23 @@
+<fieldset>
+  <legend>Privacy</legend>
+  <p class="hint">{% if include.informativa %}{{ include.informativa }}{% else %}Leggi l'informativa sul trattamento dei dati personali, che trovi nell'ultima pagina del <a href="{{ include.modello | relative_url }}">modulo</a>.{% endif %} I dati che inserisci qui vengono registrati dall'associazione quando scarichi il PDF.</p>
+  <p class="sub">Trattamento dei dati personali, comprese le categorie particolari</p>
+  <div class="opts">
+    <label><input type="radio" name="consenso_trattamento" value="consenso_trattamento_0" data-col="consenso_trattamento" data-label="Sì" required> Esprimo il consenso</label>
+    <label><input type="radio" name="consenso_trattamento" value="consenso_trattamento_1" data-col="consenso_trattamento" data-label="No" required> Non esprimo il consenso</label>
+  </div>
+  <p class="err" data-err="consenso_trattamento"></p>
+  <p class="sub">Comunicazione dei dati a enti pubblici e società private per le finalità indicate</p>
+  <div class="opts">
+    <label><input type="radio" name="consenso_comunicazione" value="consenso_comunicazione_0" data-col="consenso_comunicazione" data-label="Sì" required> Esprimo il consenso</label>
+    <label><input type="radio" name="consenso_comunicazione" value="consenso_comunicazione_1" data-col="consenso_comunicazione" data-label="No" required> Non esprimo il consenso</label>
+  </div>
+  <p class="err" data-err="consenso_comunicazione"></p>
+  <label class="f" for="luogo">Luogo in cui compili il modulo</label>
+  <input type="text" id="luogo" name="luogo" data-col="luogo" required style="max-width:360px">
+  <p class="hint" style="margin-top:6px">La data di oggi viene inserita automaticamente.</p>
+  <p class="err" data-err="luogo"></p>
+</fieldset>
+
+<button class="btn" type="submit" data-col="invio">Scarica il PDF compilato</button>
+<p class="err" data-err="invio"></p>

@@ -1,0 +1,10 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+Gemfile.lock
+.DS_Store
+
+# Script del Foglio Google: contiene l'elenco dei soci, non va nel repository pubblico
+google-apps-script/

@@ -1,0 +1,28 @@
+---
+layout: page
+permalink: /pubblicazioni/
+title: Pubblicazioni
+section: pubblicazioni
+intro: "Report di intelligence, paper tecnici e quaderni realizzati dai soci e con i partner di AIAIG."
+description: "Analisi, report di intelligence, paper tecnici e quaderni in partnership pubblicati da AIAIG e dai suoi soci."
+---
+<section>
+  <a class="sala-invito" href="{{ '/pubblicazioni/sala-situazioni/' | relative_url }}"><span><strong>Sala situazioni</strong>Le pubblicazioni sulla mappa, per area, tipo di prodotto, tema e anno.</span><span class="f" aria-hidden="true">→</span></a>
+  <div class="chips" role="group" aria-label="Filtra per tipo">
+    <button type="button" data-filtro="" aria-pressed="true">Tutte</button>
+    {%- for t in site.data.tipi %}<button type="button" data-filtro="{{ t[0] }}" aria-pressed="false">{{ t[1].label }}</button>{% endfor %}
+  </div>
+  <ul class="pubs" id="pubs">
+    {%- for p in site.data.pubblicazioni %}
+    <li class="pub" id="{{ p.titolo | slugify }}" data-tipo="{{ p.tipo }}" style="--c:{{ site.data.tipi[p.tipo].c }}">
+      <div>
+        <span class="k">{{ site.data.tipi[p.tipo].label }}</span>
+        <h3>{{ p.titolo }}</h3>
+        {% if p.autore or p.anno %}<div class="m">{{ p.autore }}{% if p.autore and p.anno %} · {% endif %}{{ p.anno }}</div>{% endif %}
+      </div>
+      {% if p.url %}<a class="btn ol" href="{{ p.url }}" target="_blank" rel="noopener">Leggi<span class="sr-only"> (si apre in una nuova scheda)</span></a>{% else %}<span class="na">Documento in aggiornamento</span>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+  <div class="callout" style="--c:var(--verde);margin-top:48px"><p><strong>Sei socio e vuoi pubblicare un'analisi?</strong> Scrivi a <a href="mailto:{{ site.email.segreteria }}">{{ site.email.segreteria }}</a>. I lavori pubblicati con revisione valgono 3 crediti di formazione.</p></div>
+</section>

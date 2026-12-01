@@ -1,0 +1,115 @@
+---
+layout: page
+permalink: /istar/
+title: Campo ISTAR
+section: formazione
+parent: { label: Formazione, url: /formazione/ }
+intro: "L'attività addestrativa annuale di AIAIG: lezioni online con i docenti, poi cinque giorni sul campo. Per chi lavora all'estero, nelle aree di crisi, ed è aperta anche a chi non è socio."
+description: "Campo ISTAR, l'attività addestrativa annuale di AIAIG per civili che lavorano in aree di crisi: programma, istruttori, come partecipare, crediti e attestato."
+toc:
+  - { id: che-cos-e, label: "Che cos'è" }
+  - { id: destinatari, label: "A chi si rivolge" }
+  - { id: come-funziona, label: "Come funziona" }
+  - { id: programma, label: "Programma" }
+  - { id: istruttori, label: "Istruttori" }
+  - { id: partecipare, label: "Come partecipare" }
+  - { id: edizioni, label: "Edizioni e partner" }
+---
+{%- assign I = site.data.istar -%}
+<section id="che-cos-e">
+  <dl class="istar-breve">
+    <div><dt>Sul campo</dt><dd>5 giorni</dd></div>
+    <div><dt>Lezioni online in diretta</dt><dd>42 ore</dd></div>
+    <div><dt>Per la formazione continua</dt><dd>{{ I.crediti }} crediti</dd></div>
+    <div><dt>Chi può partecipare</dt><dd>Soci e non soci</dd></div>
+  </dl>
+
+  <div class="callout" style="--c:var(--verde)">
+    <p><strong>Prossima edizione.</strong> {{ I.prossima }} Per essere avvisato quando si aprono le iscrizioni, scrivi a <a href="mailto:{{ I.email }}?subject=Campo%20ISTAR%3A%20avvisami">{{ I.email }}</a>.</p>
+  </div>
+
+  <h2>Che cos'è</h2>
+  <div class="prose">
+    <p>Campo ISTAR è l'attività addestrativa annuale di AIAIG. Prende il nome da <em>intelligence, surveillance, target acquisition and reconnaissance</em> e porta dalla pratica militare le competenze che servono ai civili mandati a lavorare all'estero, soprattutto nelle aree di crisi.</p>
+    <p>Al centro ci sono la gestione delle informazioni, la raccolta e l'analisi dei dati, la valutazione delle vulnerabilità e della probabilità dei rischi, la progettazione delle misure di sicurezza. Gli istruttori sono esperti di sicurezza con esperienza nelle Forze armate e nei teatri operativi, dal Sudan all'Iraq all'Afghanistan.</p>
+    <p>Non è un addestramento militare: è pensato per civili che possono trovarsi a lavorare in aree a rischio medio e alto, dove non sempre si può contare su un supporto a distanza o sulle sole fonti aperte.</p>
+    <p><a href="{{ I.video }}" rel="noopener">Guarda il video di presentazione</a> (YouTube).</p>
+  </div>
+</section>
+
+<section id="destinatari">
+  <h2>A chi si rivolge</h2>
+  <ul class="istar-lista">
+    {%- for d in I.destinatari %}<li>{{ d }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section id="come-funziona">
+  <h2>Come funziona</h2>
+  <ol class="steps">
+    <li><div><strong>Lezioni online</strong><p>Nelle settimane prima del campo, 42 ore di lezioni in diretta con i docenti, per arrivare con le basi comuni di intelligence, OSINT e sicurezza.</p></div></li>
+    <li><div><strong>Cinque giorni sul campo</strong><p>Attività pratica e teorica intensiva, da soli e in squadra, con una simulazione realistica che presenta più difficoltà e mette le squadre in competizione.</p></div></li>
+    <li><div><strong>Valutazione e attestato</strong><p>A tutti i partecipanti va l'attestato di partecipazione. Con una valutazione positiva i soci maturano i crediti di formazione e chi non è socio può usare il campo come verifica delle competenze per associarsi.</p></div></li>
+  </ol>
+</section>
+
+<section id="programma">
+  <h2>Programma</h2>
+  <div class="prose"><p>I temi dell'edizione 2024:</p></div>
+  <ul class="istar-lista">
+    {%- for t in I.temi %}<li>{{ t }}</li>{% endfor %}
+  </ul>
+  <h3>Le lezioni online dell'edizione 2024</h3>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th scope="col">Lezione</th><th scope="col" class="n">Ore</th><th scope="col">Docente</th><th scope="col">Quando</th></tr></thead>
+    <tbody>{%- for c in I.lezioni %}<tr><td>{{ c.titolo }}</td><td class="n">{{ c.ore }}</td><td>{{ c.docente }}</td><td>{{ c.quando }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+
+<section id="istruttori">
+  <h2>Istruttori</h2>
+  <div class="people">
+    {%- for p in I.istruttori %}{% include persona.html p=p %}{% endfor %}
+  </div>
+</section>
+
+<section id="partecipare">
+  <h2>Come partecipare</h2>
+  <div class="cols2">
+    <div class="box">
+      <h3>Requisiti</h3>
+      <ul class="istar-lista compatta">{%- for r in I.requisiti %}<li>{{ r }}</li>{% endfor %}</ul>
+    </div>
+    <div class="box">
+      <h3>La quota comprende</h3>
+      <ul class="istar-lista compatta">{%- for r in I.incluso %}<li>{{ r }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+  <div class="prose" style="margin-top:28px">
+    <p>Ci si iscrive con il modulo online, accettando il regolamento dell'edizione, e versando la quota con bonifico. L'iscrizione è definitiva solo dopo il pagamento e i posti sono limitati. In caso di rinuncia, la parte di quota trattenuta cresce con l'avvicinarsi del campo: i dettagli sono nel regolamento di ogni edizione.</p>
+  </div>
+  <h3>Le quote dell'edizione 2024</h3>
+  <p class="note">Indicative: le quote della prossima edizione saranno pubblicate con le iscrizioni.</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th scope="col">Quota</th><th scope="col" class="n">Importo</th><th scope="col">Pagamento</th></tr></thead>
+    <tbody>{%- for q in I.quote2024 %}<tr><td>{{ q.voce }}</td><td class="n">{{ q.importo }}</td><td>{{ q.nota }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <h3>Attestato e crediti</h3>
+  <div class="prose">
+    <p>Tutti ricevono l'attestato di partecipazione. Per i soci il campo vale {{ I.crediti }} crediti di formazione continua, come indica la <a href="{{ '/formazione/' | relative_url }}#crediti">tabella dei crediti</a>. Campo ISTAR è un <a href="{{ '/formazione/' | relative_url }}#corsi">corso accreditato</a>: chi non è socio e ottiene una valutazione positiva può chiedere di associarsi senza sostenere l'esame, se ha i <a href="{{ '/diventa-socio/' | relative_url }}#requisiti">requisiti</a> previsti dallo Statuto.</p>
+  </div>
+</section>
+
+<section id="edizioni">
+  <h2>Edizioni e partner</h2>
+  <ul class="istar-edizioni">
+    {%- for e in I.edizioni %}<li><span class="anno">{{ e.anno }}</span><span>{{ e.testo }}</span></li>{% endfor %}
+  </ul>
+  <h3>Hanno collaborato all'edizione 2024</h3>
+  <div class="partners">
+    {%- for p in I.partner %}
+    <div class="partner"><strong>{{ p.nome }}</strong><a href="{{ p.url }}" rel="noopener">Sito web</a></div>
+    {%- endfor %}
+  </div>
+  <div class="callout" style="--c:var(--verde)"><p>Per informazioni sul campo: <a href="mailto:{{ I.email }}">{{ I.email }}</a>.</p></div>
+</section>

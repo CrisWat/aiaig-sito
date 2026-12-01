@@ -1,0 +1,59 @@
+{
+  "competenze": [
+    "Analisi strategica",
+    "Analisi geopolitica",
+    "Rischio Paese",
+    "Corporate intelligence",
+    "Due diligence e compliance",
+    "Intelligence economica",
+    "OSINT",
+    "SOCMINT",
+    "GEOINT e analisi di immagini",
+    "HUMINT",
+    "Cyber threat intelligence",
+    "Disinformazione e operazioni informative",
+    "Terrorismo ed estremismi",
+    "Sicurezza e travel security",
+    "Analisi di scenario e foresight",
+    "Wargaming",
+    "Supply chain e materie prime",
+    "Energia",
+    "Spazio e difesa",
+    "Tecniche di analisi strutturata"
+  ],
+  "aree": [
+    "Italia",
+    "Europa occidentale",
+    "Europa orientale e Russia",
+    "Balcani",
+    "Mediterraneo",
+    "Medio Oriente",
+    "Nord Africa",
+    "Sahel e Africa occidentale",
+    "Corno d'Africa e Africa orientale",
+    "Africa australe",
+    "Caucaso e Asia centrale",
+    "Asia meridionale",
+    "Cina e Asia orientale",
+    "Sud-est asiatico",
+    "Indo-Pacifico",
+    "America settentrionale",
+    "America latina",
+    "Artico",
+    "Temi globali"
+  ],
+  "lingue": [
+    "Inglese", "Francese", "Spagnolo", "Tedesco", "Portoghese", "Russo", "Ucraino",
+    "Arabo", "Farsi", "Turco", "Ebraico", "Cinese", "Giapponese", "Coreano",
+    "Hindi", "Serbo-croato", "Albanese", "Polacco", "Altra"
+  ],
+  "livelliLingua": ["Madrelingua", "C2", "C1", "B2", "B1", "A2"],
+  "disponibilita": [
+    "Consulenza e incarichi",
+    "Docenza e relatore",
+    "Mentor NextGen",
+    "Collaborazioni continuative",
+    "Ricerca e pubblicazioni"
+  ],
+  "limiti": { "competenze": 6, "aree": 5, "lingue": 4, "titolo": 90, "presentazione": 700 }
+}

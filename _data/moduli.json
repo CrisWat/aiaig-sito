@@ -1,0 +1,13 @@
+{
+ "adesione": {
+  "fissi": [{"pdf": "allegati_0", "label": "Curriculum vitae"}],
+  "facoltativi": [
+   {"pdf": "allegati_2", "label": "Attestati dei corsi accreditati"},
+   {"pdf": "allegati_3", "label": "Altri titoli o certificazioni utili alla valutazione"}
+  ]
+ },
+ "nextgen": {
+  "fissi": [{"pdf": "allegati_0", "label": "Curriculum vitae"}, {"pdf": "allegati_1", "label": "Lettera di motivazione, massimo una pagina"}],
+  "facoltativi": [{"pdf": "allegati_2", "label": "Certificato di iscrizione o di laurea"}]
+ }
+}

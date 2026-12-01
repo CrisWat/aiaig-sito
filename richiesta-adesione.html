@@ -1,0 +1,185 @@
+---
+layout: page
+permalink: /diventa-socio/richiesta/
+title: Richiesta di adesione
+section: socio
+parent: { label: Diventa socio, url: /diventa-socio/ }
+intro: "Un solo modulo per associarti ad AIAIG o, se non hai ancora i requisiti, per candidarti al percorso NextGen. Alla fine scarichi il PDF già compilato, lo firmi a mano e lo invii alla segreteria."
+description: "Modulo online per chiedere l'adesione ad AIAIG o candidarsi al percorso AIAIG NextGen: compila, scarica il PDF pronto da firmare e invialo alla segreteria."
+---
+{%- assign ng_aperte = site.nextgen_candidature_aperte -%}
+<section>
+  <div class="prose">
+    <p>Prima di iniziare tieni a portata di mano il codice fiscale e i dati del tuo titolo di studio o del corso universitario che frequenti.</p>
+  </div>
+
+  <form class="pf" id="modulo-online" novalidate
+        data-tipo="adesione"
+        data-titolo="Richiesta di adesione AIAIG"
+        data-endpoint="{{ site.moduli_endpoint }}"
+        data-modello="{{ site.moduloAdesione | relative_url }}">
+
+    <fieldset>
+      <legend>Che cosa vuoi fare</legend>
+      <p class="hint">Per associarti servono una laurea e almeno un anno di attività nel settore dell'intelligence e della geopolitica, anche senza contratto, oppure un diploma e almeno tre anni di attività con contratto di lavoro. I dettagli sono nella pagina <a href="{{ '/diventa-socio/' | relative_url }}#requisiti">Diventa socio</a>.</p>
+      <div class="opts opts-col">
+        <label><input type="radio" name="percorso" value="socio" required data-tipo="adesione" data-titolo="Richiesta di adesione AIAIG" data-modello="{{ site.moduloAdesione | relative_url }}"> <span>Ho i requisiti e chiedo di diventare socio di AIAIG</span></label>
+        <label><input type="radio" name="percorso" value="nextgen" required data-tipo="nextgen" data-titolo="Candidatura AIAIG NextGen" data-modello="{{ site.moduloNextGen | relative_url }}"> <span>Non ho ancora i requisiti, sono studente universitario, laureando o laureato, e mi candido al percorso <a href="{{ '/nextgen/' | relative_url }}">AIAIG NextGen</a></span></label>
+        <label><input type="radio" name="percorso" value="nessuno" required> <span>Non ho ancora i requisiti e non frequento l'università</span></label>
+      </div>
+      <p class="err" data-err="percorso"></p>
+    </fieldset>
+
+    <div data-se="percorso=nessuno">
+      <div class="callout" style="--c:var(--rosso)"><p>Per ora non puoi associarti né candidarti a NextGen, che è riservato a studenti universitari, laureandi e laureati. Puoi seguire gli <a href="{{ '/formazione/' | relative_url }}">eventi e i corsi aperti</a> e maturare esperienza nel settore. Per un consiglio sul tuo caso scrivi a <a href="mailto:{{ site.email.segreteria }}?subject=Requisiti%20per%20associarsi">{{ site.email.segreteria }}</a>.</p></div>
+    </div>
+    {%- unless ng_aperte %}
+    <div data-se="percorso=nextgen">
+      <div class="callout" style="--c:var(--rosso)"><p>In questo momento le candidature a NextGen sono chiuse. Il bando, con posti e scadenze, viene pubblicato nella pagina <a href="{{ '/nextgen/' | relative_url }}#candidature">NextGen</a>. Per essere avvisato scrivi a <a href="mailto:{{ site.email.segreteria }}?subject=NextGen">{{ site.email.segreteria }}</a>.</p></div>
+    </div>
+    {%- endunless %}
+
+    <div data-se="percorso={% if ng_aperte %}socio|nextgen{% else %}socio{% endif %}">
+    {% include modulo-dati-personali.html %}
+
+    <div data-se="percorso=socio">
+      <fieldset>
+        <legend>Requisiti professionali</legend>
+        <p class="hint">Le dichiarazioni di questa sezione hanno valore di autocertificazione ai sensi degli articoli 46 e 47 del D.P.R. 445/2000: le dichiarazioni mendaci sono punite dall'articolo 76.</p>
+        <p class="sub">Titolo di studio</p>
+        <div class="opts">
+          <label><input type="radio" name="titolo" value="titolo_0" data-col="titolo" data-label="Laurea" required> Laurea (triennale, magistrale o a ciclo unico)</label>
+          <label><input type="radio" name="titolo" value="titolo_1" data-col="titolo" data-label="Diploma" required> Diploma di scuola secondaria superiore</label>
+        </div>
+        <p class="err" data-err="titolo"></p>
+        <div class="row2">
+          <div><label class="f" for="titolo_denominazione">Denominazione del titolo</label><input type="text" id="titolo_denominazione" name="titolo_denominazione" data-col="titolo_denominazione" required><p class="err" data-err="titolo_denominazione"></p></div>
+          <div><label class="f" for="titolo_data">Data di conseguimento</label><input type="date" id="titolo_data" name="titolo_data" data-col="titolo_data" required><p class="err" data-err="titolo_data"></p></div>
+        </div>
+        <label class="f" for="titolo_ente">Università o istituto</label>
+        <input type="text" id="titolo_ente" name="titolo_ente" data-col="titolo_ente" required>
+        <p class="err" data-err="titolo_ente"></p>
+
+        <p class="sub">Esperienza nel settore dell'intelligence e della geopolitica</p>
+        <div class="row3">
+          <div><label class="f" for="esperienza_anni">Anni di attività rilevante</label><input type="number" min="0" max="60" id="esperienza_anni" name="esperienza_anni" data-col="esperienza_anni" required><p class="err" data-err="esperienza_anni"></p></div>
+          <div><label class="f" for="esperienza_contratto">Di cui con contratto di lavoro</label><input type="number" min="0" max="60" id="esperienza_contratto" name="esperienza_contratto" data-col="esperienza_contratto"></div>
+          <div><label class="f" for="ruolo">Ruolo attuale</label><input type="text" id="ruolo" name="ruolo" data-col="ruolo"></div>
+        </div>
+        <label class="f" for="esperienze">Principali esperienze: ruolo, organizzazione, periodo</label>
+        <p class="hint">Bastano poche righe: il dettaglio va nel curriculum.</p>
+        <textarea id="esperienze" name="esperienze" data-col="esperienze" required maxlength="600" style="min-height:120px"></textarea>
+        <p class="err" data-err="esperienze"></p>
+
+        <p class="sub">Livello professionale per cui chiedi l'inquadramento</p>
+        <p class="hint">Decide il Consiglio Direttivo, sentito il Comitato Scientifico.</p>
+        <div class="opts">
+          <label><input type="radio" name="livello" value="livello_0" data-col="livello" data-label="Analista Junior" required> Analista junior</label>
+          <label><input type="radio" name="livello" value="livello_1" data-col="livello" data-label="Analista Senior" required> Analista senior</label>
+          <label><input type="radio" name="livello" value="livello_2" data-col="livello" data-label="Intelligence Manager" required> Intelligence manager</label>
+        </div>
+        <p class="err" data-err="livello"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Verifica delle competenze</legend>
+        <p class="sub">Ho già completato la verifica</p>
+        <div class="opts">
+          <label><input type="radio" name="verifica" value="verifica_fatta_0" data-col="verifica" data-label="Esame superato" required> Ho superato l'esame di verifica AIAIG</label>
+          <label><input type="radio" name="verifica" value="verifica_fatta_1" data-col="verifica" data-label="Corsi accreditati completati" required> Ho completato almeno 24 ore di corsi accreditati</label>
+        </div>
+        <p class="sub">Non ho ancora completato la verifica</p>
+        <div class="opts">
+          <label><input type="radio" name="verifica" value="verifica_da_fare_0" data-col="verifica" data-label="Esame da sostenere" required> Sosterrò l'esame di verifica</label>
+          <label><input type="radio" name="verifica" value="verifica_da_fare_1" data-col="verifica" data-label="Corsi accreditati in corso" required> Sto frequentando corsi accreditati</label>
+        </div>
+        <p class="err" data-err="verifica"></p>
+        <div class="cond" data-se="verifica=verifica_fatta_0"><label class="f" for="sessione_superata">Sessione d'esame superata (mese e anno)</label><input type="text" id="sessione_superata" name="sessione_superata" data-col="sessione_superata" required><p class="err" data-err="sessione_superata"></p></div>
+        <div class="cond" data-se="verifica=verifica_fatta_1"><label class="f" for="corsi_completati">Corsi accreditati completati</label><input type="text" id="corsi_completati" name="corsi_completati" data-col="corsi_completati" required><p class="hint" style="margin-top:6px">Allega gli attestati al PDF firmato.</p><p class="err" data-err="corsi_completati"></p></div>
+        <div class="cond" data-se="verifica=verifica_da_fare_0"><label class="f" for="sessione_prevista">Sessione d'esame prevista (mese e anno)</label><input type="text" id="sessione_prevista" name="sessione_prevista" data-col="sessione_prevista" required><p class="hint" style="margin-top:6px">Invia anche il <a href="{{ '/diventa-socio/' | relative_url }}#esame">modulo di iscrizione all'esame</a>. La domanda resta in sospeso fino all'esito positivo, e solo allora ti chiediamo la quota.</p><p class="err" data-err="sessione_prevista"></p></div>
+        <div class="cond" data-se="verifica=verifica_da_fare_1"><label class="f" for="corsi_in_corso">Corsi che stai frequentando e data prevista di completamento</label><input type="text" id="corsi_in_corso" name="corsi_in_corso" data-col="corsi_in_corso" required><p class="hint" style="margin-top:6px">La domanda resta in sospeso fino al completamento dei corsi, e solo allora ti chiediamo la quota.</p><p class="err" data-err="corsi_in_corso"></p></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Chiedo di diventare socio di AIAIG e dichiaro</legend>
+        <div class="dich">
+          <label><input type="checkbox" name="dichiarazioni_0" required> di voler partecipare alla vita associativa e di accettare senza riserve lo statuto, i regolamenti, le finalità e il metodo dell'associazione;</label>
+          <label><input type="checkbox" name="dichiarazioni_1" required> di accettare il codice etico e di condotta di AIAIG e di rispettarlo nell'esercizio della professione;</label>
+          <label><input type="checkbox" name="dichiarazioni_2" required> di impegnarmi nella formazione continua, maturando 60 crediti ogni tre anni secondo il regolamento;</label>
+          <label><input type="checkbox" name="dichiarazioni_3" required> di indicare, nei documenti e nelle comunicazioni con i clienti, l'appartenenza ad AIAIG, il numero di iscrizione e il riferimento alla legge 4/2013;</label>
+          <label><input type="checkbox" name="dichiarazioni_4" required> di versare la quota associativa annuale entro il {{ site.scadenzaQuota }} di ogni anno;</label>
+          <label><input type="checkbox" name="dichiarazioni_5" required> di sapere che nome, cognome, numero di tessera e livello professionale sono pubblicati nel registro dei soci sul sito di AIAIG, come previsto dalla legge 4/2013.</label>
+        </div>
+        <p class="err" data-err="dichiarazioni_0"></p><p class="err" data-err="dichiarazioni_1"></p><p class="err" data-err="dichiarazioni_2"></p>
+        <p class="err" data-err="dichiarazioni_3"></p><p class="err" data-err="dichiarazioni_4"></p><p class="err" data-err="dichiarazioni_5"></p>
+      </fieldset>
+
+    {% include modulo-allegati.html allegato_documento=1 allegati_fissi=site.data.moduli.adesione.fissi allegati_facoltativi=site.data.moduli.adesione.facoltativi %}
+    </div>
+    {%- if ng_aperte %}
+
+    <div data-se="percorso=nextgen">
+    <div class="prose" style="margin-bottom:24px"><p>Prima di candidarti leggi il <a href="{{ '/assets/documenti/AIAIG-regolamento-nextgen.pdf' | relative_url }}">regolamento AIAIG NextGen</a> e controlla la scadenza del bando nella pagina <a href="{{ '/nextgen/' | relative_url }}#candidature">NextGen</a>.</p></div>
+      <fieldset>
+        <legend>Percorso di studi</legend>
+        <p class="hint">Le dichiarazioni di questa sezione hanno valore di autocertificazione ai sensi degli articoli 46 e 47 del D.P.R. 445/2000: le dichiarazioni mendaci sono punite dall'articolo 76.</p>
+        <p class="sub">Sono</p>
+        <div class="opts">
+          <label><input type="radio" name="condizione" value="condizione_0" data-col="condizione" data-label="Studente universitario" required> Studente universitario</label>
+          <label><input type="radio" name="condizione" value="condizione_1" data-col="condizione" data-label="Laureando" required> Laureando</label>
+          <label><input type="radio" name="condizione" value="condizione_2" data-col="condizione" data-label="Laureato" required> Laureato, senza un anno di attività nel settore</label>
+        </div>
+        <p class="err" data-err="condizione"></p>
+        <div class="row2">
+          <div><label class="f" for="corso">Corso di laurea</label><input type="text" id="corso" name="corso" data-col="corso" required><p class="err" data-err="corso"></p></div>
+          <div><label class="f" for="classe">Classe di laurea</label><input type="text" id="classe" name="classe" data-col="classe" placeholder="L-36, LM-52…"></div>
+        </div>
+        <div class="row2">
+          <div><label class="f" for="universita">Università</label><input type="text" id="universita" name="universita" data-col="universita" required><p class="err" data-err="universita"></p></div>
+          <div><label class="f" for="anno_o_data">Anno di corso o data di laurea</label><input type="text" id="anno_o_data" name="anno_o_data" data-col="anno_o_data" required><p class="err" data-err="anno_o_data"></p></div>
+        </div>
+        <label class="f" for="esperienze_ng">Esperienze nel settore: tirocini, collaborazioni, attività di ricerca</label>
+        <textarea id="esperienze_ng" name="esperienze" data-col="esperienze" maxlength="600" style="min-height:110px"></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Interessi e competenze</legend>
+        <label class="f" for="temi">Temi di analisi che ti interessano</label>
+        <input type="text" id="temi" name="temi" data-col="temi" required>
+        <p class="err" data-err="temi"></p>
+        <div class="row2">
+          <div><label class="f" for="aree">Aree geografiche di interesse</label><input type="text" id="aree" name="aree" data-col="aree"></div>
+          <div><label class="f" for="lingue">Lingue conosciute e livello</label><input type="text" id="lingue" name="lingue" data-col="lingue" placeholder="Inglese C1, francese B2"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Chiedo di partecipare al percorso AIAIG NextGen e dichiaro</legend>
+        <div class="dich">
+          <label><input type="checkbox" name="dichiarazioni_0" required> di non essere socio di AIAIG e di non possedere i requisiti per associarmi previsti dall'art. 3 dello Statuto;</label>
+          <label><input type="checkbox" name="dichiarazioni_1" required> di aver letto il regolamento AIAIG NextGen e di accettarlo in ogni sua parte;</label>
+          <label><input type="checkbox" name="dichiarazioni_2" required> di sapere che la partecipazione non attribuisce la qualità di socio, né diritto di voto o altri diritti associativi;</label>
+          <label><input type="checkbox" name="dichiarazioni_3" required> di impegnarmi, se ammesso, a versare il contributo di 100 euro per ciascun anno di percorso entro quindici giorni dalla comunicazione di ammissione, sapendo che non è rimborsabile salvo che il percorso non si avvii per causa imputabile ad AIAIG;</label>
+          <label><input type="checkbox" name="dichiarazioni_4" required> di impegnarmi a rispettare i principi del codice etico e di condotta di AIAIG e la riservatezza delle informazioni ricevute durante il percorso;</label>
+          <label><input type="checkbox" name="dichiarazioni_5" required> di non usare il marchio e i loghi di AIAIG e di non presentarmi come socio o analista AIAIG;</label>
+          <label><input type="checkbox" name="dichiarazioni_6" required> di sapere che il percorso non dà diritto alla pubblicazione degli elaborati né all'ammissione in AIAIG.</label>
+        </div>
+        {%- for i in (0..6) %}<p class="err" data-err="dichiarazioni_{{ i }}"></p>{% endfor %}
+      </fieldset>
+
+    {% include modulo-allegati.html allegato_documento=3 allegati_fissi=site.data.moduli.nextgen.fissi allegati_facoltativi=site.data.moduli.nextgen.facoltativi %}
+    </div>
+    {%- endif %}
+
+    {% capture informativa %}Leggi l'informativa sul trattamento dei dati personali, che trovi nell'ultima pagina del <a href="{{ site.moduloAdesione | relative_url }}">modulo di adesione</a>{% if ng_aperte %} o del <a href="{{ site.moduloNextGen | relative_url }}">modulo di candidatura NextGen</a>{% endif %}.{% endcapture %}
+    {% include modulo-privacy.html informativa=informativa %}
+    </div>
+  </form>
+
+  {% include modulo-esito.html dopo="La segreteria ti scrive con l'esito: per l'adesione dopo la valutazione del Consiglio Direttivo, con le indicazioni per versare la quota; per NextGen dopo la selezione, con le indicazioni per versare il contributo." %}
+
+  <p class="note" style="margin-top:40px">Preferisci compilare a mano? Scarica il <a href="{{ site.moduloAdesione | relative_url }}">modulo di adesione in PDF</a>{% if ng_aperte %} o il <a href="{{ site.moduloNextGen | relative_url }}">modulo di candidatura NextGen</a>{% endif %}.</p>
+</section>
+
+<script src="{{ '/assets/js/vendor/pdf-lib.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/moduli.js' | relative_url }}"></script>

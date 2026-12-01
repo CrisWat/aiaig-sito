@@ -1,0 +1,88 @@
+---
+layout: page
+permalink: /formazione/
+title: Formazione
+section: formazione
+intro: "Campo ISTAR, incontri tra soci, corsi accreditati: le occasioni per crescere nella professione e maturare i crediti di formazione continua."
+description: "Formazione continua AIAIG: Campo ISTAR, appuntamenti, corsi accreditati, tabella dei crediti formativi e accreditamento per enti di formazione."
+toc:
+  - { id: formazione-continua, label: "Formazione continua" }
+  - { id: istar, label: "Campo ISTAR" }
+  - { id: appuntamenti, label: "Appuntamenti" }
+  - { id: crediti, label: "Tabella dei crediti" }
+  - { id: corsi, label: "Corsi accreditati" }
+  - { id: accreditamento, label: "Per gli enti di formazione" }
+  - { id: archivio, label: "Eventi passati" }
+---
+<section id="formazione-continua">
+  <h2>Formazione continua</h2>
+  <div class="prose">
+    <p>Ogni socio matura <strong>60 crediti di formazione ogni tre anni</strong>. I crediti si ottengono con attività formative, professionali, informative e con certificazioni: la tabella completa è più sotto.</p>
+    <p>Per farli riconoscere, invia alla Segreteria una breve relazione con le attività svolte e la relativa documentazione, alla fine di ogni attività, alla fine dell'anno o al più tardi entro tre mesi dalla scadenza del triennio. Al momento dell'iscrizione puoi chiedere di riconoscere fino a 20 crediti per attività svolte in precedenza.</p>
+    <p>Sono previsti esoneri, anche parziali, per maternità o paternità, malattia, interruzione dell'attività o trasferimento all'estero. Chi non rispetta l'obbligo va incontro a una sospensione temporanea, con un periodo per mettersi in regola.</p>
+  </div>
+  <div class="callout"><p>Relazioni e richieste di riconoscimento: <a href="mailto:{{ site.email.segreteria }}">{{ site.email.segreteria }}</a>. Regole complete nel <a href="{{ '/assets/documenti/AIAIG-regolamento-formazione-continua.pdf' | relative_url }}">regolamento sulla formazione continua</a>.</p></div>
+</section>
+
+<section id="istar">
+  <h2>Campo ISTAR</h2>
+  <div class="prose">
+    <p>L'attività addestrativa annuale di AIAIG, aperta anche ai non soci: lezioni online con i docenti e cinque giorni sul campo, con una simulazione realistica, per chi lavora all'estero nelle aree di crisi. Vale {{ site.data.istar.crediti }} crediti di formazione ed è un corso accreditato per la verifica delle competenze.</p>
+  </div>
+  <p><a class="btn" href="{{ '/istar/' | relative_url }}">Scopri Campo ISTAR</a></p>
+</section>
+
+<section id="appuntamenti">
+  <h2>Appuntamenti</h2>
+  <div class="agenda">
+    {%- for e in site.data.eventi.prossimi %}
+    <div class="ev"><div class="when">{{ e.quando }}</div><h3>{{ e.titolo }}</h3><p>{{ e.testo }}</p><span class="badge">{{ e.crediti }}</span></div>
+    {%- endfor %}
+  </div>
+  <div class="prose" style="margin-top:32px">
+    <p>Durante l'anno AIAIG organizza anche il <strong>Giovedì dell'analista</strong>, incontro tra soci che vale 0,5 crediti per chi partecipa e 1 credito per chi interviene come relatore.</p>
+  </div>
+</section>
+
+<section id="crediti">
+  <h2>Tabella dei crediti</h2>
+  <p class="lead">Crediti riconosciuti per ciascuna attività e numero massimo ottenibile nel triennio.</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th scope="col">Attività</th><th scope="col">Unità</th><th scope="col">Crediti</th><th scope="col">Massimo nel triennio</th></tr></thead>
+    <tbody>
+      {%- assign gruppo = "" %}
+      {%- for c in site.data.crediti %}
+      {%- if c.natura != gruppo %}{% assign gruppo = c.natura %}<tr class="grp"><td colspan="4">{{ c.natura }}</td></tr>{% endif %}
+      <tr><td>{{ c.attivita }}</td><td>{{ c.unita }}</td><td class="n">{{ c.cf }}</td><td class="n">{{ c.max }}</td></tr>
+      {%- endfor %}
+    </tbody>
+  </table></div>
+</section>
+
+<section id="corsi">
+  <h2>Corsi accreditati</h2>
+  <div class="prose">
+    <p>Questi percorsi sono riconosciuti da AIAIG. Chi li completa con almeno 24 ore di formazione accreditata può usarli per la verifica delle competenze richiesta per associarsi, al posto dell'esame.</p>
+  </div>
+  <ul class="docs">
+    {%- for c in site.data.formazione.corsiAccreditati %}<li>{% if c.url %}<a href="{{ c.url | relative_url }}">{% else %}<a href="#istar">{% endif %}<span>{{ c.nome }}</span><span class="t">{{ c.ente }}</span></a></li>{% endfor %}
+  </ul>
+  <h3>Docenti accreditati</h3>
+  <p>{{ site.data.formazione.docentiAccreditati | join: ", " }}.</p>
+  <p class="note">Può essere riconosciuta anche la formazione tenuta da personale degli organismi di intelligence, come il Sistema di informazione per la sicurezza della Repubblica e il II Reparto Informazioni e Sicurezza dello Stato Maggiore della Difesa. Ogni caso è valutato dal Consiglio Direttivo e dal Comitato Scientifico.</p>
+</section>
+
+<section id="accreditamento">
+  <h2>Per gli enti di formazione</h2>
+  <div class="prose">
+    <p>Enti e docenti possono chiedere che i propri corsi, conferenze e attività siano riconosciuti ai fini della formazione continua dei soci, e indicarlo poi ai propri iscritti. La valutazione segue gli standard formativi definiti da AIAIG.</p>
+    <p>Invia programma del corso e bibliografia a <a href="mailto:{{ site.email.presidenza }}">{{ site.email.presidenza }}</a>.</p>
+  </div>
+</section>
+
+<section id="archivio">
+  <h2>Eventi passati</h2>
+  <ul class="docs">
+    {%- for e in site.data.eventi.passati %}<li><a href="{{ e.url | relative_url }}"><span><strong style="font-weight:600;color:var(--navy)">{{ e.titolo }}</strong><br><span class="note">{{ e.testo }}</span></span><span class="t">{{ e.anno }}</span></a></li>{% endfor %}
+  </ul>
+</section>

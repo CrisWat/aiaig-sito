@@ -1,0 +1,80 @@
+---
+layout: base
+title: Sala situazioni
+section: sala
+permalink: /pubblicazioni/sala-situazioni/
+description: "Le analisi di AIAIG sulla mappa: per area geografica, tipo di prodotto, tema e anno."
+---
+{%- comment -%} Data e ora dell'ultima pubblicazione del sito, nel formato militare (giorno ora minuti + fuso + mese + anno) {%- endcomment -%}
+{%- assign mesi = "GEN,FEB,MAR,APR,MAG,GIU,LUG,AGO,SET,OTT,NOV,DIC" | split: "," -%}
+{%- assign m = site.time | date: "%-m" | minus: 1 -%}
+{%- assign z = site.time | date: "%z" -%}
+{%- case z -%}{%- when "+0000" -%}{%- assign zl = "Z" -%}{%- when "+0100" -%}{%- assign zl = "A" -%}{%- when "+0200" -%}{%- assign zl = "B" -%}{%- else -%}{%- assign zl = "" -%}{%- endcase -%}
+<div class="sala" id="sala">
+  <div class="sala-bar">
+    <div class="wrap">
+      <span><i class="sala-led"></i>AIAIG // SALA SITUAZIONI // FONTI APERTE · USO PUBBLICO</span>
+      <span>AGG. {{ site.time | date: "%d%H%M" }}{{ zl }} {{ mesi[m] }} {{ site.time | date: "%y" }} · {{ site.data.pubblicazioni.size }} PRODOTTI INDICIZZATI</span>
+    </div>
+  </div>
+
+  <div class="wrap sala-testa">
+    <div>
+      <div class="sala-sopra"><a href="{{ '/pubblicazioni/' | relative_url }}">PUBBLICAZIONI</a> / SALA SITUAZIONI</div>
+      <h1>Sala situazioni</h1>
+      <p>Tutti i prodotti di AIAIG sulla mappa. Scegli come raggrupparli, filtra per tipo, poi clicca un luogo per aprire il fascicolo.</p>
+    </div>
+    <dl class="sala-kpi" id="sala-kpi"></dl>
+  </div>
+
+  <div class="wrap sala-corpo">
+    <div class="sala-filtri">
+      <section>
+        <h2 class="sala-et">Raggruppa per</h2>
+        <div class="sala-livelli" role="group" aria-label="Raggruppa per">
+          <button type="button" data-livello="area" aria-pressed="true">Area</button>
+          <button type="button" data-livello="tipo" aria-pressed="false">Tipo</button>
+          <button type="button" data-livello="tema" aria-pressed="false">Tema</button>
+          <button type="button" data-livello="anno" aria-pressed="false">Anno</button>
+        </div>
+      </section>
+      <section>
+        <h2 class="sala-et">Tipo di prodotto</h2>
+        <div class="sala-tipi" id="sala-tipi" role="group" aria-label="Tipo di prodotto"></div>
+      </section>
+      <section>
+        <h2 class="sala-et">Fonte</h2>
+        <div class="sala-fonte on">Prodotti AIAIG<span>{{ site.data.pubblicazioni.size }}</span></div>
+        <div class="sala-fonte">Prodotti dei soci<span>PRESTO</span></div>
+      </section>
+    </div>
+
+    <div class="sala-centro">
+      <div class="sala-quadro">
+        <div class="sala-quadro-t"><span>QUADRO GEOGRAFICO · LUOGHI CITATI NEI PRODOTTI</span><span id="sala-sel">SELEZIONE: TUTTI I PRODOTTI</span></div>
+        <div class="sala-mappa" id="sala-mappa">
+          <svg viewBox="0 0 {{ site.data.mappa.W }} {{ site.data.mappa.H }}" aria-hidden="true"><path class="dots" d="{{ site.data.mappa.d }}"/></svg>
+        </div>
+      </div>
+      <button type="button" class="sala-glob" id="sala-glob" aria-pressed="false">
+        <span><i></i><strong>Temi trasversali</strong><em>prodotti senza un'area geografica: metodo, professione, tecnologia</em></span>
+        <span class="n" id="sala-glob-n"></span>
+      </button>
+      <div class="sala-crono">
+        <h2 class="sala-et">Cronologia · un quadrato per prodotto</h2>
+        <div class="sala-anni" id="sala-anni"></div>
+      </div>
+    </div>
+
+    <section class="sala-fascicolo" aria-labelledby="sala-titolo">
+      <div class="sala-fascicolo-t">
+        <div><div class="sala-et" id="sala-n"></div><h2 id="sala-titolo">Tutti i prodotti</h2></div>
+        <button type="button" id="sala-azzera" hidden>Azzera</button>
+      </div>
+      <div class="sala-lista" id="sala-lista" aria-live="polite"></div>
+    </section>
+  </div>
+  <noscript><div class="wrap"><p>Questa pagina ha bisogno di JavaScript. Trovi tutte le pubblicazioni nell'<a href="{{ '/pubblicazioni/' | relative_url }}">elenco</a>.</p></div></noscript>
+</div>
+<script type="application/json" id="sala-dati">{"W":{{ site.data.mappa.W }},"H":{{ site.data.mappa.H }},"proiezione":{{ site.data.mappa.proiezione | jsonify }},"tipi":{{ site.data.tipi | jsonify }},"elenco":{{ '/pubblicazioni/' | relative_url | jsonify }},"pubblicazioni":[{%- for p in site.data.pubblicazioni -%}{%- unless forloop.first -%},{%- endunless -%}{"p":{{ p | jsonify }},"slug":{{ p.titolo | slugify | jsonify }}}{%- endfor -%}]}</script>
+<script src="{{ '/assets/js/sala-situazioni.js' | relative_url }}"></script>

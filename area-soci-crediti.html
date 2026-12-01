@@ -1,0 +1,135 @@
+---
+layout: page
+permalink: /area-soci/crediti/
+title: I tuoi crediti formativi
+section: area
+parent: { label: Area soci, url: /area-soci/ }
+intro: "Dichiara le attività di formazione, allega gli attestati o autocertificale, e controlla anno per anno quanti crediti hai maturato."
+description: "Area riservata ai soci AIAIG per autocertificare i crediti di formazione continua."
+robots: noindex
+---
+{%- assign C = site.crediti -%}
+<section class="cr" id="crediti"
+         data-endpoint="{{ site.moduli_endpoint }}"
+         data-hash="{{ C.password_sha256 }}"
+         data-inizio="{{ C.anno_inizio }}"
+         data-minimo="{{ C.minimo_annuo }}">
+
+  <noscript><p class="warn">Questa pagina ha bisogno di JavaScript attivo nel browser.</p></noscript>
+
+  <!-- 1. Password dell'area -->
+  <form class="pf cr-box" id="cr-password" novalidate>
+    <h2>Accesso riservato ai soci</h2>
+    <label class="f" for="cr-pw">Password dell'area crediti</label>
+    <input type="password" id="cr-pw" autocomplete="current-password" required>
+    <p class="hint" style="margin-top:8px">La password è comunicata ai soci dalla segreteria. Se non la hai, scrivi a <a href="mailto:{{ site.email.segreteria }}?subject=Password%20area%20crediti">{{ site.email.segreteria }}</a>.</p>
+    <p class="err" id="cr-pw-err" role="alert"></p>
+    <button class="btn" type="submit">Entra</button>
+  </form>
+
+  <!-- 2. Chi sei -->
+  <form class="pf cr-box" id="cr-socio" novalidate hidden>
+    <h2>Chi sei</h2>
+    <p class="hint">Con numero di tessera e codice fiscale troviamo i tuoi crediti nel libro dei soci. Non li salviamo nel browser.</p>
+    <div class="row2">
+      <div><label class="f" for="cr-tessera">Numero di tessera</label><input type="text" id="cr-tessera" inputmode="numeric" maxlength="5" autocomplete="off" required></div>
+      <div><label class="f" for="cr-cf">Codice fiscale</label><input type="text" id="cr-cf" maxlength="16" autocomplete="off" style="text-transform:uppercase" required></div>
+    </div>
+    <p class="err" id="cr-socio-err" role="alert"></p>
+    <button class="btn" type="submit">Mostra i miei crediti</button>
+  </form>
+
+  <!-- 3. Cruscotto per anno -->
+  <div id="cr-cruscotto" hidden>
+    <div class="cr-testa">
+      <p class="cr-chi" data-chi></p>
+      <button type="button" class="btn ol cr-esci" data-esci>Esci</button>
+    </div>
+    <p class="cr-avviso" data-anteprima hidden>Anteprima: il foglio dell'associazione non è ancora collegato. Puoi provare la pagina, ma i dati non vengono salvati.</p>
+
+    <h2>I tuoi crediti, anno per anno</h2>
+    <p class="note">Servono almeno {{ C.minimo_annuo }} crediti ogni anno, dal {{ C.anno_inizio }}. Contano i crediti convalidati dalla segreteria; quelli appena dichiarati restano in verifica. Il valore di ogni attività è nella <a href="{{ '/formazione/' | relative_url }}#crediti">tabella dei crediti</a>.</p>
+    <div class="cr-anni" role="tablist" aria-label="Anni" data-anni></div>
+    <div class="cr-dettaglio" role="tabpanel" data-dettaglio aria-live="polite"></div>
+  </div>
+
+  <!-- 4. Nuove attività -->
+  <form class="pf" id="cr-nuove" novalidate hidden>
+    <h2>Dichiara nuove attività</h2>
+    <p class="hint">Puoi inserire più attività nello stesso invio. Per ognuna allega l'attestato in PDF oppure autocertificala.</p>
+    <div data-schede></div>
+    <button type="button" class="btn ol" data-aggiungi>Aggiungi un'altra attività</button>
+    <p class="cr-totale" data-totale aria-live="polite"></p>
+
+    <fieldset>
+      <legend>Dichiarazione</legend>
+      <div class="dich">
+        <label><input type="checkbox" id="cr-dichiaro" required> Dichiaro, ai sensi degli articoli 46 e 47 del D.P.R. 445/2000, che le informazioni inserite sono vere, consapevole delle sanzioni dell'articolo 76 e dell'espulsione prevista dall'articolo 4.3 del regolamento sulla formazione continua in caso di dichiarazioni mendaci. Conservo la documentazione delle attività autocertificate e la presento entro 30 giorni se l'Organo di controllo la chiede.</label>
+      </div>
+      <p class="err" id="cr-dichiaro-err"></p>
+      <p class="note">I dati e gli attestati servono alla segreteria per verificare l'obbligo di formazione continua e sono conservati in un archivio dell'associazione su Google. Dettagli nella pagina <a href="{{ '/privacy/' | relative_url }}">Privacy</a>.</p>
+    </fieldset>
+
+    <button class="btn" type="submit" data-invia>Invia le attività</button>
+    <p class="err" id="cr-invio-err" role="alert"></p>
+  </form>
+
+  <div class="esito" id="cr-esito" hidden tabindex="-1">
+    <h2>Attività inviate</h2>
+    <p data-esito-testo></p>
+    <p>Codice dell'invio: <code data-esito-codice></code></p>
+    <p class="note">La segreteria verifica le attività: lo stato si aggiorna nel riepilogo qui sopra.</p>
+  </div>
+
+  <template id="cr-scheda">
+    <fieldset class="cr-scheda">
+      <legend>Attività <span data-n></span></legend>
+      <button type="button" class="cr-togli" data-togli>Togli</button>
+      <div class="row2">
+        <div><label class="f" data-per="attivita">Tipo di attività</label><select data-campo="attivita" required></select><p class="err" data-err="attivita"></p></div>
+        <div><label class="f" data-per="anno">Anno a cui si riferisce</label><select data-campo="anno" required></select><p class="err" data-err="anno"></p></div>
+      </div>
+      <div class="cr-altra" data-altra hidden>
+        <div class="row2">
+          <div><label class="f" data-per="altra">Descrivi il tipo di attività</label><input type="text" data-campo="altra" maxlength="120"><p class="err" data-err="altra"></p></div>
+          <div><label class="f" data-per="natura">Natura</label><select data-campo="natura"><option>Formativa</option><option>Operativa</option><option>Informativa</option><option>Certificazioni</option></select></div>
+        </div>
+      </div>
+      <label class="f" data-per="titolo">Titolo o descrizione</label>
+      <input type="text" data-campo="titolo" maxlength="200" required placeholder="Per esempio: corso «OSINT avanzato», webinar sul Sahel, articolo su…">
+      <p class="err" data-err="titolo"></p>
+      <div class="row2">
+        <div><label class="f" data-per="ente">Ente, organizzatore o editore</label><input type="text" data-campo="ente" maxlength="150" required><p class="err" data-err="ente"></p></div>
+        <div><label class="f" data-per="link">Link alla pagina dell'attività (facoltativo)</label><input type="url" data-campo="link" maxlength="300" placeholder="https://"><p class="err" data-err="link"></p></div>
+      </div>
+      <div class="cr-riga3">
+        <div><label class="f" data-per="data">Data, o data di inizio</label><input type="date" data-campo="data" required><p class="err" data-err="data"></p></div>
+        <div><label class="f" data-per="data_fine">Data di fine (facoltativa)</label><input type="date" data-campo="data_fine"><p class="err" data-err="data_fine"></p></div>
+        <div><label class="f" data-per="quantita">Quantità</label><div class="cr-unita"><input type="number" data-campo="quantita" min="0" step="any" required><select data-campo="unita" hidden><option>Ora</option><option>Evento</option><option>Giorno</option><option>Mese</option><option>Anno</option><option>Documento</option><option>Certificazione</option></select><span data-unita></span></div><p class="err" data-err="quantita"></p></div>
+        <div><label class="f" data-per="cf">Crediti richiesti</label><input type="number" data-campo="cf" min="0.25" max="60" step="0.25" required><p class="err" data-err="cf"></p></div>
+      </div>
+      <p class="cr-calcolo" data-calcolo></p>
+      <p class="sub">Documento</p>
+      <div class="opts">
+        <label><input type="radio" data-campo="prova" value="attestato"> Allego l'attestato in PDF</label>
+        <label><input type="radio" data-campo="prova" value="autocertificazione"> Autocertifico l'attività</label>
+      </div>
+      <p class="err" data-err="prova"></p>
+      <div class="cond" data-prova="attestato" hidden>
+        <label class="f" data-per="file">Attestato, solo PDF, massimo 5 MB</label>
+        <input type="file" data-campo="file" accept="application/pdf,.pdf">
+        <p class="err" data-err="file"></p>
+      </div>
+      <div class="cond" data-prova="autocertificazione" hidden>
+        <p class="hint" style="margin:0">Valgono la dichiarazione in fondo alla pagina e l'obbligo di conservare la documentazione.</p>
+      </div>
+      <label class="f" data-per="note">Note per la segreteria (facoltative)</label>
+      <textarea data-campo="note" maxlength="500" style="min-height:80px"></textarea>
+    </fieldset>
+  </template>
+
+  <script type="application/json" id="cr-tabella">{{ site.data.crediti | jsonify }}</script>
+  <script type="application/json" id="cr-registro">{{ site.data.registro | jsonify }}</script>
+</section>
+
+<script src="{{ '/assets/js/crediti.js' | relative_url }}"></script>

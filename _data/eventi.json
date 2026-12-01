@@ -1,0 +1,46 @@
+{
+ "prossimi": [
+  {
+   "titolo": "Conferenza annuale AIAIG",
+   "quando": "Data da annunciare",
+   "testo": "Soci, istituzioni e partner sul futuro della professione.",
+   "crediti": "1 credito",
+   "url": "/formazione/#appuntamenti"
+  },
+  {
+   "titolo": "Campo ISTAR",
+   "quando": "Prossima edizione da annunciare",
+   "testo": "Cinque giorni di formazione pratica e teorica per chi opera in aree di crisi.",
+   "crediti": "20 crediti",
+   "url": "/istar/"
+  },
+  {
+   "titolo": "Notte dell'analista",
+   "quando": "Data da annunciare",
+   "testo": "Appuntamento formativo di AIAIG.",
+   "crediti": "3 crediti",
+   "url": "/formazione/#appuntamenti"
+  },
+  {
+   "titolo": "Esame di verifica delle competenze",
+   "quando": "Ogni trimestre",
+   "testo": "Prova scritta e orale per entrare in AIAIG.",
+   "crediti": "Iscrizioni",
+   "url": "/diventa-socio/#esame"
+  }
+ ],
+ "passati": [
+  {
+   "titolo": "Intelligence per l'impresa: anticipare i rischi, cogliere le opportunità",
+   "anno": "2025",
+   "testo": "Evento per il quinto compleanno di AIAIG, con la tavola rotonda «L'analisi di intelligence e la guerra economica: il ruolo dell'analista per lo sviluppo dell'impresa privata italiana».",
+   "url": "https://aiaig.it/wp/intelligence-per-impresa/"
+  },
+  {
+   "titolo": "L'analisi di intelligence al servizio del Sistema Paese",
+   "anno": "2024",
+   "testo": "Evento per il quarto compleanno di AIAIG, dedicato a Unione europea, Italia e sovranità tecnologica, con riflessioni geopolitiche, industriali e di intelligence e casi studio presentati dai soci.",
+   "url": "https://aiaig.it/wp/lanalisi-di-intelligence-al-servizio-del-sistema-paese/"
+  }
+ ]
+}

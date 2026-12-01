@@ -1,0 +1,42 @@
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="{{ '/assets/logo/logo-colori-scuro.svg' | relative_url }}" alt="{{ site.nome }}, {{ site.nomeEsteso }}" width="221" height="160">
+        <p>Associazione professionale ai sensi della legge 14 gennaio 2013, n. 4.<br>{{ site.sede }}</p>
+      </div>
+      <div>
+        <h2>Associazione</h2>
+        <ul>
+          <li><a href="{{ '/associazione/' | relative_url }}">Chi siamo</a></li>
+          <li><a href="{{ '/associazione/#organi' | relative_url }}">Organi</a></li>
+          <li><a href="{{ '/associazione/#documenti' | relative_url }}">Statuto e regolamenti</a></li>
+          <li><a href="{{ '/associazione/#partner' | relative_url }}">Partner</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Servizi</h2>
+        <ul>
+          <li><a href="{{ '/analisti/' | relative_url }}">Registro soci</a></li>
+          <li><a href="{{ '/sportello/' | relative_url }}">Sportello del cittadino</a></li>
+          <li><a href="{{ '/diventa-socio/' | relative_url }}">Diventa socio</a></li>
+          <li><a href="{{ '/istar/' | relative_url }}">Campo ISTAR</a></li>
+          <li><a href="{{ '/formazione/#accreditamento' | relative_url }}">Accreditamento corsi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contatti</h2>
+        <ul>
+          <li><a href="{{ '/contatti/' | relative_url }}">Scrivici</a></li>
+          <li><a href="mailto:{{ site.email.presidenza }}">{{ site.email.presidenza }}</a></li>
+          <li><a href="mailto:{{ site.email.segreteria }}">{{ site.email.segreteria }}</a></li>
+          {% if site.linkedin %}<li><a href="{{ site.linkedin }}">LinkedIn</a></li>{% endif %}
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© {{ site.time | date: "%Y" }} {{ site.nomeEsteso }}</span>
+      <a href="{{ '/privacy/' | relative_url }}">Privacy e cookie</a>
+    </div>
+  </div>
+</footer>

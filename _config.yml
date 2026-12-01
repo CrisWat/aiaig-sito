@@ -1,0 +1,75 @@
+# Configurazione del sito AIAIG (Jekyll, compatibile con GitHub Pages)
+
+# Indirizzo del sito. Se pubblichi su https://NOMEUTENTE.github.io/NOMEREPO
+# imposta baseurl: "/NOMEREPO". Con un dominio proprio (aiaig.it) lascia "".
+# ANTEPRIMA (01/12/2026): pubblicato su GitHub Pages nel repository CrisWat/aiaig-sito.
+# Per la messa online definitiva su aiaig.it: url "https://aiaig.it", baseurl "" e anteprima: false.
+url: "https://www.fanellicristiano.it"
+baseurl: "/aiaig-sito"
+# true = pagine escluse dai motori di ricerca (meta robots noindex)
+anteprima: true
+lang: it
+
+# Dati generali, usati in tutte le pagine
+nome: AIAIG
+nomeEsteso: Associazione Italiana Analisti di Intelligence e Geopolitica
+descrizione: "AIAIG riunisce in Italia i professionisti dell'analisi di intelligence e geopolitica: competenze verificate, formazione continua, analisi firmate dai soci."
+sede: "Presso Studio Legale Guerra, Circonvallazione Clodia 36, 00195 Roma"
+email:
+  presidenza: presidenza@aiaig.it
+  segreteria: segreteriaassociati@aiaig.it
+  sportello: sportellocittadino@aiaig.it
+  odc: odc@aiaig.it
+# linkedin: "https://www.linkedin.com/company/..."   ← togli il # e inserisci l'indirizzo
+quota: "100 €"
+scadenzaQuota: 28 marzo
+costoEsame: "25 €"
+moduloAdesione: "/assets/documenti/AIAIG-richiesta-di-adesione-v5.pdf"
+moduloProfilo: "/assets/documenti/AIAIG-richiesta-profilo.pdf"
+moduloNextGen: "/assets/documenti/AIAIG-nextgen-candidatura.pdf"
+# Area soci · crediti formativi (pagina /area-soci/crediti/)
+crediti:
+  anno_inizio: 2024
+  minimo_annuo: 20
+  # Impronta SHA-256 di "aiaig-crediti:" + password: la password non è scritta nel sito.
+  # Per cambiarla: nel Foglio Google menu AIAIG › Imposta la password dell'area crediti, poi incolla qui il valore che mostra.
+  password_sha256: "b1201adc113666bba243b84f096a1c4bc4681a88438030e43721b26097960f46"
+# Candidature NextGen: true = si può scegliere NextGen nel modulo di adesione; false = il modulo spiega che il bando non è aperto
+nextgen_candidature_aperte: true
+
+# Indirizzo dell'applicazione web Google Apps Script che registra le richieste
+# online nel Foglio dell'associazione (vedi google-apps-script/LEGGIMI.md).
+# Finché è vuoto, i moduli online generano il PDF ma non salvano i dati.
+moduli_endpoint: "https://script.google.com/macros/s/AKfycbyAJrjUfcIQTAXvJYQSk0dPmk8vZDC8pyN__RbW6iF1illawcq9lNAI5TH6llXOh9-X/exec"
+
+# Menu principale
+nav:
+  - { label: Associazione, url: /associazione/, key: associazione }
+  - { label: Analisti, url: /analisti/, key: analisti }
+  - { label: Pubblicazioni, url: /pubblicazioni/, key: pubblicazioni }
+  - { label: Formazione, url: /formazione/, key: formazione }
+  - { label: NextGen, url: /nextgen/, key: nextgen }
+  - { label: Sala situazioni, url: /pubblicazioni/sala-situazioni/, key: sala, live: true }
+
+# Profili dei soci: un file per socio nella cartella _soci
+collections:
+  soci:
+    output: true
+    permalink: /analisti/:name/
+
+defaults:
+  - scope: { path: "", type: soci }
+    values: { layout: socio, section: analisti }
+
+# Mostra i profili di esempio (in _soci, con "esempio: true").
+# Impostare a false prima della pubblicazione.
+mostra_esempi: true
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - node_modules
+  - google-apps-script

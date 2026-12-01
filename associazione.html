@@ -1,0 +1,122 @@
+---
+layout: page
+permalink: /associazione/
+title: L'associazione
+section: associazione
+marchio: /assets/logo/marchio-colori-scuro.svg
+intro: "Dal 2020 AIAIG riunisce gli analisti di intelligence e geopolitica che lavorano per imprese, pubblica amministrazione ed enti internazionali, e ne garantisce competenze e comportamento professionale."
+description: "Chi è AIAIG, la professione dell'analista di intelligence e geopolitica, i livelli professionali, gli organi, il codice etico e i documenti dell'associazione."
+toc:
+  - { id: chi-siamo, label: "Chi siamo" }
+  - { id: professione, label: "La professione" }
+  - { id: livelli, label: "Livelli professionali" }
+  - { id: organi, label: "Organi" }
+  - { id: codice-etico, label: "Codice etico" }
+  - { id: documenti, label: "Statuto e regolamenti" }
+  - { id: partner, label: "Partner" }
+---
+<section id="chi-siamo">
+  <h2>Chi siamo</h2>
+  <div class="prose">
+    <p>AIAIG è un'associazione professionale senza scopo di lucro, costituita a Roma il 25 settembre 2020 ai sensi della legge 14 gennaio 2013, n. 4, che regola le professioni non organizzate in ordini o collegi.</p>
+    <p>Associa i professionisti che lavorano nell'analisi di intelligence, nelle politiche e nelle relazioni internazionali per la pubblica amministrazione, le aziende e gli enti governativi e internazionali. L'associazione ha struttura democratica e le cariche sono elettive e gratuite.</p>
+    <p>Che cosa fa, in concreto:</p>
+    <ul>
+      <li>rappresenta e valorizza la comunità degli analisti;</li>
+      <li>definisce e diffonde standard di qualità e di comportamento per la professione;</li>
+      <li>verifica le competenze di chi chiede di associarsi e cura la formazione continua dei soci;</li>
+      <li>promuove studi, ricerche, convegni e seminari, e pubblica analisi;</li>
+      <li>tutela chi si rivolge ai soci, con lo <a href="{{ '/sportello/' | relative_url }}">Sportello del cittadino</a> e un organo di controllo indipendente.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="professione">
+  <h2>La professione</h2>
+  <div class="prose">
+    <p>L'analista di intelligence e geopolitica aiuta persone e organizzazioni a prendere decisioni migliori nel breve, medio e lungo periodo. Raccoglie e valuta informazioni, legge i contesti e la loro evoluzione, costruisce scenari e trasferisce metodi e strumenti di analisi a chi deve decidere.</p>
+    <p>In Italia è una professione non regolamentata: non esiste un albo né uno standard formativo stabilito per legge. Per questo AIAIG ha definito requisiti di accesso, livelli professionali e obblighi di aggiornamento, e li verifica per ogni socio.</p>
+    <p>Restano escluse dall'attività dei soci, in quanto tali, le attività che la legge riserva a professioni iscritte in albi od ordini.</p>
+  </div>
+</section>
+
+<section id="livelli">
+  <h2>Livelli professionali</h2>
+  <p class="lead">Ogni socio è inquadrato in uno dei tre livelli, in base a titoli ed esperienza verificati al momento dell'ammissione.</p>
+  <div class="levels">
+    <div class="level" style="--c:var(--verde)"><span class="eqf">Livello EQF 6</span><h3>Analista junior</h3><p>Analista di primo livello, per attività di media complessità. Laurea e almeno un anno di attività nel settore, oppure diploma e tre anni con contratto di lavoro.</p></div>
+    <div class="level" style="--c:#b9c3d3"><span class="eqf">Livello EQF 7</span><h3>Analista senior</h3><p>Analista di secondo livello, per attività di complessità medio-alta. Laurea e cinque anni di attività, oppure diploma e otto anni con contratto di lavoro.</p></div>
+    <div class="level" style="--c:var(--rosso)"><span class="eqf">Livello EQF 8</span><h3>Intelligence manager</h3><p>Analista di terzo livello, per attività di massima complessità. Laurea e otto anni di attività, oppure diploma e dodici anni con contratto di lavoro.</p></div>
+  </div>
+  <p class="note" style="margin-top:20px;max-width:70ch">Il livello ha valore interno ad AIAIG e si riferisce agli standard professionali definiti dall'associazione: non è una certificazione né un riconoscimento di titoli.</p>
+</section>
+
+<section id="organi">
+  <h2>Organi</h2>
+  <div class="prose">
+    <p>L'<strong>Assemblea dei soci</strong> è l'organo sovrano: elegge il Consiglio Direttivo, approva il rendiconto e le modifiche allo statuto. Ogni socio in regola con la quota ha un voto.</p>
+  </div>
+
+  <h3>Consiglio Direttivo</h3>
+  <p class="note">Amministra l'associazione e resta in carica tre anni.</p>
+  <div class="people">
+    {%- for p in site.data.organi.direttivo %}{% include persona.html p=p %}{% endfor %}
+  </div>
+
+  {%- if site.data.organi.staff.size > 0 %}
+  <h3>Staff</h3>
+  <p class="note">Collabora con il Consiglio Direttivo nella gestione quotidiana dell'associazione.</p>
+  <div class="people">
+    {%- for p in site.data.organi.staff %}{% include persona.html p=p %}{% endfor %}
+  </div>
+  {%- endif %}
+
+  <h3>Comitato Scientifico e di Indirizzo</h3>
+  <p class="note">Esperti esterni del mondo accademico, aziendale e istituzionale. Definisce gli standard formativi e le competenze richieste ai soci.</p>
+  <div class="people">
+    {%- for p in site.data.organi.comitato %}{% include persona.html p=p %}{% endfor %}
+  </div>
+
+  <h3>Organo di Controllo</h3>
+  <div class="prose">
+    <p>Esamina e risolve i conflitti tra soci, tra soci e clienti, e tra l'associazione e terzi; verifica che i soci rispettino gli obblighi di formazione continua ed esercita il potere disciplinare previsto dal codice etico. È composto da cinque membri nominati ogni tre anni dall'Assemblea: due estratti tra i componenti del Comitato Scientifico e tre tra i soci che si sono resi disponibili.</p>
+    <p>Chiunque ritenga di avere diritti da far valere nei confronti dell'associazione o dei suoi soci può scrivere a <a href="mailto:{{ site.email.odc }}">{{ site.email.odc }}</a>.</p>
+  </div>
+  <div class="people">
+    {%- for p in site.data.organi.odc %}{% include persona.html p=p %}{% endfor %}
+  </div>
+  <p class="note" style="margin-top:12px">Composizione stabilita dall'{{ site.data.organi.odcNominato }}.</p>
+</section>
+
+<section id="codice-etico">
+  <h2>Codice etico</h2>
+  <p class="lead">Il codice etico e di condotta è vincolante per tutti i soci. Ne riassumiamo i principi: il testo completo è tra i documenti.</p>
+  <div class="cols2">
+    <div class="box"><h3>Legalità e indipendenza</h3><p>L'analista lavora nel rispetto delle leggi, con spirito critico, evitando collusioni tra committenti in concorrenza e ogni strumentalizzazione.</p></div>
+    <div class="box"><h3>Competenza</h3><p>Una competenza dimostrabile, fondata su preparazione aggiornata ed esperienza, e la scelta dei metodi più adatti a ogni incarico.</p></div>
+    <div class="box"><h3>Trasparenza e riservatezza</h3><p>Il cliente è informato su obiettivi, contenuti e modalità del lavoro; le informazioni confidenziali restano coperte dal segreto professionale.</p></div>
+    <div class="box"><h3>Correttezza verso i colleghi</h3><p>Collaborazione, riconoscimento dei contributi intellettuali altrui, nessuna concorrenza sleale.</p></div>
+  </div>
+  <div class="callout" style="--c:var(--verde)"><p>Nei documenti e nelle comunicazioni con i clienti il socio dichiara di esercitare la professione ai sensi della legge 4/2013 e indica il proprio numero di iscrizione ad AIAIG, che chiunque può controllare nel <a href="{{ '/analisti/' | relative_url }}">registro dei soci</a>.</p></div>
+</section>
+
+<section id="documenti">
+  <h2>Statuto e regolamenti</h2>
+  <ul class="docs">
+    <li><a href="{{ '/assets/documenti/AIAIG-statuto-e-atto-costitutivo.pdf' | relative_url }}"><span>Statuto e atto costitutivo</span><span class="t">PDF</span></a></li>
+    <li><a href="{{ '/assets/documenti/AIAIG-codice-etico-e-di-condotta.pdf' | relative_url }}"><span>Codice etico e di condotta deontologica</span><span class="t">PDF</span></a></li>
+    <li><a href="{{ '/assets/documenti/AIAIG-regolamento-formazione-continua.pdf' | relative_url }}"><span>Regolamento sulla formazione continua e professionale</span><span class="t">PDF</span></a></li>
+    <li><a href="{{ '/assets/documenti/AIAIG-regolamento-nextgen.pdf' | relative_url }}"><span>Regolamento AIAIG NextGen</span><span class="t">PDF</span></a></li>
+    <li><a href="{{ site.moduloAdesione | relative_url }}"><span>Modulo di richiesta di adesione</span><span class="t">PDF</span></a></li>
+  </ul>
+</section>
+
+<section id="partner">
+  <h2>Partner</h2>
+  <p class="lead">Le realtà con cui AIAIG ha realizzato pubblicazioni, formazione e iniziative comuni.</p>
+  <div class="partners">
+    {%- for p in site.data.partner %}
+    <div class="partner"><strong>{{ p.nome }}</strong><p>{{ p.testo }}</p>{% if p.url %}<a href="{{ p.url }}">Sito web</a>{% endif %}</div>
+    {%- endfor %}
+  </div>
+</section>

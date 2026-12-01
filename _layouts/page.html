@@ -1,0 +1,38 @@
+---
+layout: base
+---
+<div class="phead">
+  <div class="wrap">
+    <div>
+      <div class="crumbs"><a href="{{ '/' | relative_url }}">Home</a>{% if page.parent %} / <a href="{{ page.parent.url | relative_url }}">{{ page.parent.label }}</a>{% endif %}</div>
+      <h1>{{ page.title }}</h1>
+      {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
+    </div>
+    {%- if page.marchio %}
+    <img class="phead-marchio" src="{{ page.marchio | relative_url }}" alt="" width="200" height="200">
+    {%- else %}
+    <div class="mini" aria-hidden="true">
+      <i style="--c:var(--verde)"></i><i style="--c:var(--verde);--o:.6"></i><i style="--c:#fff;--o:.85"></i><i class="x"></i><i style="--c:var(--rosso)"></i><i style="--c:var(--rosso);--o:.6"></i>
+      <i style="--c:var(--verde);--o:.6"></i><i class="x"></i><i style="--c:#fff"></i><i style="--c:#fff;--o:.6"></i><i style="--c:var(--rosso);--o:.75"></i><i style="--c:var(--rosso)"></i>
+      <i style="--c:var(--verde)"></i><i style="--c:var(--verde);--o:.8"></i><i style="--c:#fff;--o:.6"></i><i style="--c:#fff"></i><i class="x"></i><i style="--c:var(--rosso);--o:.6"></i>
+    </div>
+    {%- endif %}
+  </div>
+</div>
+{% if page.toc %}
+<div class="wrap body">
+  <nav class="toc" aria-label="In questa pagina">
+    <strong>In questa pagina</strong>
+    <ul>{% for t in page.toc %}<li><a href="#{{ t.id }}">{{ t.label }}</a></li>{% endfor %}</ul>
+  </nav>
+  <div class="content">
+{{ content }}
+  </div>
+</div>
+{% else %}
+<div class="wrap body" style="grid-template-columns:1fr">
+  <div class="content">
+{{ content }}
+  </div>
+</div>
+{% endif %}

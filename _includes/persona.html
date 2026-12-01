@@ -1,0 +1,14 @@
+{%- comment -%}
+  Scheda di una persona degli organi o dello staff.
+  Campi: nome, ruolo; facoltativi: foto, bio, email (omettere i campi vuoti).
+{%- endcomment -%}
+{%- assign p = include.p -%}
+{%- assign parti = p.nome | remove: "Prof.ssa " | remove: "Prof. " | remove: "Avv. " | remove: "Dott. " | remove: "Gen. C.A. (r.) " | remove: "Gen. C.A. " | remove: "Gen. " | split: " " -%}
+<div class="person{% if p.foto or p.bio %} person--ricca{% endif %}">
+  {%- if p.foto and p.foto != "" %}<img class="avatar" src="{{ p.foto | relative_url }}" alt="" loading="lazy">{% elsif p.bio and p.bio != "" %}<span class="avatar" aria-hidden="true">{{ parti.first | slice: 0 }}{{ parti.last | slice: 0 }}</span>{% endif %}
+  <div>
+    <strong>{{ p.nome }}</strong><span>{{ p.ruolo }}</span>
+    {%- if p.bio and p.bio != "" %}<p>{{ p.bio }}</p>{% endif %}
+    {%- if p.email and p.email != "" %}{% assign em = p.email | split: "@" %}<a class="email" href="#" data-u="{{ em[0] }}" data-d="{{ em[1] }}">Scrivi</a>{% endif %}
+  </div>
+</div>

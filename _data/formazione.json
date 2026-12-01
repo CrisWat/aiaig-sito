@@ -1,0 +1,23 @@
+{
+ "docentiAccreditati": [
+  "Giovanni Conio",
+  "Mirko Lapi",
+  "Aldo Pigoli",
+  "Antonello Vitale",
+  "Alessandro Vivaldi",
+  "Francesco Ippoliti",
+  "Francesco Giuliano"
+ ],
+ "corsiAccreditati": [
+  {
+   "nome": "Campo ISTAR",
+   "ente": "AIAIG",
+   "url": "/istar/"
+  },
+  {
+   "nome": "Diploma «Strumenti e tecniche di analisi geopolitica»",
+   "ente": "DOMìNI, Scuola di analisi geopolitica",
+   "url": "https://www.scuoladigeopolitica.it/product-page/diploma-strumenti-e-tecniche-di-analisi"
+  }
+ ]
+}

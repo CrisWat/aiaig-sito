@@ -1,0 +1,72 @@
+---
+layout: base
+---
+{%- comment -%} Il livello e il bollino "verificato" vengono dal registro, tramite il numero di tessera {%- endcomment -%}
+{%- assign row = nil -%}
+{%- for r in site.data.registro -%}{%- if r[0] == page.tessera -%}{%- assign row = r -%}{%- endif -%}{%- endfor -%}
+{%- if row -%}{%- assign livello = row[3] | default: "In attesa di inquadramento" -%}{%- else -%}{%- assign livello = page.livello -%}{%- endif -%}
+{%- assign parti = page.nome | split: " " -%}
+<div class="prof-head">
+  <div class="wrap">
+    <div class="crumbs"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/analisti/' | relative_url }}">Analisti</a></div>
+    <div class="prof-id">
+      {% if page.foto and page.foto != "" %}<img class="avatar" src="{{ page.foto | relative_url }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ parti.first | slice: 0 }}{{ parti.last | slice: 0 }}</span>{% endif %}
+      <div>
+        <h1>{{ page.nome }}</h1>
+        <p class="prof-meta">{{ livello }}{% if row %} · tessera n. {{ page.tessera }}{% endif %}{% if page.citta %} · {{ page.citta }}{% endif %}</p>
+        {% if page.titolo %}<p class="prof-title">{{ page.titolo }}</p>{% endif %}
+      </div>
+      {% if page.esempio %}<span class="stamp ex">Profilo di esempio</span>{% elsif row %}<span class="stamp ok">Socio verificato</span>{% endif %}
+    </div>
+  </div>
+</div>
+
+<div class="wrap prof-body">
+  <div>
+    <section class="prof-sec">
+      <h2>Presentazione</h2>
+      <div class="prose">{{ content }}</div>
+    </section>
+    {% if page.competenze %}<section class="prof-sec"><h2>Competenze</h2><ul class="tags">{% for c in page.competenze %}<li>{{ c }}</li>{% endfor %}</ul></section>{% endif %}
+    {% if page.aree %}<section class="prof-sec"><h2>Aree geografiche</h2><ul class="tags">{% for a in page.aree %}<li>{{ a }}</li>{% endfor %}</ul></section>{% endif %}
+    {% if page.lingue %}<section class="prof-sec"><h2>Lingue di lavoro</h2><ul class="tags">{% for l in page.lingue %}<li>{{ l.lingua }} <span>{{ l.livello }}</span></li>{% endfor %}</ul></section>{% endif %}
+  </div>
+
+  <aside class="prof-side">
+    <section class="prof-sec">
+      <h2>Disponibile per</h2>
+      <ul class="avail">
+        {%- for d in site.data.vocabolari.disponibilita %}
+        {%- if page.disponibilita contains d %}<li class="si">{{ d }}</li>{% else %}<li class="no">{{ d }}</li>{% endif %}
+        {%- endfor %}
+      </ul>
+    </section>
+
+    {%- assign pubs = "" -%}
+    {%- for p in site.data.pubblicazioni -%}{%- if p.autore and p.autore contains page.nome -%}{%- assign pubs = pubs | append: "x" -%}{%- endif -%}{%- endfor -%}
+    {% if pubs != "" %}
+    <section class="prof-sec">
+      <h2>Pubblicazioni AIAIG</h2>
+      <ul class="docs">
+        {%- for p in site.data.pubblicazioni -%}{%- if p.autore and p.autore contains page.nome %}
+        <li><a href="{{ '/pubblicazioni/' | relative_url }}#{{ p.titolo | slugify }}"><span>{{ p.titolo }}</span><span class="t">{{ p.anno }}</span></a></li>
+        {%- endif -%}{%- endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <section class="prof-sec">
+      <h2>Contatti</h2>
+      {%- if page.email -%}{%- assign em = page.email | split: "@" %}
+      <a class="btn email" href="#" data-u="{{ em[0] }}" data-d="{{ em[1] }}">Scrivi a {{ parti.first }}</a>
+      <noscript><p>{{ em[0] }} [chiocciola] {{ em[1] }}</p></noscript>
+      {%- endif %}
+      {% if page.linkedin %}<p><a href="{{ page.linkedin }}">Profilo LinkedIn</a></p>{% endif %}
+    </section>
+  </aside>
+</div>
+
+<div class="wrap prof-foot">
+  {% if row %}<p>Professionista ai sensi della legge 14 gennaio 2013, n. 4, iscritto ad AIAIG con il numero {{ page.tessera }}, livello {{ livello }}. Puoi verificarlo nel <a href="{{ '/analisti/' | relative_url }}#registro">registro dei soci</a>.</p>{% endif %}
+  <p>Profilo pubblicato su richiesta del socio, dopo la revisione del Consiglio Direttivo. I contenuti sono responsabilità del socio.</p>
+</div>

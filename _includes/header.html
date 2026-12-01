@@ -1,0 +1,17 @@
+<header class="top{% if page.section == "home" %} top-home{% endif %}" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.nome }}, {{ site.nomeEsteso }}: vai alla home"><img src="{{ '/assets/logo/marchio-colori-scuro.svg' | relative_url }}" alt="" width="64" height="64"><span class="logo-t" aria-hidden="true">Associazione Italiana Analisti<br>di Intelligence e Geopolitica</span></a>
+    <nav class="mainnav" id="nav" aria-label="Principale">
+      <ul>
+        {%- for item in site.nav %}
+        <li><a href="{{ item.url | relative_url }}"{% if item.live %} class="nav-live"{% endif %}{% if page.section == item.key %} aria-current="page"{% endif %}>{% if item.live %}<i aria-hidden="true"></i>{% endif %}{{ item.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <div class="r">
+      <a class="l" href="{{ '/area-soci/' | relative_url }}">Area soci</a>
+      <a class="btn w" href="{{ '/diventa-socio/' | relative_url }}">Diventa socio</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>

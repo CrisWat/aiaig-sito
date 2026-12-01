@@ -1,0 +1,82 @@
+{
+ "direttivo": [
+  {
+   "nome": "Cristiano Fanelli",
+   "ruolo": "Presidente"
+  },
+  {
+   "nome": "Mirko Lapi",
+   "ruolo": "Vicepresidente"
+  },
+  {
+   "nome": "Gianmarco Currao",
+   "ruolo": "Segretario Generale"
+  },
+  {
+   "nome": "Azzurra Tavelli",
+   "ruolo": "Tesoriere"
+  },
+  {
+   "nome": "Alessandro Vivaldi",
+   "ruolo": "Consigliere"
+  },
+  {
+   "nome": "Vincenza Marrari",
+   "ruolo": "Consigliera"
+  }
+ ],
+ "comitato": [
+  {
+   "nome": "Prof. Aldo Pigoli",
+   "ruolo": "Coordinatore"
+  },
+  {
+   "nome": "Giovanni Conio",
+   "ruolo": "Componente"
+  },
+  {
+   "nome": "Gen. C.A. (r.) Antonello Vitale",
+   "ruolo": "Componente"
+  },
+  {
+   "nome": "Prof. Avv. Andrea Monti",
+   "ruolo": "Componente"
+  },
+  {
+   "nome": "Dott. Mirko Lapi",
+   "ruolo": "Componente"
+  },
+  {
+   "nome": "Prof.ssa Maria Silvana de Candia",
+   "ruolo": "Componente"
+  },
+  {
+   "nome": "Gen. C.A. Nicola Gelao",
+   "ruolo": "Componente"
+  }
+ ],
+ "odc": [
+  {
+   "nome": "Gen. Antonello Vitale",
+   "ruolo": "Comitato Scientifico e di Indirizzo"
+  },
+  {
+   "nome": "Prof. Aldo Pigoli",
+   "ruolo": "Comitato Scientifico e di Indirizzo"
+  },
+  {
+   "nome": "Salvatore Licciardello",
+   "ruolo": "Socio"
+  },
+  {
+   "nome": "Francesco Cirillo",
+   "ruolo": "Socio"
+  },
+  {
+   "nome": "Stefano Consoli",
+   "ruolo": "Socio"
+  }
+ ],
+ "odcNominato": "Assemblea dei soci del 23 settembre 2023",
+ "staff": []
+}

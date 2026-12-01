@@ -1,0 +1,19 @@
+{
+  "nota": "Città verso cui partono le linee della mappa in home, da Roma. A ogni apertura della pagina se ne mostrano «quante», scelte a caso. Coordinate in gradi decimali: lat positiva = nord, lon negativa = ovest.",
+  "quante": 5,
+  "origine": { "nome": "Roma", "lat": 41.9, "lon": 12.5 },
+  "citta": [
+    { "nome": "Washington", "lat": 38.9, "lon": -77.04 },
+    { "nome": "Kyiv", "lat": 50.45, "lon": 30.52 },
+    { "nome": "Mosca", "lat": 55.76, "lon": 37.62 },
+    { "nome": "Ankara", "lat": 39.93, "lon": 32.85 },
+    { "nome": "Tripoli", "lat": 32.89, "lon": 13.19 },
+    { "nome": "Il Cairo", "lat": 30.04, "lon": 31.24 },
+    { "nome": "Teheran", "lat": 35.69, "lon": 51.39 },
+    { "nome": "Addis Abeba", "lat": 9.03, "lon": 38.76 },
+    { "nome": "Niamey", "lat": 13.51, "lon": 2.11 },
+    { "nome": "Nuova Delhi", "lat": 28.61, "lon": 77.21 },
+    { "nome": "Pechino", "lat": 39.9, "lon": 116.4 },
+    { "nome": "Taipei", "lat": 25.03, "lon": 121.56 }
+  ]
+}

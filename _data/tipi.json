@@ -1,0 +1,5 @@
+{
+  "report": { "label": "Report di intelligence", "sigla": "RI", "c": "var(--navy)", "c_scuro": "#e8edf6" },
+  "paper": { "label": "Paper tecnici", "sigla": "PT", "c": "var(--verde)", "c_scuro": "#79af44" },
+  "partnership": { "label": "In partnership", "sigla": "QP", "c": "var(--rosso)", "c_scuro": "#e0393e" }
+}

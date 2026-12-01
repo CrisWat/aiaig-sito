@@ -1,0 +1,142 @@
+[
+ {
+  "natura": "Formativa",
+  "attivita": "Campo ISTAR",
+  "unita": "Evento",
+  "cf": "20",
+  "max": "30"
+ },
+ {
+  "natura": "Formativa",
+  "attivita": "Notte dell'analista",
+  "unita": "Evento",
+  "cf": "3",
+  "max": "15"
+ },
+ {
+  "natura": "Formativa",
+  "attivita": "Corsi accreditati (es. Domìni, Proteggimi, OSINTITALIA)",
+  "unita": "Ora",
+  "cf": "0,5",
+  "max": "45"
+ },
+ {
+  "natura": "Formativa",
+  "attivita": "Dottorato di ricerca in corso in materia rilevante",
+  "unita": "Anno",
+  "cf": "15",
+  "max": "45"
+ },
+ {
+  "natura": "Formativa",
+  "attivita": "Assegno di ricerca in corso in materia rilevante",
+  "unita": "Anno",
+  "cf": "10",
+  "max": "30"
+ },
+ {
+  "natura": "Formativa",
+  "attivita": "Research paper o analisi con revisione",
+  "unita": "Documento",
+  "cf": "3",
+  "max": "18"
+ },
+ {
+  "natura": "Formativa",
+  "attivita": "Paper in pubblicazione scientifica",
+  "unita": "Documento",
+  "cf": "3",
+  "max": "18"
+ },
+ {
+  "natura": "Formativa",
+  "attivita": "Elaborato NextGen seguito come mentor e pubblicato da AIAIG (qualsiasi firma)",
+  "unita": "Documento",
+  "cf": "5",
+  "max": "—"
+ },
+ {
+  "natura": "Operativa",
+  "attivita": "Attività professionale nello staff AIAIG",
+  "unita": "Mese",
+  "cf": "1",
+  "max": "30"
+ },
+ {
+  "natura": "Operativa",
+  "attivita": "Attività professionale o tirocinio in materia rilevante",
+  "unita": "Mese",
+  "cf": "1",
+  "max": "30"
+ },
+ {
+  "natura": "Operativa",
+  "attivita": "Mentor nel percorso AIAIG NextGen",
+  "unita": "Anno",
+  "cf": "5",
+  "max": "15"
+ },
+ {
+  "natura": "Informativa",
+  "attivita": "Partecipazione a webinar o convegno in materia rilevante",
+  "unita": "Ora",
+  "cf": "0,25",
+  "max": "6"
+ },
+ {
+  "natura": "Informativa",
+  "attivita": "Partecipazione al Giovedì dell'analista",
+  "unita": "Evento",
+  "cf": "0,5",
+  "max": "18"
+ },
+ {
+  "natura": "Informativa",
+  "attivita": "Convegni AIAIG (partecipante)",
+  "unita": "Evento",
+  "cf": "1",
+  "max": "3"
+ },
+ {
+  "natura": "Informativa",
+  "attivita": "Relatore in webinar o convegno in materia rilevante",
+  "unita": "Ora",
+  "cf": "0,5",
+  "max": "6"
+ },
+ {
+  "natura": "Informativa",
+  "attivita": "Relatore al Giovedì dell'analista",
+  "unita": "Evento",
+  "cf": "1",
+  "max": "3"
+ },
+ {
+  "natura": "Informativa",
+  "attivita": "Articolo divulgativo, cartaceo o online",
+  "unita": "Documento",
+  "cf": "0,5",
+  "max": "6"
+ },
+ {
+  "natura": "Certificazioni",
+  "attivita": "Certificazione UNI-ISO e simili attinenti alla disciplina",
+  "unita": "Certificazione",
+  "cf": "5",
+  "max": "15"
+ },
+ {
+  "natura": "Certificazioni",
+  "attivita": "Certificazione linguistica, lingue europee (min. B2)",
+  "unita": "Certificazione",
+  "cf": "3",
+  "max": "9"
+ },
+ {
+  "natura": "Certificazioni",
+  "attivita": "Certificazione linguistica, lingue non europee (min. A2)",
+  "unita": "Certificazione",
+  "cf": "3",
+  "max": "9"
+ }
+]
