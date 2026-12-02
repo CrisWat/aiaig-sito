@@ -1,0 +1,4 @@
+{%- comment -%} Riquadro che indica la foto da inserire: compare solo nell'anteprima (anteprima: true in _config.yml). {%- endcomment -%}
+{%- if site.anteprima and include.testo -%}
+<div class="foto-segnaposto {{ include.classe }}" aria-hidden="true"><strong>Foto da inserire</strong><span>{{ include.testo }}</span></div>
+{%- endif -%}

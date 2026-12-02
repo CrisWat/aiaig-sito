@@ -1,17 +1,25 @@
-<header class="top{% if page.section == "home" %} top-home{% endif %}" id="top">
-  <div class="wrap bar">
-    <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.nome }}, {{ site.nomeEsteso }}: vai alla home"><img src="{{ '/assets/logo/marchio-colori-scuro.svg' | relative_url }}" alt="" width="64" height="64"><span class="logo-t" aria-hidden="true">Associazione Italiana Analisti<br>di Intelligence e Geopolitica</span></a>
+<header class="top" id="top">
+  <div class="wrap">
+    <div class="top-riga">
+      <span>Associazione professionale ai sensi della legge 4/2013</span>
+      <span class="top-link"><a href="{{ '/area-soci/' | relative_url }}">Area soci</a><a href="{{ '/sportello/' | relative_url }}">Sportello del cittadino</a><a href="{{ '/contatti/' | relative_url }}">Contatti</a></span>
+    </div>
+    <div class="testata">
+      <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.nome }}, {{ site.nomeEsteso }}: vai alla home"><img src="{{ '/assets/logo/logo-chiaro.svg' | relative_url }}" alt="" width="132" height="95"></a>
+      <a class="testata-nome" href="{{ '/' | relative_url }}" tabindex="-1" aria-hidden="true">{{ site.nomeEsteso }}</a>
+      <div class="r">
+        <a class="btn" href="{{ '/diventa-socio/' | relative_url }}">Diventa socio</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      </div>
+    </div>
     <nav class="mainnav" id="nav" aria-label="Principale">
       <ul>
         {%- for item in site.nav %}
-        <li><a href="{{ item.url | relative_url }}"{% if item.live %} class="nav-live"{% endif %}{% if page.section == item.key %} aria-current="page"{% endif %}>{% if item.live %}<i aria-hidden="true"></i>{% endif %}{{ item.label }}</a></li>
+        <li><a href="{{ item.url | relative_url }}"{% if page.section == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
         {%- endfor %}
+        <li class="solo-menu"><a href="{{ '/area-soci/' | relative_url }}">Area soci</a></li>
+        <li class="solo-menu"><a href="{{ '/contatti/' | relative_url }}">Contatti</a></li>
       </ul>
     </nav>
-    <div class="r">
-      <a class="l" href="{{ '/area-soci/' | relative_url }}">Area soci</a>
-      <a class="btn w" href="{{ '/diventa-socio/' | relative_url }}">Diventa socio</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    </div>
   </div>
 </header>

@@ -1,0 +1,2 @@
+{%- comment -%} Data in italiano: {% include data-it.html d=notizia %} (usa «quando» se c'è, altrimenti «data») {%- endcomment -%}
+{%- if include.d.quando -%}{{ include.d.quando }}{%- elsif include.d.data -%}{%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}{%- assign m = include.d.data | date: "%-m" | minus: 1 -%}{{ include.d.data | date: "%-d" }} {{ mesi[m] }} {{ include.d.data | date: "%Y" }}{%- endif -%}

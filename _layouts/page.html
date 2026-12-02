@@ -8,17 +8,11 @@ layout: base
       <h1>{{ page.title }}</h1>
       {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
       {%- if page.azioni %}
-      <div class="ctas phead-azioni">{% for a in page.azioni %}<a class="btn {{ a.stile | default: 'w' }}" href="{{ a.url | relative_url }}">{{ a.label }}</a>{% endfor %}</div>
+      <div class="ctas phead-azioni">{% for a in page.azioni %}<a class="btn {{ a.stile }}" href="{{ a.url | relative_url }}">{{ a.label }}</a>{% endfor %}</div>
       {%- endif %}
     </div>
     {%- if page.marchio %}
-    <img class="phead-marchio" src="{{ page.marchio | relative_url }}" alt="" width="200" height="200">
-    {%- else %}
-    <div class="mini" aria-hidden="true">
-      <i style="--c:var(--verde)"></i><i style="--c:var(--verde);--o:.6"></i><i style="--c:#fff;--o:.85"></i><i class="x"></i><i style="--c:var(--rosso)"></i><i style="--c:var(--rosso);--o:.6"></i>
-      <i style="--c:var(--verde);--o:.6"></i><i class="x"></i><i style="--c:#fff"></i><i style="--c:#fff;--o:.6"></i><i style="--c:var(--rosso);--o:.75"></i><i style="--c:var(--rosso)"></i>
-      <i style="--c:var(--verde)"></i><i style="--c:var(--verde);--o:.8"></i><i style="--c:#fff;--o:.6"></i><i style="--c:#fff"></i><i class="x"></i><i style="--c:var(--rosso);--o:.6"></i>
-    </div>
+    <img class="phead-marchio" src="{{ page.marchio | relative_url }}" alt="" width="120" height="120">
     {%- endif %}
   </div>
 </div>

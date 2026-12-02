@@ -45,21 +45,30 @@ moduli_endpoint: "https://script.google.com/macros/s/AKfycbyAJrjUfcIQTAXvJYQSk0d
 # Menu principale
 nav:
   - { label: Associazione, url: /associazione/, key: associazione }
-  - { label: Analisti, url: /analisti/, key: analisti }
+  - { label: Analisti e registro, url: /analisti/, key: analisti }
   - { label: Pubblicazioni, url: /pubblicazioni/, key: pubblicazioni }
-  - { label: Formazione, url: /formazione/, key: formazione }
+  - { label: Formazione e ISTAR, url: /formazione/, key: formazione }
   - { label: NextGen, url: /nextgen/, key: nextgen }
-  - { label: Sala situazione, url: /pubblicazioni/sala-situazione/, key: sala, live: true }
+  - { label: Notizie, url: /notizie/, key: notizie }
+
+# Anno di fondazione (home, «L'associazione in breve»)
+fondazione: 2020
 
 # Profili dei soci: un file per socio nella cartella _soci
 collections:
   soci:
     output: true
     permalink: /analisti/:name/
+  # Notizie: un file per notizia nella cartella _notizie (vedi README)
+  notizie:
+    output: true
+    permalink: /notizie/:name/
 
 defaults:
   - scope: { path: "", type: soci }
     values: { layout: socio, section: analisti }
+  - scope: { path: "", type: notizie }
+    values: { layout: notizia, section: notizie }
 
 # Mostra i profili di esempio (in _soci, con "esempio: true").
 # Impostare a false prima della pubblicazione.

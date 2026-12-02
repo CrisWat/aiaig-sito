@@ -43,6 +43,17 @@ privacy.html, area-soci.html, 404.html
 
 Per aggiungere una pubblicazione, un evento o un nuovo socio basta modificare il file JSON corrispondente. Nei JSON, un campo che non serve si toglie del tutto invece di lasciarlo vuoto: per esempio una pubblicazione senza link non ha la riga `"url"`.
 
+## Impostazione editoriale (dicembre 2026)
+
+Dal 2 dicembre 2026 il sito ha un'impostazione da rivista (direzione «B» scelta dal presidente). La versione precedente è in `SITO/backup/sito-jekyll-2026-12-02-prima-del-restyling`.
+
+- **Caratteri:** IBM Plex Serif per titoli e testi lunghi, IBM Plex Sans per il resto, ospitati nel sito (`assets/fonts`, licenza OFL). La Sala situazione mantiene Barlow.
+- **Testata:** riga di servizio (Area soci, Sportello, Contatti), logo e nome, menu con filetto blu. Il menu sta in `_config.yml` → `nav`.
+- **Home** (`index.html`): notizia in primo piano, agenda (prime tre voci di `_data/eventi.json` → `prossimi`), ricerca nel registro, lettera del presidente, l'associazione in breve (senza il numero dei soci, per scelta del presidente), ultime notizie, NextGen.
+- **Notizie:** un file per notizia in `_notizie/`, pubblicato in `/notizie/nome-del-file/` e nell'elenco `/notizie/`. Campi: `title`, `data` (AAAA-MM-GG, serve anche per l'ordine), `quando` (facoltativo: testo al posto della data, per esempio «2025»), `categoria`, `sommario`, `primo_piano: true` (la più recente con questo campo va in apertura della home), `immagine` e `immagine_alt` (facoltativi), `link` (facoltativo: pulsante verso una pagina esterna), `firma`. Il testo va sotto il front matter, in Markdown.
+- **Lettera del presidente:** in `_data/home.json` → `lettera` (`testo` in Markdown, `firma`, `ruolo`, `foto`). Con il testo vuoto la sezione non compare.
+- **Foto:** con `anteprima: true` i riquadri grigi «Foto da inserire» indicano dove va una foto (`foto_suggerita` nelle notizie). Con `anteprima: false` i riquadri spariscono e le notizie senza immagine compaiono solo con il testo.
+
 ## Sala situazione (/pubblicazioni/sala-situazione/)
 
 La pagina `sala-situazione.html` (script `assets/js/sala-situazione.js`) mostra le pubblicazioni sulla mappa e le raggruppa per area, tipo, tema o anno. Legge da `_data/pubblicazioni.json` questi campi, tutti facoltativi:

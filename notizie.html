@@ -1,0 +1,18 @@
+---
+layout: page
+permalink: /notizie/
+title: Notizie
+section: notizie
+intro: "Che cosa succede in AIAIG: decisioni dell'associazione, eventi, formazione."
+description: "Le notizie di AIAIG, Associazione Italiana Analisti di Intelligence e Geopolitica: eventi, formazione, decisioni dell'associazione."
+---
+{%- assign notizie = site.notizie | sort: "data" | reverse %}
+<ul class="notizie-elenco">
+  {%- for n in notizie %}
+  <li>
+    <p class="occhiello">{{ n.categoria }} · {% include data-it.html d=n %}</p>
+    <h2><a href="{{ n.url | relative_url }}">{{ n.title }}</a></h2>
+    {%- if n.sommario %}<p>{{ n.sommario }}</p>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>

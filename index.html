@@ -3,67 +3,90 @@ layout: base
 title: Home
 section: home
 ---
-<div class="hero">
-  <div class="wrap hero-top">
-    <img class="hero-logo" src="{{ '/assets/logo/logo-colori-scuro.svg' | relative_url }}" alt="{{ site.nome }}, {{ site.nomeEsteso }}" width="376" height="272">
-    <div class="hero-testo">
-      <h1>Capire prima.<span><span class="rosso">Decidere</span> meglio.</span></h1>
-      <p>AIAIG riunisce in Italia i professionisti dell'analisi di intelligence e geopolitica: ricompongono fonti, segnali e contesti in valutazioni utili a chi decide. Noi ne verifichiamo le competenze.</p>
-      <div class="ctas"><a class="btn w" href="{{ '/analisti/' | relative_url }}">Trova un analista</a><a class="btn o" href="{{ '/pubblicazioni/' | relative_url }}">Leggi le analisi</a><a class="btn sala-cta" href="{{ '/pubblicazioni/sala-situazione/' | relative_url }}"><i aria-hidden="true"></i>Apri la Sala situazione</a></div>
-    </div>
+{%- assign notizie = site.notizie | sort: "data" | reverse -%}
+{%- assign pp = notizie | where: "primo_piano", true | first -%}
+{%- unless pp -%}{%- assign pp = notizie.first -%}{%- endunless -%}
+{%- assign L = site.data.home.lettera -%}
+<div class="wrap home">
+
+  <div class="home-apertura">
+    {%- if pp %}
+    <article class="primo-piano">
+      {%- if pp.immagine %}
+      <a class="pp-foto" href="{{ pp.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ pp.immagine | relative_url }}" alt=""></a>
+      {%- else %}{% include foto-segnaposto.html testo=pp.foto_suggerita classe="pp-foto" %}{% endif %}
+      <p class="occhiello rosso">In primo piano</p>
+      <h1><a href="{{ pp.url | relative_url }}">{{ pp.title }}</a></h1>
+      {%- if pp.sommario %}<p class="sommario">{{ pp.sommario }}</p>{% endif %}
+      <p class="note">{% include data-it.html d=pp %}{% if pp.firma %} · {{ pp.firma }}{% endif %}</p>
+    </article>
+    {%- endif %}
+
+    <aside class="home-lato">
+      <h2 class="et">Agenda</h2>
+      <ul class="agenda-l">
+        {%- for e in site.data.eventi.prossimi limit: 3 %}
+        <li>
+          <span class="quando">{{ e.quando }}</span>
+          <a href="{{ e.url | relative_url }}">{{ e.titolo }}</a>
+          <span class="nota-ev">{{ e.testo }}{% if e.crediti and e.crediti != "Iscrizioni" %} Per i soci: {{ e.crediti }}.{% endif %}</span>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p class="tutti"><a href="{{ '/formazione/#appuntamenti' | relative_url }}">Tutti gli appuntamenti</a></p>
+
+      <h2 class="et">Verifica un analista</h2>
+      <form class="verifica" action="{{ '/analisti/' | relative_url }}#registro" method="get" role="search">
+        <label for="v-q">Nome, cognome o numero di tessera, nel registro pubblico</label>
+        <div><input id="v-q" name="q" type="search" autocomplete="off"><button class="btn" type="submit">Cerca</button></div>
+      </form>
+    </aside>
   </div>
-  <div class="wrap">
-    <div class="map" id="map">
-      <svg viewBox="0 0 {{ site.data.mappa.W }} {{ site.data.mappa.H }}" aria-hidden="true"><path class="dots" d="{{ site.data.mappa.d }}"/><g id="arcs"></g></svg>
-      <span class="spot home" aria-hidden="true"></span>
-      <div class="legend">Alcune delle aree che seguiamo.</div>
+
+  <section class="home-fascia" aria-label="L'associazione">
+    {%- if L.testo != "" or site.anteprima %}
+    <div class="lettera">
+      <h2 class="et">Lettera del presidente</h2>
+      <div class="lettera-corpo">
+        {%- if L.foto != "" %}<img class="lettera-foto" src="{{ L.foto | relative_url }}" alt="{{ L.firma }}">{% elsif site.anteprima %}<div class="foto-segnaposto lettera-foto" aria-hidden="true"><strong>Foto da inserire</strong><span>Ritratto del presidente</span></div>{% endif %}
+        <div class="serif">
+          {%- if L.testo != "" %}{{ L.testo | markdownify }}{% else %}<p>[Qui va la lettera del presidente, in _data/home.json: qualche riga in prima persona su perché esiste AIAIG, che cosa è cambiato nell'ultimo anno, che cosa vi aspettate dai soci e da chi vi cerca.]</p>{% endif %}
+          <p class="firma"><strong>{{ L.firma }}</strong>, {{ L.ruolo }}</p>
+        </div>
+      </div>
     </div>
-  </div>
+    {%- endif %}
+    <div class="in-breve">
+      <h2 class="et">L'associazione in breve</h2>
+      <p class="serif">Fondata nel {{ site.fondazione }}, associazione professionale ai sensi della legge 4/2013, AIAIG riunisce analisti di intelligence e geopolitica con competenze verificate, iscritti in un registro pubblico. Si entra con un esame di verifica delle competenze, si resta con 60 crediti di formazione ogni tre anni.</p>
+      <ul class="link-l">
+        <li><a href="{{ '/associazione/' | relative_url }}">Chi siamo e come siamo organizzati</a></li>
+        <li><a href="{{ '/diventa-socio/' | relative_url }}">Requisiti per diventare socio</a></li>
+        <li><a href="{{ '/associazione/#documenti' | relative_url }}">Statuto, codice etico e regolamenti</a></li>
+      </ul>
+    </div>
+  </section>
+
+  {%- assign altre = notizie | where_exp: "n", "n.url != pp.url" %}
+  {%- if altre.size > 0 %}
+  <section class="home-notizie">
+    <div class="sez-testa"><h2 class="et">Dall'associazione</h2><a href="{{ '/notizie/' | relative_url }}">Tutte le notizie</a></div>
+    <div class="notizie-griglia">
+      {%- for n in altre limit: 3 %}
+      <article>
+        <p class="occhiello">{% include data-it.html d=n %} · {{ n.categoria }}</p>
+        <h3><a href="{{ n.url | relative_url }}">{{ n.title }}</a></h3>
+        {%- if n.sommario %}<p>{{ n.sommario }}</p>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
+  <section class="home-ng" aria-label="AIAIG NextGen">
+    <img src="{{ '/assets/logo/nextgen/nextgen-logo.svg' | relative_url }}" alt="AIAIG NextGen" width="234" height="90">
+    <p class="serif">Non hai ancora i requisiti per associarti? Con NextGen inizi con un mentor, fino alla tua prima analisi revisionata.</p>
+    <a class="btn ol" href="{{ '/nextgen/' | relative_url }}">Scopri NextGen</a>
+  </section>
+
 </div>
-<script>window.MAPPA={W:{{ site.data.mappa.W }},H:{{ site.data.mappa.H }},proiezione:{{ site.data.mappa.proiezione | jsonify }},quante:{{ site.data.citta.quante }},origine:{{ site.data.citta.origine | jsonify }},citta:{{ site.data.citta.citta | jsonify }}};</script>
-
-<section class="blk wrap">
-  <h2>Che cosa fa AIAIG</h2>
-  <p class="lead">Un'associazione professionale per una professione che in Italia non ha un albo: per questo gli standard li scriviamo e li verifichiamo noi.</p>
-  <div class="pillars">
-    <div class="pillar" style="--c:var(--navy)"><h3>Standard e qualifiche</h3><p>Tre livelli professionali, un esame di verifica e un codice etico vincolante per tutti i soci.</p><a href="{{ '/diventa-socio/#requisiti' | relative_url }}">Requisiti</a></div>
-    <div class="pillar" style="--c:var(--verde)"><h3>Formazione continua</h3><p><a href="{{ '/istar/' | relative_url }}">Campo ISTAR</a>, incontri tra soci, corsi accreditati: 60 crediti ogni tre anni per restare aggiornati.</p><a href="{{ '/formazione/' | relative_url }}">La formazione</a></div>
-    <div class="pillar" style="--c:#c7ced9"><h3>Analisi e pubblicazioni</h3><p>Report, paper e quaderni firmati dai soci e realizzati con i partner.</p><a href="{{ '/pubblicazioni/' | relative_url }}">Leggi le analisi</a></div>
-    <div class="pillar" style="--c:var(--rosso)"><h3>Rete professionale</h3><p>Relazioni con università, istituzioni e partner per creare occasioni concrete per chi è socio.</p><a href="{{ '/associazione/#partner' | relative_url }}">Partner</a></div>
-  </div>
-</section>
-
-<div class="doors">
-  <a class="door d1" href="{{ '/diventa-socio/' | relative_url }}"><small>Sei un analista</small><div><h3>Fai riconoscere le tue competenze</h3><p>Verifica delle competenze, tre livelli professionali, un codice etico condiviso.</p><span class="go-l">Diventa socio</span></div></a>
-  <a class="door d2" href="{{ '/analisti/' | relative_url }}"><small>Cerchi un analista</small><div><h3>Trova chi ti serve tra i soci</h3><p>Il registro dei soci, con la qualifica professionale di ciascuno.</p><span class="go-l">Cerca tra i soci</span></div></a>
-  <a class="door d3" href="{{ '/sportello/' | relative_url }}"><small>Hai bisogno di assistenza</small><div><h3>Sportello del cittadino</h3><p>Informazioni sulla professione e segnalazioni sui servizi dei soci, come prevede la legge 4/2013.</p><span class="go-l">Vai allo sportello</span></div></a>
-</div>
-
-<section class="blk wrap">
-  <h2>Prossimi appuntamenti</h2>
-  <p class="lead">Ogni attività vale crediti di formazione per i soci.</p>
-  <div class="agenda">
-    {%- for e in site.data.eventi.prossimi %}
-    <div class="ev"><div class="when">{{ e.quando }}</div><h3><a href="{{ e.url | relative_url }}">{{ e.titolo }}</a></h3><p>{{ e.testo }}</p><span class="badge">{{ e.crediti }}</span></div>
-    {%- endfor %}
-  </div>
-</section>
-
-<section class="blk ng">
-  <div class="wrap ng-grid">
-    <div>
-      <h2 class="ng-logo"><img src="{{ '/assets/logo/nextgen/nextgen-logo-negativo.svg' | relative_url }}" alt="AIAIG NextGen" width="390" height="150"></h2>
-      <p class="lead">Per chi vuole entrare nella professione e non ha ancora i requisiti per associarsi. Un percorso guidato fino alla prima analisi revisionata.</p>
-      <ol class="path">
-        <li><strong>Selezione</strong><span>Valutazione delle candidature</span></li>
-        <li><strong>Formazione</strong><span>Metodo e strumenti</span></li>
-        <li><strong>Mentoring</strong><span>Un analista esperto</span></li>
-        <li><strong>Analisi</strong><span>Un elaborato seguito dal mentor</span></li>
-        <li><strong>Revisione</strong><span>Valutazione qualitativa</span></li>
-        <li><strong>Pubblicazione</strong><span>Se supera la revisione</span></li>
-      </ol>
-      <div class="facts"><a class="btn w" href="{{ '/nextgen/' | relative_url }}">Scopri NextGen</a><p>100 € l'anno, durata 12 mesi rinnovabile una volta.</p></div>
-    </div>
-    <div class="field" id="field" aria-hidden="true"></div>
-  </div>
-</section>
