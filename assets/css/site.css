@@ -83,7 +83,7 @@ h2.et,.et{font:600 13px/1.3 var(--sans);letter-spacing:.1em;text-transform:upper
 .avviso strong{font-weight:600;color:var(--rosso);margin-right:6px}
 .avviso a{color:var(--navy);font-weight:600}
 .apertura-foto{margin:0 0 22px}
-.apertura-foto img{display:block;width:100%;height:auto;aspect-ratio:1537/1023;object-fit:cover}
+.apertura-foto img{display:block;width:100%;height:auto}
 .apertura-foto figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .apertura h1{font-size:40px;line-height:1.15;margin:0 0 14px}
 .apertura-link{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}

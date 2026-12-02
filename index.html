@@ -20,7 +20,7 @@ section: home
   <div class="home-apertura">
     <div class="apertura">
       <figure class="apertura-foto">
-        <img src="{{ A.foto | relative_url }}" alt="{{ A.foto_alt }}" width="1537" height="1023">
+        <img src="{{ A.foto | relative_url }}" alt="{{ A.foto_alt }}" width="1536" height="1024">
         {%- if A.didascalia and A.didascalia != "" %}<figcaption>{{ A.didascalia }}</figcaption>{% elsif site.anteprima %}<figcaption>[Didascalia: evento, luogo, anno ed eventuale autore della foto]</figcaption>{% endif %}
       </figure>
       <h1>{{ A.titolo }}</h1>
