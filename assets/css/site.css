@@ -2,7 +2,7 @@
    Colori ufficiali: blu #182e58, verde #79af44, rosso #c41520
    Caratteri: IBM Plex Serif per titoli e testi lunghi, IBM Plex Sans per il resto.
    La versione precedente è in SITO/backup/sito-jekyll-2026-12-02-prima-del-restyling */
-@import url("../fonts/fonts.css");
+@import url("../fonts/fonts.css?v=20261202"); /* cambiare il numero quando si modifica fonts.css */
 
 :root{
   --navy:#182e58; --deep:#0f1f40; --line:#2a4576; --dot:#34558c;

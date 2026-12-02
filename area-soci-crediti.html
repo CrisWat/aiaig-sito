@@ -132,4 +132,4 @@ robots: noindex
   <script type="application/json" id="cr-registro">{{ site.data.registro | jsonify }}</script>
 </section>
 
-<script src="{{ '/assets/js/crediti.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/crediti.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

@@ -77,4 +77,4 @@ description: "Le analisi di AIAIG sulla mappa: per area geografica, tipo di prod
   <noscript><div class="wrap"><p>Questa pagina ha bisogno di JavaScript. Trovi tutte le pubblicazioni nell'<a href="{{ '/pubblicazioni/' | relative_url }}">elenco</a>.</p></div></noscript>
 </div>
 <script type="application/json" id="sala-dati">{"W":{{ site.data.mappa.W }},"H":{{ site.data.mappa.H }},"proiezione":{{ site.data.mappa.proiezione | jsonify }},"tipi":{{ site.data.tipi | jsonify }},"elenco":{{ '/pubblicazioni/' | relative_url | jsonify }},"pubblicazioni":[{%- for p in site.data.pubblicazioni -%}{%- unless forloop.first -%},{%- endunless -%}{"p":{{ p | jsonify }},"slug":{{ p.titolo | slugify | jsonify }}}{%- endfor -%}]}</script>
-<script src="{{ '/assets/js/sala-situazione.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/sala-situazione.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
