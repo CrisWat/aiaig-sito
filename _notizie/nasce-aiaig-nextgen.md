@@ -2,7 +2,6 @@
 title: "Nasce AIAIG NextGen: un percorso per chi vuole fare l'analista"
 data: 2026-11-23            # DA CONFERMARE: data di approvazione del regolamento
 categoria: Associazione
-primo_piano: true
 sommario: "Studenti, laureandi e neolaureati lavorano per un anno con un analista esperto fino a una prima analisi revisionata. Le candidature si presentano con lo stesso modulo dell'adesione."
 firma: Consiglio Direttivo
 foto_suggerita: "L'ultimo evento: la sala piena, un relatore al tavolo, il pubblico di spalle. Orizzontale, ripresa dal fondo della sala."

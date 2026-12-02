@@ -1,4 +1,17 @@
 {
+ "apertura": {
+  "titolo": "Gli analisti di intelligence e geopolitica, con competenze verificate.",
+  "testo": "In Italia questa professione non ha un albo. AIAIG scrive gli standard, verifica le competenze dei soci con un esame, ne cura la formazione continua e pubblica il registro dei soci.",
+  "foto": "/assets/foto/home-sala-conferenza.jpg",
+  "foto_alt": "Una sala piena durante una conferenza AIAIG: il pubblico di spalle, un relatore al leggio e il logo dell'associazione proiettato sullo schermo.",
+  "didascalia": ""
+ },
+ "avviso": {
+  "etichetta": "",
+  "testo": "",
+  "link": "",
+  "link_testo": ""
+ },
  "lettera": {
   "testo": "",
   "firma": "Cristiano Fanelli",

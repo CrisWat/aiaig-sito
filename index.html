@@ -3,24 +3,30 @@ layout: base
 title: Home
 section: home
 ---
+{%- comment -%}
+  Home quasi fissa: i testi dell'apertura, l'avviso e la lettera del presidente stanno in _data/home.json.
+  Le notizie hanno la loro sezione (/notizie/); qui compaiono solo i titoli delle ultime tre.
+{%- endcomment -%}
+{%- assign H = site.data.home -%}
+{%- assign A = H.apertura -%}
+{%- assign L = H.lettera -%}
 {%- assign notizie = site.notizie | sort: "data" | reverse -%}
-{%- assign pp = notizie | where: "primo_piano", true | first -%}
-{%- unless pp -%}{%- assign pp = notizie.first -%}{%- endunless -%}
-{%- assign L = site.data.home.lettera -%}
 <div class="wrap home">
 
+  {%- if H.avviso.testo and H.avviso.testo != "" %}
+  <p class="avviso"><strong>{{ H.avviso.etichetta | default: "Avviso" }}</strong> {{ H.avviso.testo }}{% if H.avviso.link and H.avviso.link != "" %} <a href="{{ H.avviso.link | relative_url }}">{{ H.avviso.link_testo | default: "Leggi" }}</a>{% endif %}</p>
+  {%- endif %}
+
   <div class="home-apertura">
-    {%- if pp %}
-    <article class="primo-piano">
-      {%- if pp.immagine %}
-      <a class="pp-foto" href="{{ pp.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ pp.immagine | relative_url }}" alt=""></a>
-      {%- else %}{% include foto-segnaposto.html testo=pp.foto_suggerita classe="pp-foto" %}{% endif %}
-      <p class="occhiello rosso">In primo piano</p>
-      <h1><a href="{{ pp.url | relative_url }}">{{ pp.title }}</a></h1>
-      {%- if pp.sommario %}<p class="sommario">{{ pp.sommario }}</p>{% endif %}
-      <p class="note">{% include data-it.html d=pp %}{% if pp.firma %} · {{ pp.firma }}{% endif %}</p>
-    </article>
-    {%- endif %}
+    <div class="apertura">
+      <figure class="apertura-foto">
+        <img src="{{ A.foto | relative_url }}" alt="{{ A.foto_alt }}" width="1537" height="1023">
+        {%- if A.didascalia and A.didascalia != "" %}<figcaption>{{ A.didascalia }}</figcaption>{% elsif site.anteprima %}<figcaption>[Didascalia: evento, luogo, anno ed eventuale autore della foto]</figcaption>{% endif %}
+      </figure>
+      <h1>{{ A.titolo }}</h1>
+      <p class="sommario">{{ A.testo }}</p>
+      <p class="apertura-link"><a class="btn" href="{{ '/analisti/' | relative_url }}">Cerca un analista nel registro</a><a class="btn ol" href="{{ '/diventa-socio/' | relative_url }}">Come diventare socio</a></p>
+    </div>
 
     <aside class="home-lato">
       <h2 class="et">Agenda</h2>
@@ -67,16 +73,14 @@ section: home
     </div>
   </section>
 
-  {%- assign altre = notizie | where_exp: "n", "n.url != pp.url" %}
-  {%- if altre.size > 0 %}
+  {%- if notizie.size > 0 %}
   <section class="home-notizie">
-    <div class="sez-testa"><h2 class="et">Dall'associazione</h2><a href="{{ '/notizie/' | relative_url }}">Tutte le notizie</a></div>
+    <div class="sez-testa"><h2 class="et">Ultime notizie</h2><a href="{{ '/notizie/' | relative_url }}">Tutte le notizie</a></div>
     <div class="notizie-griglia">
-      {%- for n in altre limit: 3 %}
+      {%- for n in notizie limit: 3 %}
       <article>
         <p class="occhiello">{% include data-it.html d=n %} · {{ n.categoria }}</p>
         <h3><a href="{{ n.url | relative_url }}">{{ n.title }}</a></h3>
-        {%- if n.sommario %}<p>{{ n.sommario }}</p>{% endif %}
       </article>
       {%- endfor %}
     </div>
