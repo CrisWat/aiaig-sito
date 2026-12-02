@@ -1,0 +1,43 @@
+# Aggiorna la rassegna (pagina /rassegna/) ogni 6 ore e quando la si avvia a mano
+# dalla scheda Actions di GitHub ("Aggiorna la rassegna" → Run workflow).
+name: Aggiorna la rassegna
+
+on:
+  schedule:
+    - cron: "17 5,11,17,23 * * *"   # orari in UTC: 6:17, 12:17, 18:17, 0:17 ora italiana (inverno)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: rassegna
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install feedparser pyyaml
+      - run: python scripts/rassegna.py
+      - name: Salva e ripubblica il sito
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- _data/rassegna.json && ! git status --porcelain -- _data/rassegna.json | grep -q .; then
+            echo "Nessuna novità"; exit 0
+          fi
+          git config user.name "Rassegna AIAIG"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/rassegna.json
+          git commit -m "Rassegna aggiornata"
+          git pull --rebase
+          git push
+          # chiede a GitHub Pages di ricostruire il sito con i nuovi articoli
+          curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true

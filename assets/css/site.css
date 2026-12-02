@@ -574,6 +574,22 @@ footer.foot{background:var(--paper);border-top:3px solid var(--navy);color:var(-
 @media (prefers-reduced-motion:reduce){.sala-anello{animation:none;opacity:0}}
 
 
+/* Rassegna automatica (/rassegna/) */
+.rs-agg{margin:0 0 8px}
+.rs-elenco{list-style:none;margin:0;padding:0;max-width:860px}
+.rs-elenco > li{padding:20px 0;border-top:1px solid var(--rule)}
+.content .rs-elenco h2{font-size:22px;line-height:1.3;margin:0 0 6px}
+.content .rs-elenco h2 a{text-decoration:none;color:var(--navy)}
+.content .rs-elenco h2 a:hover{text-decoration:underline}
+.rs-elenco p{margin:0 0 10px;color:var(--muted);font-size:16px}
+.rs-elenco .occhiello{margin:0 0 4px}
+.rs-temi{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.rs-temi li{font-size:13px;background:var(--paper);color:var(--muted);padding:2px 8px}
+.rs-avviso{margin-top:56px;padding-top:24px;border-top:1px solid var(--navy);max-width:860px;font-size:15px;color:var(--muted)}
+.content h2.et{font-size:13px;line-height:1.3;margin:0 0 8px}
+.rs-avviso p{margin:0 0 24px}
+.rs-fonti{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 20px}
+
 /* impostazione editoriale: ritocchi a profili, moduli, pubblicazioni */
 .prof-head{background:#fff;color:var(--ink);border-bottom:1px solid var(--rule);padding-block:40px 36px}
 .prof-head h1{font-size:48px;line-height:1.08;color:var(--navy)}

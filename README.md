@@ -55,6 +55,16 @@ Dal 2 dicembre 2026 il sito ha un'impostazione da rivista (direzione «B» scelt
 - **Lettera del presidente:** in `_data/home.json` → `lettera` (`testo` in Markdown, `firma`, `ruolo`, `foto`). Con il testo vuoto la sezione non compare.
 - **Foto:** con `anteprima: true` i riquadri grigi «Foto da inserire» indicano dove va una foto (`foto_suggerita` nelle notizie). Con `anteprima: false` i riquadri spariscono e le notizie senza immagine compaiono solo con il testo.
 
+## Rassegna automatica (dicembre 2026)
+
+Pagina `/rassegna/`: articoli dalle fonti scelte, filtrati per parole chiave, aggiornati ogni 6 ore.
+
+- **Fonti, temi e parole chiave:** `_data/rassegna_config.yml` (istruzioni dentro il file). Per sospendere una fonte: `attiva: false`. Per togliere un singolo articolo: il suo indirizzo in `escludi`.
+- **Lo script:** `scripts/rassegna.py` scarica i feed, tiene gli articoli che contengono almeno una parola chiave e scrive `_data/rassegna.json` (titolo, fonte, data, link, breve riassunto preso dal feed, temi). Gli articoli restano per `giorni` (30) e al massimo `massimo` (150). Se una fonte non risponde, le altre vanno avanti; l'esito di ogni fonte è in `_data/rassegna.json` → `fonti`.
+- **L'automatismo:** `.github/workflows/rassegna.yml` fa girare lo script su GitHub alle 6:17, 12:17, 18:17 e 0:17 (ora italiana d'inverno), salva il file se è cambiato e fa ripubblicare il sito. Si può avviare a mano dalla scheda **Actions** del repository → «Aggiorna la rassegna» → **Run workflow**.
+- **Attenzione:** l'automatismo salva su GitHub da solo. Prima di caricare modifiche dal Mac esegui sempre `git pull --rebase`, poi `git push`.
+- **Prova in locale:** `pip install feedparser pyyaml` e poi `python3 scripts/rassegna.py` dalla cartella del sito.
+
 ## Sala situazione (/pubblicazioni/sala-situazione/)
 
 La pagina `sala-situazione.html` (script `assets/js/sala-situazione.js`) mostra le pubblicazioni sulla mappa e le raggruppa per area, tipo, tema o anno. Legge da `_data/pubblicazioni.json` questi campi, tutti facoltativi:

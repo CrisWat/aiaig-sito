@@ -1,0 +1,43 @@
+---
+layout: page
+permalink: /rassegna/
+title: Rassegna
+section: rassegna
+intro: "Analisi e notizie da centri studi e testate specializzate, sui temi che seguiamo. La selezione è automatica e si aggiorna ogni sei ore."
+description: "Rassegna automatica di AIAIG: analisi e notizie su intelligence, sicurezza, geopolitica, energia e tecnologia da centri studi e testate specializzate."
+---
+{%- assign R = site.data.rassegna -%}
+{%- assign C = site.data.rassegna_config -%}
+<section class="rassegna">
+  <div class="chips" role="group" aria-label="Filtra per tema" id="rs-temi">
+    <button type="button" data-tema="" aria-pressed="true">Tutti i temi</button>
+    {%- for t in C.temi %}<button type="button" data-tema="{{ t.nome | slugify }}" aria-pressed="false">{{ t.nome }}</button>{% endfor %}
+  </div>
+
+  {%- if R.articoli.size > 0 %}
+  <p class="note rs-agg">Ultimo aggiornamento: {{ R.aggiornato | date: "%-d/%-m/%Y alle %H:%M" }} · <span id="rs-conta">{{ R.articoli.size }} articoli</span></p>
+  <ul class="rs-elenco" id="rs-elenco">
+    {%- for a in R.articoli %}
+    <li data-temi="{{ a.temi_slug }}">
+      <p class="occhiello">{{ a.fonte }} · {{ a.data | date: "%-d/%-m/%Y" }}</p>
+      <h2><a href="{{ a.link }}" target="_blank" rel="noopener">{{ a.titolo }}<span class="sr-only"> (si apre in una nuova scheda)</span></a></h2>
+      {%- if a.sommario != "" %}<p>{{ a.sommario }}</p>{% endif %}
+      <ul class="rs-temi">{% for t in a.temi %}<li>{{ t }}</li>{% endfor %}</ul>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="note" id="rs-vuoto" hidden>Nessun articolo su questo tema negli ultimi {{ C.giorni }} giorni.</p>
+  {%- else %}
+  <div class="callout"><p>La rassegna non ha ancora articoli: si riempie da sola al primo aggiornamento automatico.</p></div>
+  {%- endif %}
+
+  <div class="rs-avviso">
+    <h2 class="et">Come funziona</h2>
+    <p>Un programma legge ogni sei ore le pubblicazioni delle fonti qui sotto e tiene solo quelle che riguardano i temi seguiti da AIAIG. Per ogni articolo riportiamo titolo, fonte, data e il breve riassunto che la fonte stessa diffonde; il testo completo è sul sito della fonte. La selezione è automatica: i contenuti appartengono alle rispettive fonti e non sono stati verificati né approvati da AIAIG.</p>
+    <h2 class="et">Fonti</h2>
+    <ul class="rs-fonti">
+      {%- for f in C.fonti %}{% unless f.attiva == false %}<li><a href="{{ f.sito }}" rel="noopener">{{ f.nome }}</a></li>{% endunless %}{% endfor %}
+    </ul>
+  </div>
+</section>
+<script src="{{ '/assets/js/rassegna.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

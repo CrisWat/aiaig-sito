@@ -9,6 +9,7 @@ baseurl: "/aiaig-sito"
 # true = pagine escluse dai motori di ricerca (meta robots noindex)
 anteprima: true
 lang: it
+timezone: Europe/Rome
 
 # Dati generali, usati in tutte le pagine
 nome: AIAIG
@@ -47,6 +48,7 @@ nav:
   - { label: Associazione, url: /associazione/, key: associazione }
   - { label: Analisti e registro, url: /analisti/, key: analisti }
   - { label: Pubblicazioni, url: /pubblicazioni/, key: pubblicazioni }
+  - { label: Rassegna, url: /rassegna/, key: rassegna }
   - { label: Formazione e ISTAR, url: /formazione/, key: formazione }
   - { label: NextGen, url: /nextgen/, key: nextgen }
   - { label: Notizie, url: /notizie/, key: notizie }
@@ -82,3 +84,4 @@ exclude:
   - .bundle
   - node_modules
   - google-apps-script
+  - scripts

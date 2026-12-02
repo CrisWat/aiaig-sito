@@ -1,0 +1,52 @@
+# Rassegna automatica (pagina /rassegna/)
+# Lo script scripts/rassegna.py legge questo file, scarica i feed delle fonti,
+# tiene solo gli articoli che contengono almeno una parola chiave e scrive _data/rassegna.json.
+# Gira da solo su GitHub (vedi .github/workflows/rassegna.yml) ogni 6 ore.
+#
+# Parole chiave: maiuscole e minuscole non contano. Un asterisco finale vale per tutte le
+# parole che iniziano così (sanzion* trova sanzione, sanzioni, sanzionato...).
+# Le parole si cercano nel titolo e nel riassunto che la fonte mette nel feed.
+
+giorni: 30          # articoli più vecchi di così escono dalla rassegna
+massimo: 150        # numero massimo di articoli mostrati
+
+fonti:
+  - nome: ISPI
+    sito: https://www.ispionline.it/it
+  - nome: Affarinternazionali (IAI)
+    sito: https://www.affarinternazionali.it
+    feed: https://www.affarinternazionali.it/feed/
+  - nome: ECFR
+    sito: https://ecfr.eu
+    feed: https://ecfr.eu/feed/?post_type=publication
+  - nome: RUSI
+    sito: https://www.rusi.org
+    feed: https://www.rusi.org/rss/latest-commentary.xml
+  - nome: Atlantic Council
+    sito: https://www.atlanticcouncil.org
+    feed: https://www.atlanticcouncil.org/feed/
+  - nome: Analisi Difesa
+    sito: https://www.analisidifesa.it
+    feed: https://www.analisidifesa.it/feed/
+  # Per sospendere una fonte senza cancellarla: attiva: false
+
+temi:
+  - nome: Intelligence e sicurezza
+    parole: [intelligence, servizi segreti, spionaggio, espionage, spy*, controspionaggio, counterintelligence, osint, minaccia ibrida, minacce ibride, hybrid threat*, hybrid warfare, terroris*, sabotag*]
+  - nome: Cyber e tecnologia
+    parole: [cyber*, cibernetic*, ransomware, hacker*, intelligenza artificiale, artificial intelligence, semiconduttor*, semiconductor*, quantum, quantistic*, disinformazion*, disinformation, deepfake*]
+  - nome: Energia e risorse
+    parole: [energ*, gas, gnl, lng, petrolio, greggio, crude, terre rare, rare earth*, materie prime critiche, critical minerals, critical raw materials, nucleare, nuclear]
+  - nome: Economia e sanzioni
+    parole: [sanzion*, sanction*, dazi, tariff*, supply chain*, catene di approvvigionamento, export control*, guerra economica, economic security, sicurezza economica, geoeconom*, investimenti esteri, golden power]
+  - nome: Russia e Ucraina
+    parole: [russia, russian, russo, russa, russi, russe, cremlino, kremlin, putin, ucrain*, ukrain*, zelensky*, donbas*, crimea]
+  - nome: Mediterraneo e Medio Oriente
+    parole: [mediterrane*, libia, libya, libic*, libyan, iran*, israel*, gaza, libano, lebanon, siria, syria*, turchia, turkey, türkiye, egitto, egypt*, sahel, hormuz, mar rosso, red sea, houthi*, tunisia, algeria]
+  - nome: Indo-Pacifico e Cina
+    parole: [cina, china, chinese, cines*, pechino, beijing, taiwan*, indo-pacific*, indo-pacifico, india, indian, giappone, japan*, corea, korea*, xi jinping]
+  - nome: Difesa e NATO
+    parole: [nato, alleanza atlantica, difesa europea, european defence, european defense, riarmo, rearm*, deterren*, forze armate, armed forces, spesa militare, defence spending, defense spending]
+
+# Articoli da non mostrare (indirizzo esatto dell'articolo)
+escludi: []
