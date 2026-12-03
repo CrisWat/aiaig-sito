@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T09:07:33Z",
+ "aggiornato": "2026-12-03T22:09:06Z",
  "temi": [
   {
    "nome": "Intelligence e sicurezza",
@@ -56,7 +56,7 @@
    "sito": "https://ecfr.eu",
    "esito": "ok",
    "voci": 25,
-   "selezionate": 2,
+   "selezionate": 1,
    "feed": "https://ecfr.eu/feed/?post_type=publication"
   },
   {
@@ -64,7 +64,7 @@
    "sito": "https://www.rusi.org",
    "esito": "ok",
    "voci": 20,
-   "selezionate": 14,
+   "selezionate": 13,
    "feed": "https://www.rusi.org/rss/latest-commentary.xml"
   },
   {
@@ -72,7 +72,7 @@
    "sito": "https://www.atlanticcouncil.org",
    "esito": "ok",
    "voci": 100,
-   "selezionate": 78,
+   "selezionate": 77,
    "feed": "https://www.atlanticcouncil.org/feed/"
   },
   {
@@ -85,6 +85,29 @@
   }
  ],
  "articoli": [
+  {
+   "titolo": "Putin turns to terror tactics as Russia’s invasion falters on the battlefield",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-03T21:58:02Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "The first days of the winter season have witnessed a sudden surge in Russian drone and missile strikes on civilian targets across Ukraine as Putin turns to terror tactics in a bid to rescue his faltering invasion, writes Peter Dickinson. The post Putin turns to terror tactics as…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Five ways European defense has changed since Russia’s invasion of Ukraine",
+   "link": "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-03T20:18:54Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Difesa e NATO"
+   ],
+   "sommario": "The NATO foreign ministers meeting offered a measure of which taboos in Europe’s policy toward Russian aggression have eased and which have held firm. The post Five ways European defense has changed since Russia’s invasion of Ukraine appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina difesa-e-nato"
+  },
   {
    "titolo": "Navi-madre e basi segrete: gli strascichi del blitz ucraino nel porto di Bengasi",
    "link": "https://www.analisidifesa.it/navi-madre-e-basi-segrete-gli-strascichi-del-blitz-ucraino-nel-porto-di-bengasi/",
@@ -1209,18 +1232,6 @@
    ],
    "sommario": "As autumn sets in, Ukraine's rasputitsa mud season will constrain Russian manoeuvre on the battlefield and strain the railways supplying Moscow's forces in occupied territory.",
    "temi_slug": "russia-e-ucraina"
-  },
-  {
-   "titolo": "Pulling together: A European partnership model for decarbonisation",
-   "link": "https://ecfr.eu/publication/pulling-together-a-european-partnership-model-for-decarbonisation/",
-   "fonte": "ECFR",
-   "data": "2026-11-03T13:44:29Z",
-   "temi": [
-    "Energia e risorse",
-    "Economia e sanzioni"
-   ],
-   "sommario": "A geopolitical blizzard is making Europe’s clean-energy supply chains harder to secure. The EU can still decarbonise by building a team that works towards the same goal.",
-   "temi_slug": "energia-e-risorse economia-e-sanzioni"
   }
  ]
 }
