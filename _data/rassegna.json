@@ -1,6 +1,1226 @@
 {
- "aggiornato": null,
- "temi": [],
- "fonti": [],
- "articoli": []
+ "aggiornato": "2026-12-03T09:07:33Z",
+ "temi": [
+  {
+   "nome": "Intelligence e sicurezza",
+   "slug": "intelligence-e-sicurezza"
+  },
+  {
+   "nome": "Cyber e tecnologia",
+   "slug": "cyber-e-tecnologia"
+  },
+  {
+   "nome": "Energia e risorse",
+   "slug": "energia-e-risorse"
+  },
+  {
+   "nome": "Economia e sanzioni",
+   "slug": "economia-e-sanzioni"
+  },
+  {
+   "nome": "Russia e Ucraina",
+   "slug": "russia-e-ucraina"
+  },
+  {
+   "nome": "Mediterraneo e Medio Oriente",
+   "slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "nome": "Indo-Pacifico e Cina",
+   "slug": "indo-pacifico-e-cina"
+  },
+  {
+   "nome": "Difesa e NATO",
+   "slug": "difesa-e-nato"
+  }
+ ],
+ "fonti": [
+  {
+   "nome": "ISPI",
+   "sito": "https://www.ispionline.it/it",
+   "esito": "ok",
+   "voci": 2,
+   "selezionate": 0,
+   "feed": "https://www.ispionline.it/it/feed"
+  },
+  {
+   "nome": "Affarinternazionali (IAI)",
+   "sito": "https://www.affarinternazionali.it",
+   "esito": "ok",
+   "voci": 10,
+   "selezionate": 0,
+   "feed": "https://www.affarinternazionali.it/feed/"
+  },
+  {
+   "nome": "ECFR",
+   "sito": "https://ecfr.eu",
+   "esito": "ok",
+   "voci": 25,
+   "selezionate": 2,
+   "feed": "https://ecfr.eu/feed/?post_type=publication"
+  },
+  {
+   "nome": "RUSI",
+   "sito": "https://www.rusi.org",
+   "esito": "ok",
+   "voci": 20,
+   "selezionate": 14,
+   "feed": "https://www.rusi.org/rss/latest-commentary.xml"
+  },
+  {
+   "nome": "Atlantic Council",
+   "sito": "https://www.atlanticcouncil.org",
+   "esito": "ok",
+   "voci": 100,
+   "selezionate": 78,
+   "feed": "https://www.atlanticcouncil.org/feed/"
+  },
+  {
+   "nome": "Analisi Difesa",
+   "sito": "https://www.analisidifesa.it",
+   "esito": "ok",
+   "voci": 10,
+   "selezionate": 7,
+   "feed": "https://www.analisidifesa.it/feed/"
+  }
+ ],
+ "articoli": [
+  {
+   "titolo": "Navi-madre e basi segrete: gli strascichi del blitz ucraino nel porto di Bengasi",
+   "link": "https://www.analisidifesa.it/navi-madre-e-basi-segrete-gli-strascichi-del-blitz-ucraino-nel-porto-di-bengasi/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-03T00:29:55Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Si infiammano le tensioni internazionali intorno all’incursione dei droni navali di superficie (USV) ucraini compiuta il 22 novembre nel porto di Bengasi che ha portato all’affondamento della modernissima corvetta russa Merkury e all’attacco, probabilmente non riuscito, contro…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "La Libia di Haftar si rafforza sul mare",
+   "link": "https://www.analisidifesa.it/la-libia-di-haftar-si-rafforza-sul-mare/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-02T23:55:41Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "L’Esercito Nazionale Libico sta rafforzando per la prima volta la sua componente navale, composta finora da piccole motovedette. Barriere galleggianti permanenti per proteggere il porto di Bengasi da nuovi attacchi di droni navali sono state installate nel porto della Libia…",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Experts react: How the just-passed BAAJA permitting bill will change US energy",
+   "link": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-02T22:53:40Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "Atlantic Council experts shed light on the Bipartisan American Affordability and Jobs Act, which is intended to speed up energy infrastructure projects. The post Experts react: How the just-passed BAAJA permitting bill will change US energy appeared first on Atlantic Council .",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "L’Allied Reaction Force della NATO rafforza la cooperazione nell’area baltica",
+   "link": "https://www.analisidifesa.it/lallied-reaction-force-della-nato-rafforza-la-cooperazione-nellarea-baltica/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-02T18:22:33Z",
+   "temi": [
+    "Difesa e NATO"
+   ],
+   "sommario": "L’Allied Reaction Force (ARF) della NATO, a guida NATO Rapid Deployable Corps – Italy (NRDC-ITA), ha appena concluso un deployment rehearsal di un Operational Liaison and Reconnaissance Team (OLRT) in Lituania, Lettonia ed Estonia, sotto la direzione e l’autorità del Supreme…",
+   "temi_slug": "difesa-e-nato"
+  },
+  {
+   "titolo": "Telsy Weekly Threats: Campagne APT e cyberspionaggio, breach e attacchi AI, falle inedite e sfruttate ITW",
+   "link": "https://www.analisidifesa.it/telsy-weekly-threats-campagne-apt-e-cyberspionaggio-breach-e-attacchi-ai-falle-inedite-e-sfruttate-itw/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-02T18:21:41Z",
+   "temi": [
+    "Intelligence e sicurezza",
+    "Cyber e tecnologia",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "APT e cyberspionaggio: operazioni internazionali, impiego dell’AI e sorveglianza con spyware Il gruppo UNC5221, ritenuto legato alla Cina, ha condotto una campagna di cyberspionaggio sfruttando due 0-day. Alla fine di agosto 2026 ha ottenuto l’accesso iniziale tramite…",
+   "temi_slug": "intelligence-e-sicurezza cyber-e-tecnologia indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "The risks of US dependence on Nvidia—and how to manage them",
+   "link": "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-02T18:17:47Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Jensen Huang’s return to Nvidia has exposed US dependence on a single chipmaker—and on Taiwan. As he prepares to testify to Congress, the question is how Washington can address these vulnerabilities. The post The risks of US dependence on Nvidia—and how to manage them appeared…",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Advancing electricity abundance for US AI leadership",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-02T16:00:00Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "US leadership in AI depends on building an electricity system that can scale quickly, price power fairly, make data center demand flexible, win community consent, and offer allies a credible model to compete with China's. The post Advancing electricity abundance for US AI…",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Sette Ilyushin Il-76TD in Etiopia: riarmo o ponte per il Sudan?",
+   "link": "https://www.analisidifesa.it/sette-ilyushin-il-76td-in-etiopia-riarmo-o-ponte-per-il-sudan/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-02T06:28:48Z",
+   "temi": [
+    "Difesa e NATO"
+   ],
+   "sommario": "Un video diffuso sui social media e sui canali di monitoraggio militare lo scorso 22 novembre ha acceso i riflettori sull’aeroporto internazionale Bole di Addis Abeba. Nelle immagini pubblicate anche sul nostro canale Telegram compaiono sette enormi aerei da trasporto pesante…",
+   "temi_slug": "difesa-e-nato"
+  },
+  {
+   "titolo": "Zelensky-Pinocchio irrita gli europei. Gaiani a “La Penna nel Fianco”",
+   "link": "https://www.analisidifesa.it/zelensky-pinocchio-irrita-gli-europei-gaiani-a-la-penna-nel-fianco/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-02T06:28:29Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "l colloquio telefonico tra Giorgia Meloni e Volodymyr Zelensky in seguito all’attacco ucraino contro due navi russe nel porto e nelle acque libiche di Bengasi potrebbe non avere chiuso la vicenda che ha irritato non poco il governo italiano. Ieri il quotidiano La Verità…",
+   "temi_slug": "russia-e-ucraina mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Iraq Moves to Displace Iranian Crude in the Chinese Market",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/iraq-moves-displace-iranian-crude-chinese-market",
+   "fonte": "RUSI",
+   "data": "2026-12-02T00:00:00Z",
+   "temi": [
+    "Energia e risorse",
+    "Mediterraneo e Medio Oriente",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Iraqi crude is gaining ground in China as US pressure squeezes Iran, but export routes and blending make the two supplies hard to separate.",
+   "temi_slug": "energia-e-risorse mediterraneo-e-medio-oriente indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "How Turkey can leverage the Mecca defense pact to expand its regional leadership",
+   "link": "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-expands-regional-leadership-with-mecca-defense-pact/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-01T17:01:01Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "The Mecca pact’s value for Turkey may lie less in its collective defense commitments than in its potential to expand Ankara’s defense industry and regional influence. The post How Turkey can leverage the Mecca defense pact to expand its regional leadership appeared first on…",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Leonardo DRS completa l’acquisizione di Raft",
+   "link": "https://www.analisidifesa.it/leonardo-drs-completa-lacquisizione-di-raft/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-01T13:29:32Z",
+   "temi": [
+    "Cyber e tecnologia"
+   ],
+   "sommario": "Leonardo DRS Inc. (Nasdaq: DRS), controllata (al 71,38%) statunitense di Leonardo, ha annunciato oggi il completamento dell’acquisizione di Raft LLC, fornitore di software di missione ad architettura aperta, specializzato nella fusione di dati multi-dominio e nell’intelligenza…",
+   "temi_slug": "cyber-e-tecnologia"
+  },
+  {
+   "titolo": "Taiwan’s Local Election is Bad News for Beijing",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/taiwans-local-election-bad-news-beijing",
+   "fonte": "RUSI",
+   "data": "2026-12-01T00:00:00Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Taiwan’s latest elections were for local government positions, but the results’ long-term implications make Beijing’s diplomatic approach look out of touch with reality.",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-30T21:54:47Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "United States Special Envoy Jared Kushner recently sat down with Axel Springer media group CEO Mathias Döpfner for an interview that has raised many questions about the current US approach to Russia-Ukraine peace talks, writes Steven Pifer. The post Kushner interview raises…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Export permits are not enough: Ukraine needs a wartime defense sales system",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-29T15:16:33Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Ukraine has a world-class defense industry, spare production capacity, and prospective foreign customers. What it lacks is a state-backed way to turn that potential into exports without jeopardizing national security, writes Rachael Hoagland. The post Export permits are not…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "As Russia stalls in Ukraine, Putin escalates against Europe",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-29T13:28:19Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "With the Russian army struggling to advance on the battlefield in Ukraine despite suffering heavy losses, there are now mounting indications that Vladimir Putin is intent on escalating against Europe, writes Maksym Beznosiuk. The post As Russia stalls in Ukraine, Putin escalates…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Views from Ukraine on Digitalised Warfare",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/views-ukraine-digitalised-warfare",
+   "fonte": "RUSI",
+   "data": "2026-11-26T00:00:00Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Difesa e NATO"
+   ],
+   "sommario": "Ukraine’s digitalised warfare owes less to AI than to integrating systems and data under strong authority – lessons the UK and NATO should heed.",
+   "temi_slug": "russia-e-ucraina difesa-e-nato"
+  },
+  {
+   "titolo": "What Trump should do next about Iran",
+   "link": "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-25T21:56:08Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "End the war, finish the job, or wait it out? Atlantic Council experts lay out how they think Trump should proceed on Iran. The post What Trump should do next about Iran appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Why Trump’s newest tariffs could stick",
+   "link": "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-25T18:57:39Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "The Trump administration’s newly announced tariffs on more than a dozen countries are a departure from last year’s “Liberation Day” tariffs. The post Why Trump’s newest tariffs could stick appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "What it will take for nuclear energy to take off across Europe",
+   "link": "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-25T16:13:54Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "Energy leaders discuss the public and private sector cooperation needed to propel nuclear energy development in Central and Eastern Europe. The post What it will take for nuclear energy to take off across Europe appeared first on Atlantic Council .",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "China’s conspicuous absence in Asian energy security plans",
+   "link": "https://www.atlanticcouncil.org/blogs/energysource/chinas-conspicuous-absence-in-asian-energy-security-plans/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-25T15:04:01Z",
+   "temi": [
+    "Energia e risorse",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "As Asian leaders plan for regional energy security cooperation, China's focus is elsewhere, while Japan is stepping up. The post China’s conspicuous absence in Asian energy security plans appeared first on Atlantic Council .",
+   "temi_slug": "energia-e-risorse indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Russia's New Cruise Missiles and the Rapid Iteration Trap",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/russias-new-cruise-missiles-and-rapid-iteration-trap",
+   "fonte": "RUSI",
+   "data": "2026-11-25T00:00:00Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Russia’s jet-powered mini cruise missiles outpaced Ukraine’s cheap interceptor drones. Rapid iteration matters, but speed ultimately depends on sovereign engineering capability built over years.",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Cleaner together: Why energy cooperation is vital for a fossil-free Europe",
+   "link": "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/",
+   "fonte": "ECFR",
+   "data": "2026-11-24T23:01:00Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "Europe remains dependent on fossil fuels and has no clear phase-out goal. The EU’s six biggest states should unite through regional forums to lead Europe’s energy transition",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "Huang is back at Nvidia. But the fight over who controls chip exports is just beginning.",
+   "link": "https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T22:16:58Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "The scandal has already prompted calls from Congress for a tougher crackdown on chip exports to China. The post Huang is back at Nvidia. But the fight over who controls chip exports is just beginning. appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "The Coast Guard offers a model for defending US critical infrastructure against cyberattacks",
+   "link": "https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T22:10:17Z",
+   "temi": [
+    "Cyber e tecnologia"
+   ],
+   "sommario": "When it comes to cybersecurity, maritime transportation is arguably the most comprehensively governed of all US critical infrastructure sectors. The post The Coast Guard offers a model for defending US critical infrastructure against cyberattacks appeared first on Atlantic…",
+   "temi_slug": "cyber-e-tecnologia"
+  },
+  {
+   "titolo": "Ukraine is now a drone superpower at sea, on land, and in the air",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T21:57:49Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "The recent sinking of a Russian warship by Ukrainian naval drones in the Mediterranean has underlined Ukraine's status as a world leader in drone warfare, writes Peter Dickinson. The post Ukraine is now a drone superpower at sea, on land, and in the air appeared first on…",
+   "temi_slug": "russia-e-ucraina mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "The president and Congress must forge a common US strategy on Ukraine",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/president-and-congress-must-forge-a-common-us-strategy-on-ukraine/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T20:16:13Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "The Democratic party’s electoral victory on November 3 and future control of the Senate and House of Representatives create an opening to form a bipartisan strategy to end Russia’s war against Ukraine, writes Matthew H. Murray. The post The president and Congress must forge a…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "What Congress can do about China’s support for Russia’s war",
+   "link": "https://www.atlanticcouncil.org/dispatches/what-congress-can-do-about-chinas-support-for-russias-war/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T20:07:39Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "US efforts to end Russia's war require a tougher stance on the Chinese firms helping Moscow offshore dual-use production. The post What Congress can do about China’s support for Russia’s war appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "The Rohingya genocide ruling faces a geopolitical test",
+   "link": "https://www.atlanticcouncil.org/dispatches/the-rohingya-genocide-ruling-faces-a-geopolitical-test/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T19:15:23Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "China, India, the US, and Bangladesh all have roles to play in ensuring that the recent International Court of Justice verdict helps the Rohingya. The post The Rohingya genocide ruling faces a geopolitical test appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Governor Josh Shapiro on Trump, Iran, and the future of US foreign policy",
+   "link": "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/governor-josh-shapiro-on-trump-iran-and-the-future-of-us-foreign-policy/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T17:29:01Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "Josh Shapiro discussed the impact of the war in Iran on the midterm elections, the future of America’s alliances, and his vision for a new foreign policy that strengthens US leadership abroad and economic prosperity at home. The post Governor Josh Shapiro on Trump, Iran, and the…",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "To compete with China on technology, the United States must address data and trust deficits",
+   "link": "https://www.atlanticcouncil.org/blogs/geotech-cues/to-compete-with-china-on-technology-the-united-states-must-address-data-and-trust-deficits/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-24T15:27:26Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Washington can't compete on price and performance alone. A more data-driven approach to technology financing could help the United States regain its edge. The post To compete with China on technology, the United States must address data and trust deficits appeared first on…",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "The Gloves Come Off as Zelensky Gives Up on Trump. What Should Europe Do?",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/gloves-come-zelensky-gives-trump-what-should-europe-do",
+   "fonte": "RUSI",
+   "data": "2026-11-24T00:00:00Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Should Europe go along with Trump’s trajectory towards a flawed peace agreement or follow Zelensky’s decision to defy the US president?",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Kerch Bridge Destruction: Politically Embarrassing, Logistically Contained",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/kerch-bridge-destruction-politically-embarrassing-logistically-contained",
+   "fonte": "RUSI",
+   "data": "2026-11-24T00:00:00Z",
+   "temi": [
+    "Economia e sanzioni",
+    "Russia e Ucraina"
+   ],
+   "sommario": "Ukraine’s destruction of the Kerch Road bridge has embarrassed Moscow, but Russia’s adapted southern supply chains mean the military impact will probably stay localised.",
+   "temi_slug": "economia-e-sanzioni russia-e-ucraina"
+  },
+  {
+   "titolo": "Dispatch from 2032: After Chinese salvos fail to defeat Taiwan, Beijing is trapped in a war of attrition",
+   "link": "https://www.atlanticcouncil.org/dispatches/dispatch-from-2032-after-chinese-salvos-fail-to-defeat-taiwan-beijing-is-trapped-in-a-war-of-attrition/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-23T21:35:00Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "There are many “roads to war” that may lead Beijing to attack Taiwan. Policymakers can act now to prevent a protracted conflict. The post Dispatch from 2032: After Chinese salvos fail to defeat Taiwan, Beijing is trapped in a war of attrition appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Introducing Dispatches from the Next War",
+   "link": "https://www.atlanticcouncil.org/dispatches/introducing-dispatches-from-the-next-war/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-23T21:27:55Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "In this new series, Atlantic Council experts offer insights and recommendations to help the United States and its allies prepare for a future war in the Indo-Pacific. The post Introducing Dispatches from the Next War appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "What NATO allies can learn from World War II partnerships about defense industrial production",
+   "link": "https://www.atlanticcouncil.org/dispatches/what-nato-allies-can-learn-from-world-war-ii-partnerships-about-defense-industrial-production/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-23T17:11:13Z",
+   "temi": [
+    "Difesa e NATO"
+   ],
+   "sommario": "The industrial ingenuity of World War II allies offers a blueprint for today's NATO allies to expand defense industry and emerging technologies production. The post What NATO allies can learn from World War II partnerships about defense industrial production appeared first on…",
+   "temi_slug": "difesa-e-nato"
+  },
+  {
+   "titolo": "Will Putin achieve by guile what Stalin achieved with millions of troops?",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/will-putin-achieve-by-guile-what-stalin-achieved-with-millions-of-troops/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-20T22:51:01Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "When a trilateral meeting between the leaders of China, the United States, and Russia was announced, commentators with an eye for history were soon asking whether this Shenzhen summit was going to be a second Yalta allowing Vladimir Putin to advance his revisionist agenda…",
+   "temi_slug": "russia-e-ucraina indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Pennsylvania Governor Josh Shapiro outlines his vision for US leadership in the world",
+   "link": "https://www.atlanticcouncil.org/commentary/event-recap/pennsylvania-governor-josh-shapiro-outlines-his-vision-for-us-leadership-in-the-world/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-20T22:27:20Z",
+   "temi": [
+    "Difesa e NATO"
+   ],
+   "sommario": "At the Atlantic Council's NATO in America conference, Shapiro said the United States has an opportunity to push forward a new foreign policy centered on security and prosperity. The post Pennsylvania Governor Josh Shapiro outlines his vision for US leadership in the world…",
+   "temi_slug": "difesa-e-nato"
+  },
+  {
+   "titolo": "Nikoladze and De Kruijf cited in Challenges on Nvidia’s pressure on Washington to preserve their access to the Chinese market",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-and-de-kruijf-cited-in-challenges-on-nvidias-pressure-on-washington-to-preserve-their-access-to-the-chinese-market/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-20T14:31:20Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Read the full article here The post Nikoladze and De Kruijf cited in Challenges on Nvidia’s pressure on Washington to preserve their access to the Chinese market appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Nikoladze and de Kruijf cited in Journal of Law & Cyber Warfare on US chips and Nvidia’s influence",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-and-de-kruijf-cited-in-journal-of-law-cyber-warfare-on-us-chips-and-nvidias-influence/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-20T14:29:25Z",
+   "temi": [
+    "Cyber e tecnologia"
+   ],
+   "sommario": "Read the full article here The post Nikoladze and de Kruijf cited in Journal of Law & Cyber Warfare on US chips and Nvidia’s influence appeared first on Atlantic Council .",
+   "temi_slug": "cyber-e-tecnologia"
+  },
+  {
+   "titolo": "Nikoladze interviewed by Malaysian Business FM on the Nvidia scandal and implications for export controls",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-interviewed-by-malaysian-business-fm-on-the-nvidia-scandal-and-implications-for-export-controls/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-20T14:27:43Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Listen to the interview here The post Nikoladze interviewed by Malaysian Business FM on the Nvidia scandal and implications for export controls appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "Tannebaum interviewed on CNBC on the key takeaways from Trump-Xi-Putin meeting",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-interviewed-on-cnbc-on-the-key-takeaways-from-trump-xi-putin-meeting/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-20T14:25:47Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Watch the full interview here The post Tannebaum interviewed on CNBC on the key takeaways from Trump-Xi-Putin meeting appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Putin didn’t get his Yalta, but he’s happy nonetheless",
+   "link": "https://www.atlanticcouncil.org/dispatches/putin-didnt-get-his-yalta-but-hes-happy-nonetheless/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-20T02:31:03Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "In the Shenzhen summit with Trump and Xi, Putin got the propaganda victory he wanted without having to make any concessions on Ukraine. The post Putin didn’t get his Yalta, but he’s happy nonetheless appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "What the Trump-Putin-Xi meeting actually achieved",
+   "link": "https://www.atlanticcouncil.org/content-series/fastthinking/what-the-trump-putin-xi-meeting-actually-achieved/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T23:16:48Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Our experts unpack what Trump, Xi, and Putin gained from their summit and what their declaration means for the global order. The post What the Trump-Putin-Xi meeting actually achieved appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "The US didn’t have a strong plan for the Shenzhen summit. It showed.",
+   "link": "https://www.atlanticcouncil.org/dispatches/the-us-didnt-have-a-strong-plan-for-the-shenzhen-summit-it-showed/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T22:46:35Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "The leaders’ trilateral meeting in Shenzhen ended up benefiting Beijing and Moscow at the expense of Washington. The post The US didn’t have a strong plan for the Shenzhen summit. It showed. appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Dispatch from Manama: The Iran war is not over for Bahrain",
+   "link": "https://www.atlanticcouncil.org/dispatches/dispatch-from-manama-the-most-underappreciated-us-ally-in-the-gulf/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T21:47:15Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "A recent visit to Bahrain offers a window into the ongoing tensions with Iran and diplomatic maneuvering among Gulf nations. The post Dispatch from Manama: The Iran war is not over for Bahrain appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Kyiv’s partners should prioritize Ukraine’s domestic drone production",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/kyivs-partners-should-prioritize-ukraines-domestic-drone-production/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T20:39:47Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Ukrainian long-range drone strikes have reduced Russian oil refining output by around 45 percent in the past few weeks, Reuters reports. Kyiv's partners should build on this success and prioritize funding for Ukraine's domestic drone industry, writes Leonid Baratz. The post…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "US Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka on why Europe’s security depends on its energy supply",
+   "link": "https://www.atlanticcouncil.org/news/transcripts/us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka-on-why-europes-security-depends-on-its-energy-supply/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T19:32:37Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "The two energy leaders spoke at the seventh Partnership for Transatlantic Energy Cooperation in Warsaw. The post US Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka on why Europe’s security depends on its energy supply appeared first on Atlantic Council .",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "Five European ministers on why they won’t go back to business with Russia",
+   "link": "https://www.atlanticcouncil.org/commentary/event-recap/five-european-ministers-on-why-they-wont-go-back-to-business-with-russia/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T19:30:54Z",
+   "temi": [
+    "Energia e risorse",
+    "Russia e Ucraina"
+   ],
+   "sommario": "Economy and energy ministers from across Central and Eastern Europe warned at the Partnership for Transatlantic Energy Cooperation that Europe can't fall back on cheap energy that will be used as a political tool against them. The post Five European ministers on why they won’t…",
+   "temi_slug": "energia-e-risorse russia-e-ucraina"
+  },
+  {
+   "titolo": "The foresight brief: Chokepoints past, present, and future",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-foresight-brief-chokepoints-past-present-and-future/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T17:32:47Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Maritime straits, canals, ports, rivers, subsea cables, data centers, and cloud infrastructure are concentrated points of connection. Yet their significance is changing as supply chains evolve, geopolitical competition intensifies, and climate change reshapes the physical world…",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "Mercenaries, apps, and crypto: Russia’s hybrid war on Europe",
+   "link": "https://www.atlanticcouncil.org/commentary/podcast/mercenaries-apps-and-crypto-russias-hybrid-war-on-europe/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T16:51:19Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Alia Brahimi and Alexander Kolyandr discuss the “one-shot” mercenaries Russia employs for its shadow war in Europe. The post Mercenaries, apps, and crypto: Russia’s hybrid war on Europe appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Toplines: Why and how the United States and its allies should prepare for a limited nuclear attack",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/toplines-why-and-how-the-united-states-and-its-allies-should-prepare-for-a-limited-nuclear-attack/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T15:21:28Z",
+   "temi": [
+    "Energia e risorse",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "How should the United States and its allies prepare for a limited nuclear attack, and why? An expert tabletop exercise gaming out scenarios in which North Korea might launch such an attack offered insights. The post Toplines: Why and how the United States and its allies should…",
+   "temi_slug": "energia-e-risorse indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Estonia has a chance to reboot the Ukraine Recovery Conference",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/estonia-has-a-chance-to-reboot-the-ukraine-recovery-conference/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-19T11:39:18Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "The 2027 Ukraine Recovery Conference in Tallinn is an opportunity to turn this event from a one-off series of signing ceremonies into a substantive discussion of Ukraine’s future, writes Luke Zahner. The post Estonia has a chance to reboot the Ukraine Recovery Conference…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Can Japan's ‘007’ Act as a Tailwind for Its New Intelligence Agency?",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/can-japans-007-act-tailwind-its-new-intelligence-agency",
+   "fonte": "RUSI",
+   "data": "2026-11-19T00:00:00Z",
+   "temi": [
+    "Intelligence e sicurezza",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Japan’s hit spy drama VIVANT could boost public support for the country’s new intelligence agency – but Beijing has condemned its portrayal of China.",
+   "temi_slug": "intelligence-e-sicurezza indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Donald Tusk, Chris Wright, and Miłosz Motyka on the mindset shift needed across the energy system",
+   "link": "https://www.atlanticcouncil.org/commentary/event-recap/donald-tusk-chris-wright-and-milosz-motyka-on-the-mindset-shift-needed-across-the-energy-system/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-18T23:39:30Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "The three leaders spoke at the seventh Partnership for Transatlantic Energy Cooperation, making the case for more energy production as supplies tighten and prices skyrocket. The post Donald Tusk, Chris Wright, and Miłosz Motyka on the mindset shift needed across the energy…",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "Libya’s reunification and path to democracy start with fixing its budget",
+   "link": "https://www.atlanticcouncil.org/blogs/menasource/libyas-reunification-and-path-to-democracy-start-with-fixing-its-budget/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-18T21:22:44Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "A recent Atlantic Council roundtable with Libyan officials, Italian policymakers, and international experts and analysts examined UN and US efforts to reunite the country. The post Libya’s reunification and path to democracy start with fixing its budget appeared first on…",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Dispatch from Kyiv: Let Ukraine strike Russia’s missile launchers at the source",
+   "link": "https://www.atlanticcouncil.org/dispatches/dispatch-from-kyiv-let-ukraine-strike-russias-missile-launchers-at-the-source/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-18T21:12:04Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Russia's missile production vastly outpaces the output of interceptors for Ukraine and by the United States—an issue that should concern militaries around the world. The post Dispatch from Kyiv: Let Ukraine strike Russia’s missile launchers at the source appeared first on…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Upheaval in the Greater North African Security Complex demands a new transatlantic policy approach",
+   "link": "https://www.atlanticcouncil.org/blogs/menasource/upheaval-in-the-greater-north-african-security-complex-demands-a-new-transatlantic-policy-approach/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-18T21:05:40Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "A recent Atlantic Council roundtable brought together Italian policymakers, international experts, and analysts to examine interconnected security dynamics across North Africa, the Sahel, and the Red Sea. The post Upheaval in the Greater North African Security Complex demands a…",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Lichfield cited in a The Diplomatic Insight article on Trump’s Russian diesel deal and congressional opposition",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-quoted-in-the-new-york-times-on-us-unreliability-influencing-de-dollarization-efforts-4-9-6/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-18T18:44:06Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Read the full article here The post Lichfield cited in a The Diplomatic Insight article on Trump’s Russian diesel deal and congressional opposition appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Lichfield quoted in CNN on the impact of the Russian sanctions waiver on US importers",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-quoted-in-cnn-on-the-impact-of-the-russian-sanctions-waiver-on-us-importers/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-18T18:42:17Z",
+   "temi": [
+    "Economia e sanzioni",
+    "Russia e Ucraina"
+   ],
+   "sommario": "Read the full article here The post Lichfield quoted in CNN on the impact of the Russian sanctions waiver on US importers appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni russia-e-ucraina"
+  },
+  {
+   "titolo": "In Shenzhen, weakened giants navigate a dangerous, disorderly world",
+   "link": "https://www.atlanticcouncil.org/content-series/inflection-points/in-shenzhen-weakened-giants-navigate-a-dangerous-disorderly-world/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-18T12:00:00Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "When the US, Russian, and Chinese presidents meet on Thursday, weakness rather than strength may prove the most consequential force. The post In Shenzhen, weakened giants navigate a dangerous, disorderly world appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Ukraine Straddles Diverging Fronts",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/ukraine-straddles-diverging-fronts",
+   "fonte": "RUSI",
+   "data": "2026-11-18T00:00:00Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Ukraine’s battlefield prospects are improving while Russian forces deteriorate, but damage is accumulating in the rear and funding for its resistance is far from assured.",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-17T22:00:14Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Russia's heavy losses in Ukraine may hamper Putin’s invasion, but they will not push the Kremlin dictator toward the negotiating table, writes David Kirichenko. The post Russia’s colossal losses in Ukraine will not push Putin toward peace appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Ukraine’s Crimean Bridge attack is a very personal humiliation for Putin",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-crimean-bridge-attack-is-a-very-personal-humiliation-for-putin/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-17T21:31:58Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Ukraine hit and partially destroyed the Crimean Bridge on November 17 with an unprecedented drone and missile strike that highlighted Russia's vulnerabilities and served as a very personal humiliation for Vladimir Putin, writes Peter Dickinson. The post Ukraine’s Crimean Bridge…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Positive economic statecraft in a fractured world: ASEAN in focus",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/positive-economic-statecraft-in-a-fractured-world/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-17T19:25:38Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Positive economic statecraft (PES) was conceptualized in a macro and geoeconomic landscape that has changed considerably. The post Positive economic statecraft in a fractured world: ASEAN in focus appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "As the Nvidia scandal threatens to reignite trade tensions at Trump-Xi talks, Beijing still holds the rare earths",
+   "link": "https://www.atlanticcouncil.org/blogs/econographics/as-the-nvidia-scandal-threatens-to-reignite-trade-tensions-at-trump-xi-talks-beijing-still-holds-the-rare-earths/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-17T19:17:43Z",
+   "temi": [
+    "Energia e risorse",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Washington’s push to close loopholes could invite renewed Chinese restrictions on rare earths, exposing a supply-chain vulnerability that the trade truce never resolved. The post As the Nvidia scandal threatens to reignite trade tensions at Trump-Xi talks, Beijing still holds…",
+   "temi_slug": "energia-e-risorse indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "What Trump, Putin, and Xi want from their meeting in Shenzhen",
+   "link": "https://www.atlanticcouncil.org/dispatches/what-trump-putin-and-xi-want-from-their-meeting-in-shenzhen/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-17T17:37:45Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Atlantic Council experts answer seven pressing questions ahead of the meeting of the US, Russia, and Chinese presidents. The post What Trump, Putin, and Xi want from their meeting in Shenzhen appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Braw in Al Jazeera on continued conflict in the Strait of Hormuz",
+   "link": "https://www.atlanticcouncil.org/uncategorized/braw-in-al-jazeera-on-continued-conflict-in-the-strait-of-hormuz/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-17T15:01:55Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "On November 17, Elisabeth Braw was interviewed on Al Jazeera to discuss recent action in the Strait of Hormuz. The post Braw in Al Jazeera on continued conflict in the Strait of Hormuz appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "The Last Mile of Rearmament: Turning New Equipment into Fighting Power",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/last-mile-rearmament-turning-new-equipment-fighting-power",
+   "fonte": "RUSI",
+   "data": "2026-11-17T00:00:00Z",
+   "temi": [
+    "Difesa e NATO"
+   ],
+   "sommario": "Europe is spending more on defence than ever, but real capability is built after the equipment arrives. Hungary's experience shows what the hard part involves.",
+   "temi_slug": "difesa-e-nato"
+  },
+  {
+   "titolo": "Congress could soon rein in Trump’s tariffs on Canada. Here’s what that could look like.",
+   "link": "https://www.atlanticcouncil.org/blogs/econographics/congress-could-soon-rein-in-trumps-tariffs-on-canada-heres-what-that-could-look-like/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-16T21:59:43Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Removing Section 338 tariffs on Canada may be a good place to start for the new Congress. The post Congress could soon rein in Trump’s tariffs on Canada. Here’s what that could look like. appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "AI agents promise a life free from friction. The cost could be human judgment.",
+   "link": "https://www.atlanticcouncil.org/dispatches/ai-agents-promise-a-life-free-from-friction-the-cost-could-be-human-judgment/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-16T19:55:30Z",
+   "temi": [
+    "Cyber e tecnologia"
+   ],
+   "sommario": "Artificial intelligence can create a false sense of certainty for users by delivering fluent answers without noting uncertainty or the reasoning behind responses. The post AI agents promise a life free from friction. The cost could be human judgment. appeared first on Atlantic…",
+   "temi_slug": "cyber-e-tecnologia"
+  },
+  {
+   "titolo": "Why Venezuela’s oil recovery depends on fixing its natural gas market",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/why-venezuelas-oil-recovery-depends-on-fixing-its-natural-gas-market/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-16T18:44:25Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "Venezuela has vast natural gas reserves, yet flares or vents half of what it produces. The core failure is market design, not the law. The post Why Venezuela’s oil recovery depends on fixing its natural gas market appeared first on Atlantic Council .",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "Thirty years of progress, lost at sea",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/thirty-years-of-progress-lost-at-sea/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-16T17:46:31Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "The oceans are more dangerous now than at any time in the thirty years since the UN Convention on the Law of the Sea was signed. And it's not just the Strait of Hormuz: Attacks on civilian merchant shipping are now common in the Persian Gulf, the Red Sea, the Bab el-Mandeb, the…",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "The rising cost of ambition in Saudi Arabia’s Vision 2030",
+   "link": "https://www.atlanticcouncil.org/blogs/menasource/the-rising-cost-of-ambition-in-saudi-arabias-vision-2030/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-16T11:27:26Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "The Iran war and the rising cost of global capital demand a reassessment of the assumptions underlying how Vision 2030 is executed. The post The rising cost of ambition in Saudi Arabia’s Vision 2030 appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "CBRN Supply Chains: The Strategic Enablers Missing from Resilience",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/cbrn-supply-chains-strategic-enablers-missing-resilience",
+   "fonte": "RUSI",
+   "data": "2026-11-16T00:00:00Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "CBRN preparedness depends on dispersed supply chains. Resilience frameworks should recognise them as strategic enablers, even if they are not critical infrastructure.",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "A new vision for the Vertical Corridor: European energy security through infrastructure optimization",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-new-vision-for-the-vertical-corridor-european-energy-security-through-infrastructure-optimization/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-15T12:20:24Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "Europe's Vertical Corridor region is well positioned to reverse its historical Soviet infrastructure legacy and natural gas dependency, while supporting broader European energy security. The post A new vision for the Vertical Corridor: European energy security through…",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "Syria shouldn’t join the Mecca Alliance. It should cooperate with it.",
+   "link": "https://www.atlanticcouncil.org/blogs/menasource/syria-shouldnt-join-the-mecca-alliance-it-should-cooperate-with-it/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-13T16:47:45Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "Joining the alliance would expose Syria to a new set of threats and increase the chances of regional escalation. The post Syria shouldn’t join the Mecca Alliance. It should cooperate with it. appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Same metric, still a mess: The geoeconomics of youth unemployment in China",
+   "link": "https://www.atlanticcouncil.org/blogs/econographics/same-metric-still-a-mess-the-geoeconomics-of-youth-unemployment-in-china/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-13T16:34:48Z",
+   "temi": [
+    "Economia e sanzioni",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "China is aging too quickly to waste labor, yet it can't generate enough jobs to productively engage its young. The post Same metric, still a mess: The geoeconomics of youth unemployment in China appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Washington is reshaping security in North Africa. Congress needs to ask how.",
+   "link": "https://www.atlanticcouncil.org/blogs/menasource/washington-is-reshaping-security-in-north-africa-congress-needs-to-ask-how/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-13T15:16:01Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "The next US Congress should demand clearer plans from the White House on its Western Sahara and Libya policies. The post Washington is reshaping security in North Africa. Congress needs to ask how. appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Lichfield interviewed on Bloomberg TV to discuss Nvidia’s leadership crisis and the US – China AI competition",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-quoted-in-the-new-york-times-on-us-unreliability-influencing-de-dollarization-efforts-4-9-5/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-13T14:09:39Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Watch the full interview here The post Lichfield interviewed on Bloomberg TV to discuss Nvidia’s leadership crisis and the US – China AI competition appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Lichfield and de Kruijf cited in a CNN on the dynamic between Russia and the Trump administration",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-quoted-in-the-new-york-times-on-us-unreliability-influencing-de-dollarization-efforts-4-9-4/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-13T14:05:23Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Read the full article here The post Lichfield and de Kruijf cited in a CNN on the dynamic between Russia and the Trump administration appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Lichfield quoted in a Reuters on the midterm impact on the US support for Ukraine and policy towards Russia",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-quoted-in-the-new-york-times-on-us-unreliability-influencing-de-dollarization-efforts-4-9-3/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-13T14:02:08Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Read the full article here The post Lichfield quoted in a Reuters on the midterm impact on the US support for Ukraine and policy towards Russia appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Putin’s chief negotiator vows to seize ‘every inch of Russian land’ in Ukraine",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/putins-chief-negotiator-vows-to-return-every-inch-of-russian-land-in-ukraine/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-12T21:58:15Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "The Kremlin’s uncompromising approach to negotiations with Ukraine was summed up by Russian delegation head Vladimir Medinsky's comment that “every inch of Russian land will be returned to Russia, one way or another,” writes Peter Dickinson. The post Putin’s chief negotiator…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Moldova cuts energy dependency on Russia with landmark new power line",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/moldova-cuts-energy-dependency-on-russia-with-landmark-new-power-line/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-12T21:37:17Z",
+   "temi": [
+    "Energia e risorse",
+    "Russia e Ucraina"
+   ],
+   "sommario": "Five years after Russia tried to bring Moldova to its knees through energy pressure, a landmark new power line has removed one of Moscow’s last remaining levers over the country, writes Aura Sabadus. The post Moldova cuts energy dependency on Russia with landmark new power line…",
+   "temi_slug": "energia-e-risorse russia-e-ucraina"
+  },
+  {
+   "titolo": "The digital yuan is only part of China’s expanding global payments network",
+   "link": "https://www.atlanticcouncil.org/blogs/econographics/the-digital-yuan-is-only-part-of-chinas-expanding-global-payments-network/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-12T21:37:11Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Beijing is building multiple layers of financial infrastructure to engage more partners and expand the reach of its renminbi. The post The digital yuan is only part of China’s expanding global payments network appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "What Jensen Huang’s Nvidia exit means for Washington, Wall Street, and Beijing",
+   "link": "https://www.atlanticcouncil.org/content-series/fastthinking/what-jensen-huangs-nvidia-exit-means-for-washington-wall-street-and-beijing/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-12T21:34:21Z",
+   "temi": [
+    "Intelligence e sicurezza",
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Our experts unpack what the alleged Nvidia espionage incident means for national security, markets, and relations with Beijing. The post What Jensen Huang’s Nvidia exit means for Washington, Wall Street, and Beijing appeared first on Atlantic Council .",
+   "temi_slug": "intelligence-e-sicurezza indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Beyond the spy scandal: What the Nvidia-Megaspeed case reveals about export controls",
+   "link": "https://www.atlanticcouncil.org/dispatches/beyond-the-spy-scandal-what-the-nvidia-megaspeed-case-reveals-about-export-controls/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-12T21:30:58Z",
+   "temi": [
+    "Intelligence e sicurezza",
+    "Economia e sanzioni"
+   ],
+   "sommario": "Washington must help the private sector protect technology and sensitive information against foreign threats. The post Beyond the spy scandal: What the Nvidia-Megaspeed case reveals about export controls appeared first on Atlantic Council .",
+   "temi_slug": "intelligence-e-sicurezza economia-e-sanzioni"
+  },
+  {
+   "titolo": "Braw in Foreign Policy on upcoming undersea anarchy",
+   "link": "https://www.atlanticcouncil.org/commentary/braw-in-foreign-policy-on-upcoming-undersea-anarchy/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-12T15:01:32Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "On November 12, Elisabeth Braw was published in Foreign Policy to discuss how Turkey’s challenge to a humble cable hints at a broader breakdown of oceanic order. The post Braw in Foreign Policy on upcoming undersea anarchy appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Seeking the source: Biological attribution from anthrax to AI",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/seeking-the-source-biological-attribution-from-anthrax-to-ai/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-12T13:30:00Z",
+   "temi": [
+    "Intelligence e sicurezza"
+   ],
+   "sommario": "Attribution can be imprecise, since it oftentimes relies on a combination of science, intelligence, and investigatory evidence. The post Seeking the source: Biological attribution from anthrax to AI appeared first on Atlantic Council .",
+   "temi_slug": "intelligence-e-sicurezza"
+  },
+  {
+   "titolo": "Israel's Arab Parties After the Election: Unprecedented Representation",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/israels-arab-parties-after-election-unprecedented-representation",
+   "fonte": "RUSI",
+   "data": "2026-11-12T00:00:00Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "Israel’s Arab parties won a record 19 Knesset seats and helped Gadi Eisenkot secure the mandate, but converting that into policy influence will be harder.",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Where the Russia-Ukraine peace talks stand after Abu Dhabi",
+   "link": "https://www.atlanticcouncil.org/content-series/fastthinking/where-the-russia-ukraine-peace-talks-stand-after-abu-dhabi/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-11T19:59:30Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Our experts unpack what this week’s US-brokered talks between Russia and Ukraine mean for European security and the prospects for peace. The post Where the Russia-Ukraine peace talks stand after Abu Dhabi appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Ukraine’s new drone blitz cuts Russian oil refining capacity by 30 percent",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-drone-blitz-cuts-russian-oil-refining-capacity-by-30-percent/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-10T21:54:01Z",
+   "temi": [
+    "Energia e risorse",
+    "Russia e Ucraina"
+   ],
+   "sommario": "Ukraine has renewed attacks on Putin's energy industry in recent days, conducting a series of powerful strikes that have reportedly cut Russian oil refining capacity by around 30 percent and sparked fuel shortages across the country, writes Peter Dickinson. The post Ukraine’s…",
+   "temi_slug": "energia-e-risorse russia-e-ucraina"
+  },
+  {
+   "titolo": "Europe sees surge in suspected Russian hybrid warfare incidents",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-sees-surge-in-suspected-russian-hybrid-warfare-incidents/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-10T21:17:23Z",
+   "temi": [
+    "Intelligence e sicurezza",
+    "Russia e Ucraina"
+   ],
+   "sommario": "Europe has witnessed a surge in suspected Russian hybrid warfare incidents in recent weeks. This is fueling concerns that Vladimir Putin is escalating his intimidation campaign against Ukraine’s partners, writes Maksym Beznosiuk. The post Europe sees surge in suspected Russian…",
+   "temi_slug": "intelligence-e-sicurezza russia-e-ucraina"
+  },
+  {
+   "titolo": "Materials matter: Managing critical commodities for the next-generation energy economy",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/materials-matter-managing-critical-commodities-for-the-next-generation-energy-economy/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-10T15:52:07Z",
+   "temi": [
+    "Energia e risorse"
+   ],
+   "sommario": "As economies electrify, demand will grow for materials such as copper, steel, and durable plastics that underpin the energy system. Managing these materials' supply risks will be crucial to the new energy economy. The post Materials matter: Managing critical commodities for the…",
+   "temi_slug": "energia-e-risorse"
+  },
+  {
+   "titolo": "Water infrastructure at the Mediterranean’s inflection point: Financing resilience for an industrializing, digitalizing region",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/water-infrastructure-at-the-mediterraneans-inflection-point/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-10T14:00:00Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "Increasing demand, driven by industrialization and digital infrastructure, requires a region-wide rethinking of water planning and financing mechanisms. The post Water infrastructure at the Mediterranean’s inflection point: Financing resilience for an industrializing…",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Why an ‘Article 5-Style Guarantee’ for Ukraine Makes Little Sense",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/why-article-5-style-guarantee-ukraine-makes-little-sense",
+   "fonte": "RUSI",
+   "data": "2026-11-10T00:00:00Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Difesa e NATO"
+   ],
+   "sommario": "Ukraine should ditch the idea and focus on getting its partners to commit to a structured programme of long-term support for its armed forces.",
+   "temi_slug": "russia-e-ucraina difesa-e-nato"
+  },
+  {
+   "titolo": "What students got right about the $6 billion Binance hack, and how they would prevent the next one",
+   "link": "https://www.atlanticcouncil.org/dispatches/what-students-got-right-about-the-6-billion-binance-hack-and-how-they-would-prevent-the-next-one/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-09T22:11:41Z",
+   "temi": [
+    "Cyber e tecnologia"
+   ],
+   "sommario": "A year before the largest cryptocurrency theft in history, students at an Atlantic Council cyber strategy competition encountered an eerily similar scenario. The post What students got right about the $6 billion Binance hack, and how they would prevent the next one appeared…",
+   "temi_slug": "cyber-e-tecnologia"
+  },
+  {
+   "titolo": "Dispatch from Berlin: What Germans most want to know about the post-midterms United States",
+   "link": "https://www.atlanticcouncil.org/dispatches/what-germans-most-want-to-know-about-the-post-midterms-united-states/",
+   "fonte": "Atlantic Council",
+   "data": "2026-11-09T18:50:12Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Germany faces even more pressure to lead European security amid uncertainty over the Trump administration's post-midterm Russia policy. The post Dispatch from Berlin: What Germans most want to know about the post-midterms United States appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Israel’s Foreign Funding Inquiry is Not Evidence of a Stolen Election",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/israels-foreign-funding-inquiry-not-evidence-stolen-election",
+   "fonte": "RUSI",
+   "data": "2026-11-09T00:00:00Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "The incumbent appears to be using a national security foreign-funding inquiry to discredit 19 Arab-held seats and perhaps disrupt formation of a replacement government.",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Why Rasputitsa Shapes Operational and Strategic Considerations in Ukraine",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/why-rasputitsa-shapes-operational-and-strategic-considerations-ukraine",
+   "fonte": "RUSI",
+   "data": "2026-11-06T00:00:00Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "As autumn sets in, Ukraine's rasputitsa mud season will constrain Russian manoeuvre on the battlefield and strain the railways supplying Moscow's forces in occupied territory.",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Pulling together: A European partnership model for decarbonisation",
+   "link": "https://ecfr.eu/publication/pulling-together-a-european-partnership-model-for-decarbonisation/",
+   "fonte": "ECFR",
+   "data": "2026-11-03T13:44:29Z",
+   "temi": [
+    "Energia e risorse",
+    "Economia e sanzioni"
+   ],
+   "sommario": "A geopolitical blizzard is making Europe’s clean-energy supply chains harder to secure. The EU can still decarbonise by building a team that works towards the same goal.",
+   "temi_slug": "energia-e-risorse economia-e-sanzioni"
+  }
+ ]
 }
