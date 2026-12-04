@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T22:09:06Z",
+ "aggiornato": "2026-12-04T11:34:09Z",
  "temi": [
   {
    "nome": "Intelligence e sicurezza",
@@ -80,11 +80,34 @@
    "sito": "https://www.analisidifesa.it",
    "esito": "ok",
    "voci": 10,
-   "selezionate": 7,
+   "selezionate": 6,
    "feed": "https://www.analisidifesa.it/feed/"
   }
  ],
  "articoli": [
+  {
+   "titolo": "Guerra navale in Mediterraneo e scenari giuridici",
+   "link": "https://www.analisidifesa.it/guerra-navale-in-mediterraneo-e-scenari-giuridici/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-04T07:42:58Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "Il presidente lituano Gitanas Nausėda è stato chiaro: “Roma deve capirlo, Kiev ha il sacrosanto diritto di attaccare nel Mediterraneo”. L’affermazione non è sorprendente ed anzi ci aiuta a capire cosa è successo a Bengasi e cosa potrebbe ancora succedere in Mediterraneo se…",
+   "temi_slug": "russia-e-ucraina mediterraneo-e-medio-oriente"
+  },
+  {
+   "titolo": "Difesa: conclusa la 2a edizione della Cyber challenge",
+   "link": "https://www.analisidifesa.it/difesa-conclusa-la-2-edizione-della-cyber-challenge/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-04T07:28:41Z",
+   "temi": [
+    "Cyber e tecnologia"
+   ],
+   "sommario": "Si è conclusa oggi la 2^ edizione della Cyber Challenge evento organizzato dallo Stato Maggiore della Difesa, che si è svolto presso il Centro di Selezione dell’Aeronautica Militare a Guidonia di Montecelio. Presente il Ministro della Difesa, Guido Crosetto che, accompagnato dal…",
+   "temi_slug": "cyber-e-tecnologia"
+  },
   {
    "titolo": "Putin turns to terror tactics as Russia’s invasion falters on the battlefield",
    "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
