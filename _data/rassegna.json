@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T11:34:09Z",
+ "aggiornato": "2026-12-04T23:57:07Z",
  "temi": [
   {
    "nome": "Intelligence e sicurezza",
@@ -72,7 +72,7 @@
    "sito": "https://www.atlanticcouncil.org",
    "esito": "ok",
    "voci": 100,
-   "selezionate": 77,
+   "selezionate": 78,
    "feed": "https://www.atlanticcouncil.org/feed/"
   },
   {
@@ -85,6 +85,131 @@
   }
  ],
  "articoli": [
+  {
+   "titolo": "NATO shouldn’t wait for consensus to counter Russian attacks",
+   "link": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T23:32:18Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Difesa e NATO"
+   ],
+   "sommario": "NATO allies didn’t agree this week on how to deter Russia. Allies are moving their defenses forward nonetheless. The post NATO shouldn’t wait for consensus to counter Russian attacks appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina difesa-e-nato"
+  },
+  {
+   "titolo": "Russia’s war has transformed Ukraine into Europe’s newest middle power",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-war-has-transformed-ukraine-into-europes-newest-middle-power/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T21:17:23Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Washington and its allies should base their future European security strategy on Ukraine’s status as an emerging middle power and reject Russian attempts to turn back the clock, writes Joseph Epstein. The post Russia’s war has transformed Ukraine into Europe’s newest middle…",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’",
+   "link": "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T17:02:31Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Mediterraneo e Medio Oriente",
+    "Indo-Pacifico e Cina",
+    "Difesa e NATO"
+   ],
+   "sommario": "As cooperation among China, Russia, Iran, and North Korea deepens, NATO must shore up its relationship with its four Indo-Pacific partners. The post NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’ appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina mediterraneo-e-medio-oriente indo-pacifico-e-cina difesa-e-nato"
+  },
+  {
+   "titolo": "De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:58:52Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Listen to the full interview here The post De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-centre-for-international-governance-innovation-report-on-chinas-digital-renminbi-development-and-the-potential-for-a-digital-euro/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:58:25Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Read the full report here The post Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-and-de-kruijf-quoted-in-el-economista-on-legal-loopholes-in-the-us-russia-diesel-deal/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:57:53Z",
+   "temi": [
+    "Russia e Ucraina"
+   ],
+   "sommario": "Read the full article here The post Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal appeared first on Atlantic Council .",
+   "temi_slug": "russia-e-ucraina"
+  },
+  {
+   "titolo": "Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:57:24Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Read the full article here The post Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "De Kruijf cited in Hegemony on how China is bolstering its economic presence in Africa",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-hegemony-on-how-china-is-bolstering-its-economic-presence-in-africa/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:56:52Z",
+   "temi": [
+    "Indo-Pacifico e Cina"
+   ],
+   "sommario": "Read the full article here The post De Kruijf cited in Hegemony on how China is bolstering its economic presence in Africa appeared first on Atlantic Council .",
+   "temi_slug": "indo-pacifico-e-cina"
+  },
+  {
+   "titolo": "De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:56:19Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Read the full article here The post De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "Chalecki quoted in Al Jazeera on potential US tariffs on Mexico",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-al-jazeera-on-potential-us-tariffs-on-mexico/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:55:37Z",
+   "temi": [
+    "Economia e sanzioni"
+   ],
+   "sommario": "Read the full article here The post Chalecki quoted in Al Jazeera on potential US tariffs on Mexico appeared first on Atlantic Council .",
+   "temi_slug": "economia-e-sanzioni"
+  },
+  {
+   "titolo": "Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative",
+   "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-jerusalem-strategic-tribune-israel-the-opportunity-to-regain-the-political-initiative/",
+   "fonte": "Atlantic Council",
+   "data": "2026-12-04T14:12:59Z",
+   "temi": [
+    "Mediterraneo e Medio Oriente"
+   ],
+   "sommario": "The post Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative appeared first on Atlantic Council .",
+   "temi_slug": "mediterraneo-e-medio-oriente"
+  },
   {
    "titolo": "Guerra navale in Mediterraneo e scenari giuridici",
    "link": "https://www.analisidifesa.it/guerra-navale-in-mediterraneo-e-scenari-giuridici/",
