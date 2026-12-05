@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T23:57:07Z",
+ "aggiornato": "2026-12-05T14:26:28Z",
  "temi": [
   {
    "nome": "Intelligence e sicurezza",
@@ -80,11 +80,35 @@
    "sito": "https://www.analisidifesa.it",
    "esito": "ok",
    "voci": 10,
-   "selezionate": 6,
+   "selezionate": 5,
    "feed": "https://www.analisidifesa.it/feed/"
   }
  ],
  "articoli": [
+  {
+   "titolo": "Due anni dopo crolla il teorema dell’ingerenza russa nelle elezioni in Romania",
+   "link": "https://www.analisidifesa.it/due-anni-dopo-crolla-il-teorema-dellingerenza-russa-nelle-elezioni-in-romania/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-05T08:43:18Z",
+   "temi": [
+    "Russia e Ucraina",
+    "Difesa e NATO"
+   ],
+   "sommario": "Due giorni. Tanto mancava, il 6 dicembre 2024, al ballottaggio delle presidenziali romene, quando la Corte costituzionale di Bucarest decise di cancellare tutto. Non solo il secondo turno, ma l’intero processo elettorale. Al primo turno del 24 novembre era successo…",
+   "temi_slug": "russia-e-ucraina difesa-e-nato"
+  },
+  {
+   "titolo": "Il colloquio tra Macron e Burnham tra escalation e disinformazione. Gaiani a “La Penna nel Fianco!",
+   "link": "https://www.analisidifesa.it/il-colloquio-tra-macron-e-burnham-tra-escalation-e-disinformazione-gaiani-a-la-penna-nel-fianco/",
+   "fonte": "Analisi Difesa",
+   "data": "2026-12-05T08:42:31Z",
+   "temi": [
+    "Cyber e tecnologia",
+    "Russia e Ucraina"
+   ],
+   "sommario": "Fa discutere il contenuto e la possibile autenticità della trascrizione di una conversazione tra il presidente francese Emmanuel Macron e il primo ministro britannico Andy Burnham, durante la quale i due avrebbero discusso, tra le altre cose, del prolungamento del conflitto…",
+   "temi_slug": "cyber-e-tecnologia russia-e-ucraina"
+  },
   {
    "titolo": "NATO shouldn’t wait for consensus to counter Russian attacks",
    "link": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/",
